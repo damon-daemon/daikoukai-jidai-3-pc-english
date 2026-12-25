@@ -1,0 +1,133 @@
+# HISTCHR.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+8136a360	A commander must win the hearts of his sailors.
+3cf7d3b0	The African continent is larger than Europe, you know.
+1117652e	They say Admiral Bartolomeu Dias is setting out by royal command, bound for the southern tip of Africa.
+5ef54b86	Now that I have the King's command, I shall see it done, even at the cost of my life.
+3d4e6080	Have you heard? They say you can sail around the south of Africa!
+f4bea153	I meant to sail straight on to India, but the sailors wanted to go home, so I turned back.
+e0e074c0	I would dearly love to go to India.
+a84a3191	Tell me, have you ever been to India?
+99689e40	They say Admiral Bartolomeu Dias ran into a storm on the way to India and was shipwrecked!
+58d2c054	Are you bound for India too?
+a5a7806c	If we ride the ocean currents, we should reach the southern tip of Africa in no time.
+b83ef2cf	I ended up calling at the New World, quite by accident.
+5cd0ddda	India is a true treasure house of spices.
+fb68cea3	The route to India is Portugal's lifeline.
+1d5bf822	Leave it to me, and I'll send every last Islamic fleet to the bottom of the sea.
+7ff3bd86	So my time has come at last. First, I must secure East Africa.
+a1033717	I'll beat those Muslim dogs to a pulp!
+5201bbc1	East Africa is secured. All that remains is to take India.
+aeb1d2ed	It seems the time has come to settle things with the Islamic fleet.
+e554e96a	Did you know? Almeida's Portuguese fleet has crushed the fleet of the Mamluks!
+e793bfc9	Hmph. The historians of later ages will judge my deeds as they deserve.
+95545915	I too mean to devote my life to the growth of my homeland.
+203fe5b3	I am on my way to India, by order of the King.
+193665e1	India was farther away than I had imagined.
+c45ac9f3	Our own Admiral Vasco da Gama has reached India at last!
+ae4591da	The king in India seemed to take us for enemies.
+59cec98d	We must teach the cities of India what we are capable of.
+569400b7	It seems our ships have already far surpassed those of the Muslims.
+b79b12a9	The situation in the Indian Ocean allows no complacency.
+781d3982	Sooner or later I shall have to go to India again.
+50b2edda	Portugal has made an enormous fortune from the spice trade.
+ad29392a	The Muslim merchants have been driven out completely. Portugal has no more rivals.
+16606ae9	They say Admiral Gama of Portugal has made it all the way to China!
+e8eb0cac	Admiral Gama has been made Governor of India.
+cbfb985d	Portugal is a small country. It lives by its ventures at sea.
+718c1539	I am bound for India by order of my country.
+c0547504	If we could monopolize the Indian Ocean trade, the profits would be beyond measure.
+d5efff76	I shall not set foot on my native soil until Portugal rules the Indian Ocean.
+c5e4d47f	Now that Admiral Albuquerque has taken Hormuz, Portugal's hold on the Indian Ocean is certain.
+f21b0b3d	We cannot let the Spaniards get there before us.
+dd8d8268	They say Albuquerque of Portugal has captured the Strait of Malacca!
+311f19a9	I hear Admiral Albuquerque's fleet has finally reached the Spice Islands!
+92d84fe8	I hear Admiral Albuquerque has been made Governor of India.
+1fa627ce	Can I help you? I am still not used to speaking Portuguese, I'm afraid.
+17b84e52	Some Genoese called Colon is asking King Joao to fund a voyage, I hear.
+2e7c0169	King Joao is no judge of men. To think he rejected my proposal out of hand!
+8835ac01	Perhaps I should ask Queen Isabel after all... Oh, I was just talking to myself. Never mind.
+48fc9d98	What do you think? Is my Spanish starting to sound right?
+20beeb2b	Now then, time to put it to the Queen. Put what? That's a secret.
+5dde8329	Some Genoese called Colon is asking Queen Isabel to fund a voyage, I hear.
+7abe771a	So Queen Isabel has no foresight either, it seems.
+39f567f5	Hey, have you heard? That Genoese means to reach Zipangu by sailing west!
+b3afb971	Everyone knows the sea ends in a huge waterfall. What is that fool Colon thinking?
+0ede5a3f	Perhaps my grand plan can only be carried out by Portugal, the leading nation at sea...
+587e48d5	To think that someone else had the same idea as me!
+89c40e21	That Colon still hasn't given up, it seems. Rumor has it he's trying to sell his plan to Portugal and France too.
+fe267f2d	Do you want something? I've been feeling rather low lately.
+577a62c5	Looks like the Queen turned that Genoese down when he asked for money.
+65253d29	The country has its hands full with the Reconquista. Who'd pay a fortune for a pipe dream at a time like this?
+e4dfaab6	The world is round! It's common knowledge. Why can no one understand that?
+6815e462	This time I will persuade the Queen!
+162dfa44	Big news! That Genoese is finally going to try the westward voyage, and the Crown is paying for it!
+b4388882	It has been a long wait... At last I can set out to open the westward route.
+d5e8f253	All my years of planning aren't worth a single gold coin now that someone has beaten me to it...
+02530b8e	So someone else did have the same idea as me!
+505ca201	I did it! I finally did it! I have found the westward route!
+54596c1f	Have you heard? It was there after all! The Indies, across the western sea!
+b576c8d0	Whoa, I can't believe it! If the world is round, why doesn't all the water in the sea fall off?!
+02c3d5b5	Could it be that the continent is not the Indies?
+cab375a0	Where in the world is Zipangu?
+f8e11887	Could that continent be a new world?
+837b4903	I will not give up. I will reach Zipangu, whatever it takes.
+352e4edd	Have you heard? Colon has been reprimanded for misgoverning the colony.
+5693484a	I am under house arrest. Would you leave me alone, please?
+604c52b4	This may well be my last voyage.
+40b03b9e	I was the one who should have been Governor of the Indies.
+229c5c4a	I wish I could have been an adventurer like you.
+9368a0eb	That man Colon is no ordinary fellow.
+4f24720c	Let us head west. If my theory is right...
+a68cb8d2	I knew it. That continent is not the Indies at all. It is a new world!
+ff3bf59e	They say the continent you run into when you sail west is really a New World!
+6d6183ff	My future lies in the New World. I'm sure of it.
+67a632b8	The legend of El Dorado has us conquerors by the heart, and it won't let go.
+dad46cde	I hear Spain finally has a base on the far side of the New World.
+92788670	Maybe my chance has finally come around too.
+399d1626	I won't give up. If others can do it, there's no reason I can't!
+1fb95253	They say General Pizarro of Spain has conquered an empire of gold in the New World!
+b8860249	Gold is a wonderful thing. It will never betray me.
+c3bc61a6	I mean to live out my days in peace, here in the city I built.
+9bbede67	I too hope to become a great navigator, like those who came before me.
+7d9bb77c	I am on my way to subdue India under the command of Admiral Almeida.
+489bf0af	We cannot hand our interests in the Spice Islands over to Spain.
+bf9b527f	I think it is about time I went home.
+f25cf509	No sooner was I back than they ordered me off to conquer North Africa.
+7af2438c	I was badly wounded in the leg at the battle of Azamor.
+d33c56f2	My homeland has betrayed me.
+1f4f80b8	I am setting out to open the true westward route.
+e35f67f0	They say Magallanes, a Portuguese, is setting out to sail around the world with Spanish money.
+cc1e56ec	I would like to take Portuguese men along, but that wish will not be granted.
+38b2f49d	It seems discontent is growing among my Spanish men.
+59493438	At last we are entering the Signum Magnum, the Pacific Ocean.
+6800b6c5	God is great. I must bring His teachings to the people of this island.
+66388625	They've finally found a strait in the south of the new world, I hear!
+eb5fcd0d	Have you heard? Admiral Magallanes was killed by natives, with the Spice Islands right before his eyes!
+1eae400b	I knew it. If a nobody like me wants to rise in the world, he has to go to a new land.
+a2c1b1c8	One day I'll accomplish something great.
+83174317	Don't you get in my way.
+90cd0647	So the rumors about the Kingdom of the Sun were true.
+7aae50b4	They say General Cortes took a great kingdom in the New World with little more than a hundred men!
+d1021d1f	This is my new empire. No one else is going to have his way here.
+90e59c49	How dare they accuse me of a crime I didn't commit! What a disgrace!
+b0d45cf9	So my time is already over...
+594330d3	You can't trust those Portuguese dogs.
+53c2a3e5	I'm off around the world with some Portuguese dog called Magallanes. It's enough to make you weep.
+b95de4aa	That Magallanes is not a man to take lightly. He put down the mutiny in the blink of an eye.
+7f9fa49e	That Portuguese dog went and died, and now I'm stuck with the mess.
+b5ff8ce4	Big news! Elcano, one of Magallanes's men, has sailed around the world and come back!
+b88a893f	Hah, glory is only worth something if you live to enjoy it. Ha ha ha, serves him right!
+e9329a6b	This time I'll do it all by myself. Around the world!
+4e3ba1ab	France, too, must turn its eyes to the profits to be made overseas.
+b01ce462	Just between you and me, I believe there is a Northwest Passage leading from the north of the New World to Asia.
+7ab877bd	Is there no country that will pay for my skill as a navigator?
+710bfdbd	England has a future. I'll stake everything on this country.
+f720ae3b	Is there really a continent in the west? I won't believe it until I see it with my own eyes.
+b9cfd39f	There really was a continent in the western sea... But it doesn't seem to be Asia.
+53c60bf1	Adventure is my whole life!
+2afd63e9	They say the explorer Muhammad has set out to explore the Sahara Desert.
+db7d399f	The Sahara has a harsh climate, but it's a truly enchanting place.
+56e0f400	They say the explorer Muhammad has set out to explore the Sahara Desert again.
+7e4592f2	The explorer Muhammad is back from his second journey through Africa!
+ba95a9a0	I'm thinking of making a pilgrimage to Mecca.
+257e5075	Getting caught by pirates... I must be losing my touch.

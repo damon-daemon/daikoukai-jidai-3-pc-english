@@ -3,7 +3,7 @@
 # clang + lld with Wine's headers and import libraries; -march=pentium and version 4.0 for Windows 95.
 set -e
 cd "$(dirname "$0")"; B=../build; L=/usr/lib/wine/i386-windows; OBJ=""
-for f in main exepatch text minidd; do
+for f in main exepatch text format rsrc entry help minidd; do
     clang --target=i686-windows-gnu -march=pentium -O2 -Wall -Wno-pointer-sign -ffreestanding -fno-builtin -nostdinc -isystem $(clang -print-resource-dir)/include \
         -isystem /usr/include/wine/msvcrt -isystem /usr/include/wine/windows -I$B -c $f.c -o $B/$f.o
     OBJ="$OBJ $B/$f.o"

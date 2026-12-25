@@ -16,3 +16,4 @@ def orig(name):
 
 HOOK = os.path.join(ROOT, 'hook')
 TEST_GAME = os.path.join(ROOT, 'dump', 'test', 'game')
+PAK_NAME = 'CDS95EN.PAK'

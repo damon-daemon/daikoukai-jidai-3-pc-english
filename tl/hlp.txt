@@ -1,0 +1,2372 @@
+# Help texts of CDS95.HLP / .CNT: KEY<TAB>English (tools/hlp.py)
+t0	Introduction
+1	The Spirit of Daikoukai Jidai III
+4	"Adventure into an unknown world" and "a challenge to history" - these are the main themes of Daikoukai Jidai III.^The first game of the series, Daikoukai Jidai, let every player enjoy a different adventure. The second, Daikoukai Jidai II, offered many adventures through the episodes of its varied characters.^This game adds the fun of rewriting history, so that you can enjoy even freer adventures than before. And so the world of Daikoukai Jidai III: Costa del Sol now opens before you.^The game goes back further than the earlier ones and begins in 1480, at the dawn of the Age of Exploration.
+5	Powerful nations such as Portugal and Spain competed with each other and pushed out into the open sea in search of spices and unknown continents. At this time Columbus (Cristobal Colon) had not yet reached the New World.^In Daikoukai Jidai III: Costa del Sol you can enjoy adventure in this age just as you please. You can discover the New World before Columbus (Cristobal Colon), go exploring in search of legendary ruins, or marry and entrust your dreams to your children.^It is you who will create the Age of Exploration.
+6	Now is the time to row out onto the great ocean, with a grand dream and a spirit of inquiry in your heart!
+8	Eiji Fukuzawa^*
+9	Related Topics
+t11	The World in the Age of Exploration
+15	The World of the Age of Exploration
+16	The end of the 15th century: a time when only a small part of the world was known.^As the nations of Europe pushed outward in search of new sea routes, the regions of the world came into contact with one another.^In 1488 Bartolomeu Dias reached the Cape of Good Hope at the southern tip of Africa, and a wave of voyages of exploration swept over every country.^Many great geographical discoveries followed, such as the discovery of the New World and the first voyage around the globe.^People call this time, so full of discoveries, the Age of Exploration.
+17	The State of the World
+18	The foundations of the Age of Exploration were laid by two great powers, Spain and Portugal.^Both lie on the Iberian Peninsula, which had once been ruled by Islamic states. In the Reconquista, the two countries drove back Muslim rule.^Portugal and Spain then used this momentum to cross the seas into the outside world.^Portugal opened up the route to India and gained enormous wealth from the spice trade.^Spain, for its part, crossed the Atlantic and opened the way to the New World.
+t20	What Is Daikoukai Jidai III?
+21	How to Play Daikoukai Jidai III
+24	About the Game
+25	In Daikoukai Jidai III you become a person of the Age of Exploration and adventure freely in the world of the years 1480 to 1540.^In this world you can do many things, with sea voyages at the center of it all. You can search for unknown ruins, earn money by trading, or marry and have an heir.^How the game goes is up to you.^To make progress, however, you must take the necessary steps, such as buying ships and gathering a crew.
+26	What You Can Do in the Game
+27	There are four main things you can do in the game.^The steps to take depend on what you do.
+28	(A) {Go on Adventures}^(B) {Trade}^(C) {Fight Enemies}
+29	(D) {Change History}
+t32	Go on Adventures
+36	Using the information you gathered in towns, you sail around the world and search for ruins, mysterious creatures and many other things.^Adventures need money. First look for someone who will be your {sponsor}, and give a presentation about the goal of your adventure. In a presentation you explain your goal and ask for approval. If it goes well, you receive funds. Make a contract with the sponsor and set out on your adventure.^When the adventure is over, bring the evidence back to the sponsor, report your discovery and receive your reward.
+37	After the report, the discovery is entered in the encyclopedia at your home. Make discovery after discovery to build up a rich encyclopedia.
+38	Steps
+39	(1) Gather information at the library^(2) Give a presentation to a sponsor^(3) Make a contract for the adventure^(4) Search for the discovery^(5) Report to the sponsor
+t43	Trade
+47	Make a profit by buying and selling trade goods in towns all over the world.^The prices of specialties in particular differ greatly from town to town. Buy a specialty cheaply in one town, then sell it at a high price in another to make a profit.
+49	(1) Buy goods at a trading post^(2) Travel to other towns, look for other towns^(3) Sell the goods at a trading post
+t53	Fight Enemies
+57	While sailing or traveling on land, you may be attacked by other fleets, pirates or expeditions. A sea battle or land battle then begins. If you win, you may gain fame, gold and so on.^At sea you can also attack other fleets yourself. Building a powerful fleet and making your name as a pirate is not a bad life either.
+59	(1) Meet another fleet (expedition)^(2) The battle begins (on land, after you have arranged your units)
+t63	Change History
+67	Historical figures such as Vasco da Gama and Bartolomeu Dias appear in the game. They act just as they did in history. You can get in their way and delay history.^If you then achieve a record before they do, you can rewrite history. The records you break are entered in the chronology.
+69	(1) Check historical facts and voyage records in the chronology^(2) Look for historical figures and get in their way^(3) Achieve a new record
+t73	The Course of the Game
+77	The game basically follows the steps below.^The numbers show the steps, the letters show choices.
+78	(1) {Gather information}^(2) {Find a sponsor for your adventure}^(3) {Prepare for the adventure}^(4-A) {Set sail}^(4-B) {Explore on land}^(5) {Sail the seas}^(6) {Report the results of the adventure}
+82	Gather Information
+83	Gather information for your adventure.^>» Library, people in town, etc.
+85	Find a Sponsor for Your Adventure
+86	(1) Visit a sponsor.^>>» Palace, church, mansions, etc.^(2) Tell the sponsor the goal of your adventure.^(3) Negotiate the terms and make a contract.
+88	Prepare for the Adventure
+89	(A) Buy and sell items.^>>» Market^(B) Buy and sell trade goods.^>>» Trading post^(C) Learn skills.^>>» Guild, church, scholar's house^(D) Gather information about discoveries and trade goods.^>>» Tavern, trading post, etc.^(E) Refit your ship (if you bought one).^>>» Shipyard
+91	Set Sail
+92	(1) Borrow (or buy) a ship.^>>» When making a contract, shipyard^(2) Hire navigators and crew.^>>» Tavern, inn, port^(3) Load supplies.^>>» Port^(4) Leave port.^>>» Port
+94	Explore on Land
+95	(A) Search for ruins, treasures and so on.^(B) Fight enemies on land.^(C) Slip into other towns. Attack other towns.^>>» City gate
+97	Sail the Seas
+98	(A) Travel from town to town and earn money by trading.^(B) Search for ruins, treasures and so on.^(C) Fight other fleets.
+100	Report the Results
+101	(1) Return to your sponsor and report your discovery.^(2) After the discovery has been examined, receive your reward.
+t102	The Goals of the Game
+106	Play the game with these goals in mind.
+107	First Goal
+108	If your {player character} is from Portugal
+109	» Be the first to reach India.
+110	^If your player character is from Spain
+111	» Be the first to reach the New World.
+112	Final Goal
+113	Be the first to sail around the world.
+t117	Game Over
+121	The game is over in any of these cases.
+122	(A) The player character dies.^(B) Your crew drops to 0 during a voyage (expedition).^(C) You make a fatal mistake during an adventure (for example, a wrong choice when you meet a monster).
+t123	Achieving the Goal of Your Voyage: How to Get Gold and Ships
+124	How to Progress in the Game| - Choosing the goal of your voyage
+127	You can enjoy many kinds of voyages in the game: adventure, trade, battle, rewriting history and more. But whatever you do, you need gold and ships.^This page explains the ways to get them.
+128	Getting Gold
+129	Every voyage needs gold. These are the ways to get it.^(A) Fulfill an adventure contract with a {sponsor} and receive the reward.^(B) Earn it by trading.^(C) Attack other fleets and take their money and goods.^(D) Sell items you have found.^(E) Get it in mini games.^(F) Win it at poker.^(G) Do odd jobs at an inn.
+130	Note: (G) is only possible when you have 0 gold.
+131	Getting a Ship (Leaving the Town)
+132	Without a ship you cannot leave the town, and you cannot buy trade goods either.^These are the ways to get a ship.^(A) Make an adventure contract with a sponsor and borrow a ship.
+133	Note: You must return the ship after fulfilling the contract. If you want to keep it, ignore the contract and do not return to the sponsor. But then the sponsor will send a fleet after you, or put a price on your head in his own country.
+134	(B) Buy a ship.^(C) Capture an enemy ship in a sea battle.
+135	Note: You cannot fight a sea battle without at least one ship, your own or borrowed. This way is useful if you want more ships for free.
+t138	Read Books
+142	Go to a library and read the books there to gather information. They are full of information about mysterious ruins and creatures hidden all over the world.^Read many books and decide on the goal of your adventure.^Valuable information gives you a foothold for setting out.^You need skills to read books. If your skills are too low, the titles and contents are not shown correctly.^To read a book, use {[Read]} in a library.^You can see the information you got from books under {[... Info] - [Hints]}.
+t145	Look for a Sponsor
+149	When you have decided on a goal, look for a {sponsor} who will fund your adventure.^Each person or group is interested in different things. Whether they give you money depends on the goal of your adventure.^Visit many buildings to find a sponsor who will support you.^To see information about sponsors, use {[... Info] - [Sponsor Info]}. It shows the sponsors you have visited.
+153	Sponsor
+154	A person who gives you money for your adventures.^Sponsors who take an interest in your adventure make a contract with you.^When you fulfill the contract, you receive a reward.^When you set out, half of the reward is lent to you as an advance. Sponsors also lend you ships.^When you have achieved the goal and reported the results, the contract is complete and you receive the rest of the reward.^You meet sponsors in palaces, churches, scholars' houses, trading houses, mansions, government offices, embassies and so on.
+t155	Ask for Support
+159	When you visit a {sponsor}, give a presentation about the goal of your adventure.^Base it on the information you gathered at the library. If it succeeds, you can make a contract.^Even if it fails, you may get a contract by trying again and again.^If the sponsor gets annoyed, try another sponsor, or rest for a month at home or at an inn and then visit again.^To give a presentation, use {[Presentation]} at the sponsor's.
+t162	Make a Contract
+166	If a {sponsor} is interested in your adventure, you are offered a contract. It states the advance, the time limit and the reward. If you are not happy with the terms, negotiate.^To negotiate, use [Negotiate].^As a rule, once you have a contract, you cannot make another until you report the results or cancel it.
+167	Inspector
+168	When you have made a contract, the sponsor sends an inspector along on your voyage. You cannot make other contracts in front of the inspector.
+169	Borrowing a Ship
+170	You can borrow a ship when you make the contract. To collect it, use {[Arrange Fleet] - [Add Ship]} at the port.^If you did not borrow one then, you can visit the sponsor again and use {[Borrow Ships]}.
+172	{Q1: The sponsor won't agree to a contract. What can I do?}^{Q2: How do I trick the inspector and make a contract with another sponsor?}
+179	When you have found the discovery and have the evidence, return to the {sponsor} of your contract.^Report that you achieved the goal within the time limit, and receive your reward.^To report the results, use {[Report]} at the sponsor's.^Fulfilling a contract raises your fame and your friendship with the sponsor.^If you borrowed a ship, it is returned to the sponsor automatically.^If you could not find the discovery within the time limit, ask the sponsor to cancel the contract. A generous sponsor will forgive you. Others may throw you in prison and take everything you own.
+180	To tell the sponsor that you failed, use {[Cancel Contract]} at the sponsor's.
+181	Hiring Your Men Again
+182	Each time you fulfill a contract, your first mate and other officers name their terms for coming along again.^If you want to take them on your next adventure, accept their demands. If you refuse, they leave.^After you have decided who stays, make your next contract, gather information at the library, and so on.
+t185	Cancel a Contract
+189	If you cannot fulfill a contract, or its time limit has passed, ask the {sponsor} to cancel it.^To cancel a contract, use {[Cancel Contract]} at the sponsor's.^You need to cancel your contract in cases like these.^(A) You could not find the discovery within the time limit.^(B) You want a contract with another sponsor.^(C) You want a contract for another adventure.^(D) You ran out of money for the adventure.^(E) There is no hope of finding the discovery.^(F) Other cases, depending on the situation.
+190	Punishment for Canceling a Contract
+191	When you cancel a contract, you must return the borrowed ship (with its cargo) and the advance to the sponsor. If you cannot, you may be punished.^Some sponsors may even throw you in prison and take everything you own.^Be prepared for the worst when you cancel a contract.
+195	How to Progress in the Game| - Preparing for the voyage
+198	Information is not only found in libraries. If you speak to people in the streets, in taverns or in inns, you may learn something unexpected. It is best to speak to them after you have made a contract.^When the discovery you are looking for is nearby, you can hear details about it in the town's tavern. To do so, use {[Ask for News]} in the tavern.^Trading posts give you information about trade goods.^To hear it, use {[Talk]} in the trading post.
+200	{Q3: >When I spoke to someone, the answer was "XXX is XXXXXXX"... What on earth are they saying?}
+t203	View Info
+207	In a town you can look at all kinds of information, such as the state of your {player character} or what you learned at the library. You can do so at sea and on land too.^To see it, right-click on the town screen to open the menu.^Then use {[Character Info]}, {[Hints]} and so on.^On land and at sea, use {[Info]}.^The information you can see in a town differs from that at sea and on land.
+208	You can see the following information in towns, at sea and on land.
+t213	Buy / Sell Trade Goods
+217	Trade goods are bought and sold at trading posts. You cannot use them on your voyage, but by trading from town to town you can earn a lot, depending on the prices.^The basic rule of trade is to buy cheap and sell high. Check the prices in each town, and trade between towns where the prices of the same goods differ widely.^You cannot buy trade goods without a ship.^To buy and sell trade goods, use {[Trade]} in a trading post.
+t220	Buy / Sell Items
+224	Items are bought and sold at markets. They help you on your adventures. They have many uses, such as measuring latitude and longitude at sea or dealing heavy damage in battle.^You can sell items you no longer need.^To check the items you have, use {[... Info] - [Belongings Info]} or {[Info] - [Belongings Info]}.^To buy and sell items, use {[Buy]} / {[Sell]} in a market.
+t227	Learn Skills
+231	You need many abilities to keep on sailing.^Your abilities improve when you learn skills.^You learn skills by training at guilds, churches and scholars' houses.^Learning a skill takes some time and needs Wits. Each skill has three levels. The Wits you need (see Q6) and how useful the skill is depend on the level.^To learn a skill, use {[Training]} at a guild, church or scholar's house.
+232	{Q4: What skills are there?}
+233	{Q5: I could talk to people in an Islamic region without having learned Arabic. Why?}
+234	{Q6: I can't learn skills any more...}^{Q7: Tell me about the languages of each region.}
+t237	Rest
+241	As your adventure goes on, you get tired and your {Fatigue} rises.^Entering a town eases it a little.^To recover completely, use {[Rest]} at home or {[Lodging]} at an inn. Resting takes a month or more.
+242	{Q8: What happens when Fatigue rises?}
+246	Carried Items
+247	The items you are carrying now.
+249	Stored Items
+250	The items stored at your home.
+252	Exchange
+253	Click here when you have selected the items to store or exchange.^The selected items change places (are moved).
+255	Done
+256	Click here when you have finished storing and exchanging.
+258	Cursor
+259	Shows what is selected.^When you click [Exchange], the items at the blue cursor^and the frame cursor change places.^In this picture, clicking [Exchange] stores the Leather Armor.
+t260	Deposit / Withdraw Gold
+264	You can keep your gold in savings at home.^If you carry a lot of gold, you may get drunk in a tavern and lose it.^Deposit the gold you do not need before you set sail.^As long as you have some savings, you can withdraw them at home again.^To deposit gold, use {[Savings] - [Deposit]} at home.^To withdraw gold, use {[Savings] - [Withdraw]} at home.
+t267	Store / Take Out Items
+270	Storing and Taking Out Items
+271	You can store the items you have at home and take them out again.
+272	You can carry up to 16 items.^Before you run out of room, store your precious items and those you will not use for a while.
+273	You can also sell items you do not need at a market.^To store or take out items, use {[Storage]} at home.^To check the items you have, use {[... Info] - [Belongings Info]} or {[Info] - [Belongings Info]}.
+t276	Get (Buy) a Ship
+277	How to Progress in the Game| - Preparing to set sail
+280	When you have made a contract for an adventure or a job, get a ship.^Ships are very expensive, so borrow one from your {sponsor} at first. The ship is made ready at the port. To collect it, use {[Arrange Fleet] - [Add Ship]} at the port.^When you have gold to spare, buy a ship at a shipyard. Your fleet can have up to 8 ships.^To buy a ship, use {[Buy]} at a shipyard.^You can sell ships you no longer need at a shipyard.
+281	{Q9: What should I look out for when buying a ship?}^{Q10: What should I do with a ship I no longer need?}
+t284	Change a Ship's Performance
+288	You can refit a ship you bought at a shipyard.^For example, if your ship is unbearably slow, use [Refit] - [Add Sails] to raise its propulsion (speed).^But refitting has its price. If you raise the propulsion, the durability drops. You also need more crew to sail the ship.^To refit a ship, use {[Refit]} at a shipyard.
+289	Raising the Ship's Propulsion (Speed)
+290	Commands>[Add a Mast] [Add Sails]^Effects>The maximum capacity goes down.^>The durability goes down (Add Sails only).^>More crew are needed.
+291	Changing How the Ship Takes the Wind
+292	Command>[Change Sails]^Effect>The propulsion changes with the wind direction (headwind / tailwind).
+293	Raising the Ship's Maximum Capacity / Load Weight
+294	Commands>[Add Volume] / [Add Buoyancy]^Effects>Propulsion and durability go down.^>More crew are needed (Add Volume only).
+295	Making the Hull Stronger
+296	Command>[Reinforce]^Effect>Propulsion and maximum load weight go down.
+297	{Q11: Tell me about the types of masts and sails.}
+t300	Change a Ship's Fighting Power and More
+304	You can refit a ship you bought at a shipyard.^For example, if you keep losing sea battles, buy better cannons with [Refit] - [Buy Cannons] to raise your attack power.^But refitting has its price. Better cannons leave less load weight for other things.^To refit a ship, use {[Refit]} at a shipyard.
+305	Raising the Ship's Fighting Power
+306	Commands>[Change Gun Ports] [Buy Cannons]^Effects>The load capacity goes down (Change Gun Ports only).^>The load weight goes down (Buy Cannons only).
+307	Changing the Ship's Name
+308	Command>[Rename Ship]^Effect>The name of a ship in your fleet changes.
+309	Attaching a Figurehead (to Pray for a Safe Voyage)
+310	Command>[Figurehead]^Effect>The ship may dodge enemy cannon fire in battle or meet with fewer disasters.
+t313	Hire Navigators
+317	You can meet navigators in taverns and inns.^Navigators have many different skills.^They will help you in many situations, such as sailing to regions with other languages or fighting enemy ships. When you find a promising one, pay an advance and take them on.^To hire a navigator, use {[Speak] / [Buy a Drink] - [Hire]} in a tavern.^Then give your new officer a {post}. Which posts are possible depends on the person's skills and so on.
+318	{Q12: I want to hire a navigator, but they won't listen to me.}
+t321	Arrange Your Crew
+325	You need a crew (expedition members) for adventures at sea and on land.^To hire crew, use {[Arrange Crew] - [Recruit Crew]} at the port.^How many you need depends on the type of ship. In a land battle, the size of the crew becomes the health of all your units, which can decide the battle. Think carefully about how many you hire.^You can dismiss crew you no longer need.^To dismiss crew, use {[Arrange Crew] - [Dismiss Crew]} at the port.
+t328	Give Your Officers Posts
+332	You can give posts to up to four able officers.^You do this at inns and taverns.^To give out posts, use {[Assign Crew]} at an inn or tavern.^While doing so, you can also look at information about your officers.^Move the mouse cursor to the name of the officer,^right-click and use {[View Info]} in the menu.
+333	Officers' Posts
+334	First Mate
+335	Assists the player character in many situations.^Makes up for skills that the {player character} and the other officers lack.
+336	Navigator
+337	Manages the sailing of the ships. Depending on the Navigator's level, Fatigue and discontent rise more slowly at sea, and gold is used up more slowly on land. With a Navigator you can sail to nearby ports by the shortest route (a compass is needed).
+338	Surveyor
+339	Shows the map over a wide area. With a higher Surveying level, the Surveyor can find towns over a wider area.
+340	Interpreter
+341	Interprets when you speak with people who use another language.^Only languages the Interpreter has learned can be interpreted.
+342	Note: A navigator who cannot talk with the player character cannot be First Mate or Interpreter. The two can only talk if both have learned the same language to the same degree (level 3).
+t345	Arrange Your Fleet
+349	You can store borrowed and bought ships at the port, or scrap them.^This is only possible at the port of the town where your home is. There you can change the flagship and store, collect or scrap ships.^The flagship is the center of the fleet. The {player character} (Admiral) sails on it.^The speed of the whole fleet depends greatly on the flagship. Choose the ship with the highest propulsion you can get.^To arrange your fleet, use {[Arrange Fleet] - [Change Flagship] / [Remove Ship] / [Add Ship] / [Scrap Ship]} at the port.
+t352	Load Supplies
+356	To set sail, you must load water, food and so on at the port.^The amount of supplies and the size of your crew decide how many days you can sail.^You cannot set sail without enough supplies.^All supplies cost gold.^To load supplies, use {[Supply]} at the port.
+357	{Q13: What is the difference between load capacity and load weight?}
+t360	Leave Port
+364	When you have loaded your supplies, leave the port.^If you do not have enough supplies or crew, your First Mate warns you. In that case, adjust your supplies or the size of your crew.^To leave port, use {[Depart]} at the port.
+t367	Go Out on Land
+371	To leave a town and explore on land, use {[Go Exploring]} at the city gate.^You cannot do so without a ship (a borrowed one will do).^To go out on land, you must hire crew (expedition members) at the port. Exploring on land also costs gold.^If you left through the city gate, you cannot go to sea until you return to the town where your fleet is.
+t374	What to Do During a Voyage
+375	How to Progress in the Game| - During the voyage
+378	During a voyage (at sea and on land) you can do the following.^What you do is up to you.
+379	Following Your Goal
+380	What you do depends on your goal.
+381	(A) {Look for Towns}^(B) {Earn Money by Trading}^(C) {Look for Unknown Discoveries}^(D) {Fight Enemies (Sea Battle)}^(E) {Fight Enemies (Land Battle)}^(F) {Search on Land}
+382	Things You Need to Do
+383	Depending on the state of your ships and crew, you need to load supplies, rest and so on.
+384	(A) {Get Water and Food}^(B) {Rest}^(C) {Repair Ships}
+385	Other Actions
+386	You can also change the number of crew on each ship and the formation used in battle.
+387	(A) {Change the Crew of Each Ship}^(B) {Change the Fleet's Formation}
+t388	Look for Towns
+392	Move your fleet (expedition) to other continents and towns. When you come near a town, you can go inside. Sometimes you will even find an undiscovered town.^To learn where a town is, use {[Town Info]} at a port. You can pay to be told its position (latitude and longitude).^At sea and on land you can see the positions of the towns you have visited.^Use {[Town Position]}.^You can land by bringing your ship close to the coast of a continent.^After landing, the crew of your fleet become the members of your expedition.
+393	{Q14: I can't get the ship to move well...}^{Q15: What if I can't enter a town?}
+t396	Earn Money by Trading
+400	Buy trade goods and look for a town that pays a high price for them.^Travel to many towns and find out their prices.^If you buy when prices are low and sell when they are high, the difference is your profit.^Trade goods have a shelf life. They lose their value when it reaches 0, so be careful.^Goods with a shelf life of 7 never lose their value, however many months pass.
+401	Finding Out Specialties and Prices
+402	Right-click in a town to open the menu.^Click {[... Info] - [Town Info]} to see information about the town you are in. Its Price Index shows the prices of trade goods and items. You can also see the town's specialty.^At 100%, everything is sold at its normal price.^At 90%, everything is sold 10% below its normal price.^At 110%, everything is sold 10% above its normal price.
+403	Buy goods when the Price Index is low and sell them when it is high to make a profit.
+t406	Look for Unknown Discoveries
+410	Besides towns there are ruins and other places on land. Ruins you have discovered, and those you are looking for under a contract, are shown on the screen. Undiscovered ruins are not shown.^When you enter ruins, you can get a discovery (evidence).^You may have to make a choice or clear a mini game to get it. Depending on the result, the game may be over. Be careful when you enter ruins.
+412	{Q16: The time limit of my contract passed while I was still searching...}^{Q17: I discovered some ruins before giving a presentation to a sponsor...}
+t415	Meeting an Enemy
+419	While traveling at sea or on land, you may meet other fleets or expeditions.^The following commands then appear. Click one of them.^If you fight back or fail to escape, a sea battle or land battle begins.
+420	Note: [Negotiate] and [Flee] can fail.
+421	Negotiate
+422	You pay gold to avoid a battle. The enemy may refuse to negotiate.
+423	Flee
+424	You flee. You do not always get away.
+425	Fight Back
+426	You fight.
+t429	Sea Battle: How It Goes
+432	Fight Enemies: How a Sea Battle Goes
+433	While traveling at sea, you may meet other ships.^A sea battle begins if you attack them or they attack you.^It goes as follows.
+434	(1) {Give orders to your fleet}^(2) {The battle begins}^(3) {The battle ends}
+436	Current Battle Situation
+437	Information about the player character (left) and the enemy (right).^You can compare their fighting abilities and the number of ships.^For each ability, the higher value of the player character and the First Mate is shown.^The First Mate's values are shown in red.^Ships is the total number of ships you have now.^The game is over when it drops to 0 or your flagship is sunk.^*
+439	Ship Information
+440	Information about each ship.
+443	Your Fleet (Flagship)
+444	The flagship of your fleet has the mark "A".^The game is over if your flagship is sunk.
+446	Your Fleet (Other Ships)
+447	The other ships of your fleet have no mark.
+449	Enemy Fleet (Flagship)
+450	The ships of the enemy fleet have the mark "E".^The enemy flagship also has the mark "A".^You win if you sink the enemy flagship.
+t451	Fight Enemies: Sea Battle
+455	This page explains how to fight a sea battle.
+456	Giving Orders to Your Fleet
+457	In a sea battle you tell your ships where to move.^Click a ship, then click the place it should move to.^The battle begins when you have given orders to all your ships or click [Set]. The exchange of fire runs by itself.
+458	Note: If you have a First Mate, you can leave the orders to them at the start of the battle. To take over command again, right-click and cancel this. To hand it over once more, click [NO] when you are asked whether to finish your orders.^Click the parts marked * to see an explanation.
+460	Right-click anywhere to see the {current battle situation}.^Move the cursor to a ship and right-click to see {information about that ship}.
+461	Retreating
+462	If the enemy fleet is too strong for you, retreat before your flagship is sunk. You then leave the battle and return to the sea.^To retreat, move your ship to the {"ESCAPE" mark}.
+463	Winning and Losing
+464	How to Win
+465	You win if one of these is true.^(A) The whole crew of the enemy flagship is wiped out.^(B) The enemy flagship is sunk (its durability drops to 0).^(C) The enemy flagship retreats.^(D) You win a duel.
+466	Note: In case (A) you may get booty from the remaining enemy ships.^  You can also capture the remaining enemy ships.^>In case (B) you can neither capture ships nor get booty.
+467	How You Lose
+468	You lose if one of these is true.^(A) Your flagship is sunk (its durability drops to 0).^(B) The whole crew of your flagship is wiped out.^(C) Your flagship retreats.^(D) You lose a duel.
+469	Note: The game is over when you lose, except in case (C).
+t473	Fight Enemies: How a Land Battle Goes
+477	While traveling on land, you may meet other expeditions.
+478	A land battle begins if you attack them or they attack you.
+479	A land battle goes as follows.
+480	(1) {Arrange your units}^(2) {Give orders to your units}^(3) {The battle begins}^(4) {The battle ends}
+482	Enemy Fleet (Other Ships)
+483	The ships of the enemy fleet have the mark "E".
+485	Compass
+486	Shows the directions and the wind.^The sword points in the direction of the wind.
+488	Retreat Mark ("ESCAPE" Mark)
+489	Move to this mark^to retreat on the next turn.
+491	Scroll Area
+492	Click the frame at the top, bottom, left or right^to scroll the screen in that direction (8 directions).
+494	Set / Cancel
+495	Click [Set] when you have finished giving orders.^Click [Cancel] to give them again.^The sea battle begins when you click [Set], or [YES] when asked whether to finish your orders.
+t496	Fight Enemies: Land Battle, Arranging Units
+500	When a land battle begins, choose the units that will fight.
+501	Arranging Units
+502	You arrange your units on this screen.
+503	Click the parts marked * to see an explanation.
+505	The units on the right do not take part in the battle. Those on the left do.^Choose up to six units on the right and place them in the slots on the left.^The unit of the Admiral (Invincible Admiral) must always take part.^You do not have to use all six slots.
+506	How to Do It
+511	Slots on the Left
+512	Drag a unit that should fight from the right side
+513	and drop it on one of these slots.^Or right-click a slot^and choose the unit from the list that appears.
+515	Units Left
+516	The number of units not taking part.^You cannot finish until the number for the Admiral^is 0.
+518	Units Not Taking Part
+519	These units do not take part in the battle.^Right-click here to see^a list of the positions of your units.
+521	Unit Name
+522	The name of the unit.
+524	Last Time / OK
+525	Click [Last Time] to use the same units as in your last battle.^Click [OK] when you have finished.
+527	Units Taking Part
+528	These units take part in the battle.^The number shows the health of the unit.^Right-click a slot^and choose the unit from the list that appears.
+530	Arranging by Drag and Drop
+531	(1) Drag a unit that should fight from the right side^      and drop it (release the button) on a slot on the left.^(2) Repeat (1).^(3) Click OK.
+532	Note: If there already is a unit in the slot chosen in (1), the two change places.^Note: In (1) you can also drag a unit from the left and drop it on the right side.
+534	Arranging by Right-Clicking (1)
+535	(1) Right-click a slot on the left^      to see a list of your units.^(2) Choose the unit that should fight from the list.^(3) Repeat (2).^(4) Click OK.
+536	Note: If there already is a unit in the slot chosen in (1), the two change places.
+538	Arranging by Right-Clicking (2)
+539	(1) Right-click a unit on the right^      to see a list of the positions.^(2) Choose a position. The unit is placed in that slot on the left.
+540	Note: If there already is a unit in that position, the two change places.
+t541	Fight Enemies: Land Battle, Fighting
+545	This page explains how to fight a land battle.
+546	Beginning the Battle
+547	When you have arranged your units, the land battle begins. Damage from enemy attacks reduces the number of your expedition members.^In a land battle, a list of commands appears. You choose one command each turn. A turn ends when the player character's units and the enemy's units have each acted once.^A battle lasts up to 10 turns.
+550	Right-click anywhere to see the {current battle situation}.
+552	If the enemy is too strong for you, retreat before the Admiral is defeated. You then leave the battle and return to the land.^To retreat, use [Retreat].
+555	You win if one of these is true.
+556	(A) You defeat the unit of the enemy leader.^(B) You win a duel.^(C) Your {player character} (Admiral) holds out for 10 turns (if the enemy attacked you).
+558	You lose if one of these is true.^(A) The player character (Admiral) is defeated.^(B) You retreat.^(C) You lose a duel.
+559	(D) You do not win within 10 turns (if you attacked the enemy).
+563	The Player Character's Units
+564	These are the player character's units.^The numbers show their health.^Attacks reduce their health.^A unit with 0 health retreats.
+565	Click a unit to see a description of it.
+567	Enemy Units
+568	These are the enemy's units.^The numbers show their health.^When you attack and deal damage, their health goes down.^A unit with 0 health retreats.^Click a unit to see a description of it.
+570	Battle Commands
+571	Commands give an order to all your units.^You use one command each turn.^In a turn, the player character's units (fleet) and the enemy's units (fleet)^act one after the other.
+574	Information about the player character's units (left) and the enemy's units (right).^You can compare their fighting abilities and the number of troops.^Troops is the total health of all units.^The game is over when it drops to 0.^*
+t575	The End of a Battle
+579	This page explains what happens after a battle.^When the battle is over, you may get booty.
+580	Sea Battles
+581	You gain gold, fame and booty (such as the enemy's cargo).^You may also add the remaining enemy ships to your fleet.^If there is booty, the plunder window appears.^Load as much as you need and click [OK].
+583	Land Battles
+584	You gain gold and fame. Your wounded soldiers also recover.
+585	If You Lose the Battle
+586	If you lose a sea battle or a land battle (unless you retreat), the game is over.
+t589	Play Mini Games
+593	When you discover ruins, a mini game may begin.^You must clear it to get the evidence of the discovery.^There are several kinds of mini games.^Read the instructions shown before the game to learn how to play.^You can right-click during a mini game to see the instructions again or to choose commands such as [Take Back a Move].^If you fail, the game may be over.
+594	Note: Once you have cleared a mini game, you can play it as often as you like from the next time you start the game.^>Click {[MINI GAMES]} in the main menu.
+t597	Search on Land
+601	Adventure is not found only at sea.^Bring your ship to the coast and go ashore to search on land.^Ruins are often far inland, so searching on land is a must.^There are also many towns that can only be reached by land.
+602	To go ashore, use {[Land]}.
+603	Remember Where Your Ship Is Anchored
+604	If you left your ship outside a town, for example on a coast, you must go back to it.^Do not forget where it is anchored.^If you left it in the port of a town, you must return to that town and sail from there.^You also cannot buy ships at a shipyard if your ships are not in the port of that town, except in the town where your home is.
+t607	Get Water and Food
+611	You may run short of water and food during a voyage.^If so, load supplies at the port of a nearby town, or land and look for them.^If there is water and food where you landed, you can take it on board.^Doing so raises the crew's {Fatigue}, but lowers their discontent.^To get supplies, bring your ship to the coast and use {[Land] - [Supply]}.
+t614	Rest (During a Voyage)
+619	{Q8: What happens when Fatigue builds up?}
+t622	Repair Ships
+626	Storms and attacks by enemy ships may damage your ships during a voyage.^If so, land or return to the port of a town to repair them.^Repairs need Materials. To repair a ship after landing, the player character or the First Mate must have Shipcraft at level 1 or higher.^Repairs restore the durability of the ship.^To repair a ship, use {[Land] - [Repair]}, or {[Repair]} at a shipyard.
+t631	Change the Crew of Each Ship
+635	If, for example, a ship in your fleet does not have the crew it needs, change the {assignment of the crew}.
+636	With fewer crew, water and food last longer.^To change the assignment, use {[Arrange]} at sea.
+640	Assignment of the Crew
+641	This divides your crew among the ships of the fleet again.^If a ship does not have enough crew to sail properly,^giving it more makes it faster.^The flagship has a great effect on the speed of the whole fleet.^Always give the flagship at least the crew it needs.
+t642	Change the Fleet's Formation
+646	You can change the positions of your ships (the formation) in battle.^The right formation gives you an advantage in battle.^To change the formation, use {[Formation]}.
+t649	Marriage and Heirs
+650	Getting More out of the Game
+653	If you become close to a woman in a tavern, you may be able to marry her.
+654	Winning a Woman's Heart
+655	To win a woman's heart, start by speaking to her.^That gives you a chance to court her.^Visit her again and again until her heart is yours.^Presents work well, too.^To speak to her, click a woman in a tavern and use {[Speak] - [Talk]}.^To give her a present, click a woman in a tavern and use {[Speak] - [Give a Present]}.
+656	Proposing Marriage
+657	When she has opened her heart to you, you can use {[Propose]} in the tavern. If your proposal succeeds, you marry her.^She then lives at your home.
+658	Have a Child
+659	When you are married, you can have children.^Use {[Have a Child]} at home.^You can have one son and one daughter.
+660	Raising Your Children
+661	Now you raise your children.^When your son is 10 years old, you can teach him skills.^He can only learn skills that the {player character} has learned. After he has taken over from you, he can learn other skills at guilds, churches and scholars' houses.^To teach him skills, use {[Education]} at home.
+662	Entrusting Your Dreams to Your Child
+663	When you grow old, entrust your dreams to your son and let him take over.^When he is 18 or older, use {[Next Generation]} at home.^A daughter cannot take over.^The player character's data (fame and so on) then changes and is passed on to your son as his abilities.
+t666	Follow the Course of History
+670	While your {player character} is on adventures, many other characters (navigators) are active in the world of the game. When someone discovers ruins or the like and is the first to report (announce) them to the world, this is recorded in the chronology.^The logbook records the discoveries of the player character.^With the chronology and the logbook you can see what other navigators are doing and which discoveries have been made.^To see your discoveries so far, use {[View Logbook]} at sea or on land.^To follow the course of history, use {[Chronology]} at home.
+t673	Look Back on Your Adventures
+677	The discoveries of the player character (except towns) are recorded in the logbook automatically. It shows you what you have discovered so far.^To see the logbook, use {[View Logbook]} at sea or on land.
+t682	Look at the Encyclopedia (Tutorial)
+685	Encyclopedia
+686	When you report a discovery to a {sponsor} or announce it at a port, it is entered in the encyclopedia at your home (name, description, discoverer and year of the report). You can then look at it as often as you like.^To see the encyclopedia, use {[Encyclopedia]} at home.
+687	If you have {legacy characters}, all their discoveries are entered in the encyclopedia as well.
+688	Watching the Movie of a Discovery
+689	Click {[Picture]} to watch the movie that was shown when the discovery was made.
+t692	Rewrite History
+696	The adventures of your {player character} come to a close when you use {[Retire]} at home. But that is not quite the end. You can then register the retired character as a {legacy character}. You can do the same if you start a new game while you still have a character in play.
+698	You can register a retired player character as a legacy character.
+700	If you have legacy characters, you can let them appear in the game. By beating them to their discoveries, you can break your own best records.
+702	To break a record, first look at the current records and set yourself a goal.
+704	To break a record, you must get in the other person's way or be faster yourself.
+706	{Q18: How can I beat Columbus (Cristobal Colon) to the discovery of the New World?}
+707	{Q19: What are legacy characters good for?}
+713	Registering a Legacy Character
+714	When you register the character you are playing as a legacy character, their actions (the history of their discoveries) are recorded.
+716	Letting Legacy Characters Appear in the Game
+717	If you have registered legacy characters, you can let them appear in the game. They act just as they did when they were player characters (they repeat the history of their discoveries).
+719	Checking the Records
+720	After you have started your second game, use [Chronology] at home.
+722	Breaking a Record
+723	There are two ways to break a record.
+724	(A) Achieve it earlier
+725	Achieve it before the date given in the chronology.^To be as early as possible, gather exact information in your first game.
+726	(B) Get in the record holder's way
+727	Record holders act as the chronology says, as long as their record is not broken. Find out from the chronology where they will go, then wait for them in a nearby town and get in their way.^If you speak to a record holder (historical figure) in a tavern, you can challenge them to a duel, for example.
+t728	Play Poker
+732	In taverns you can play {turn-over poker}.^If you win, you get gold.^To play turn-over poker, use {[Play Poker]} in a tavern.
+t735	Registering a Player Character
+736	Character Registration and Characters in the Game
+739	To start a new game, you must register the character you will play (the {player character}).^There are two kinds of player characters.^You choose one of them when you start the game.
+740	(A) Beginner's Characters
+741	These characters are already registered.^If you start the game with one of them, you learn the basics of the game as you play.
+742	(B) A New Character Made by You
+743	A character registered by you. At the start of the game you choose a job: Explorer, Hunter, Excavator or Conqueror. The skills you start with depend on the job. You also choose your nationality: Portugal or Spain.
+744	Choosing from the Menu
+745	Click [NEW GAME] in the {main menu} to open a menu.^To play a ready-made character, click {[Start with a ready-made character (EASY)]}. To make your own, click {[Create a new character (NORMAL)]}.
+t748	Ready-Made Characters
+751	Beginner's Characters
+752	If you chose [Start with a ready-made character (EASY)] when {registering a player character}, you can choose one of these two characters.
+t754	Decide the Profile
+755	Character Registration and Characters in the Game| - Creating a new character
+756	^If you chose [Create a new character (NORMAL)] when {registering a player character}, the {player character} screen appears. Enter the details there.
+758	Here you decide the profile of your player character.
+764	Face
+765	Choose a face with « / ».
+767	Last Name / First Name
+768	Enter the last name and first name.^Click here, or move the black cursor here with the TAB key.^You can then type the names on the keyboard.^Or click "List" and choose the names from a list.
+770	List
+771	Choose the last name and first name from a list.
+773	Age
+774	Enter the age.^Click here, or move the black cursor here with the TAB key.^You can then type the number on the keyboard.^Click the calculator mark to enter it with the mouse.
+776	Date of Birth
+777	Enter the date of birth.^Click here, or move the black cursor here with the TAB key.^You can then type the numbers on the keyboard.^Click the calculator mark to enter them with the mouse.
+779	Blood
+780	Choose A, B, O or AB.
+782	Nationality
+783	Choose Portugal or Spain.^The goal of the game and the place where you start^(your own country) depend on this choice.
+785	Calculator Mark
+787	Click it to open the calculator.^Use the calculator to enter the number.
+790	Click it to open the screen^for entering a name.
+792	Back / Next
+793	Click [Back] to stop^and return to the previous screen.^Click [Next] when you have entered everything.
+t794	Enter a Name from the Letter List
+800	You can also type on the keyboard:^letters, Backspace and the arrow keys.^Enter = [OK], Esc = [Back].
+t803	Decide the Basic Abilities
+806	Decide the Basic Abilities and the Job
+807	Here you decide the abilities your {player character} starts with, and the job.^The abilities change during the game for many reasons.^The job affects how the game goes.
+810	Setting the Abilities
+811	Each ability affects how the game goes.^With low Wits in particular, you can learn fewer skills.^It is best to make Wits high.^But keep an eye on the balance with the other abilities as well.
+812	Note: If the abilities or bonus points are low, click [Back], then click [Next] on the screen that appears. The values change. Repeat this until you get high ones.^Note: A young character has more Health and Might. An older one has more Wits and Charm.
+813	Setting the Job
+814	Choose one of four jobs: Explorer, Hunter, Excavator or Conqueror.^The skills you start with depend on the job.^The job also decides which discoveries are easy to find and which events happen in the game.
+818	Job
+819	Choose one of four jobs: Explorer, Hunter, Excavator or Conqueror.^When you click one, its features are shown in the information area (at the bottom of the screen). They help you to choose.
+821	Input Field
+822	Shows the letters chosen from the list.^New letters are inserted at the black cursor.
+824	Cursor Buttons
+825	Move the place where letters are entered^(the black cursor).^It moves one letter in the direction of the arrow.
+827	Letter List
+828	Shows the letters you can enter.^The English version has^one page of letters.^Click a letter^to add it to the input field.
+830	OK / Back
+831	Click [OK] when you have finished,^or [Back] to stop without entering a name.
+833	Page Buttons (Japanese Version Only)
+834	The Japanese version has buttons here^to switch between pages of letters.
+835	Hira>>Hiragana, symbols^Kana>>Katakana, symbols^ABC>>Latin letters, symbols^Kanji>>Kanji
+837	Del
+838	Deletes the letter at the black cursor.
+840	Abilities of the Player Character
+841	The abilities of the character you play^(the Admiral).
+843	Up / Down Buttons
+844	The up arrow raises a value by 1.^The down arrow lowers a value by 1.^You cannot go below the starting value.
+846	Bonus Points
+847	The points you can still add to the abilities.
+t848	Decide the Skills
+852	Here you decide the skill levels of your {player character}.
+855	About Skills
+856	Skills add to the abilities of the player character.^Higher levels give you an advantage in the game.^Which skills you need depends on how you want to play.^For adventure, raise History, Navigation, Seamanship and the languages.^For trade, raise Accounting and Navigation.^For battle, raise fighting skills such as Swordplay and Gunnery.
+860	Skill Levels of the Player Character
+861	How well the character you play (the Admiral) has learned each skill.^The number is the current level. The number in brackets is^the level before you added bonus points.^It depends on the job you chose.^The highest level is 3. Skills at level 0^have not been learned at all.
+864	The points you can still add to the skills.^Each further level^costs more points.^Raise a skill to level 1|: 1 point^Raise a skill to level 2|: 2 points^Raise a skill to level 3|: 3 points
+866	Scroll Bar
+867	Moves the list to show hidden text.^It can only be used with the mouse.
+t870	Check Your Data
+874	All the data you have entered is shown.^Check that it is correct.^Click [OK] to accept it, or [Back]^to enter it again.
+t877	Registering a Legacy Character
+881	When you register the character you are playing as a legacy character, their actions (the history of their discoveries) are recorded.^You can let a registered legacy character appear in the game when you play with your next new player character.^You can have up to five legacy characters.^For the steps, see "Registering a Legacy Character" under Related Topics.
+882	Note: If you already have 5 legacy characters, you must delete all of them before you can register the character you are playing. If you do not want to delete them, delete the character you are playing instead.^Note: A beginner's character cannot be registered as a legacy character.
+884	{Q19: What are legacy characters good for?}^{Q20: When I tried to register the character I am playing as a legacy character, I was asked whether to delete all the old legacy characters...}^{Q21: How do I register as many legacy characters as possible?}
+t887	Letting Legacy Characters Appear
+891	Legacy characters who appear in the game act just as they did when they were player characters (they repeat the history of their discoveries).^If you register a legacy character when you start a new game (or already have one), you can choose whether legacy characters appear in the game.
+892	Note: If you have legacy characters but did not let them appear in the game, you must delete all of them before you can register the character you are playing. If you do not want to delete them, delete the character you are playing instead.^Note: If you already have 5 legacy characters and let them appear in the game, you cannot register the character you are playing as a legacy character. If you want to register that character, play without letting the legacy characters appear.
+893	Note: If you choose a beginner's character as your player character, legacy characters do not appear in the game.
+t898	People You Meet on Your Adventures
+902	The player character meets many people on adventures.^They are called supporting characters.
+903	(A) People in towns who give you information, such as shopkeepers and customers.^(B) Women in taverns (you may be able to marry one).^(C) Navigators of many countries (they may join you if you negotiate).^(D) Sponsors (they fund your adventures).^(E) Inspectors (they come along to watch over your adventure).^(F) Historical figures (Vasco da Gama and others).
+904	Note: There is also the crew that sails the ships (on land, the expedition members). You cannot leave port unless you hire a crew there.
+t907	People Who Join You on Your Adventures
+911	You cannot sail alone.^Gather companions for your voyage in taverns and inns.^They will help your {player character}.
+917	With a higher Surveying level, the Surveyor can find towns over a wider area.
+t923	Historical Figures You Meet (1)
+927	You meet many navigators on your adventures.^Here are those who made their names in history.^Use this as a guide when you try to rewrite history.
+t931	Historical Figures You Meet (2)
+t939	Select, Confirm and Cancel
+940	Controls
+943	You play this game with the mouse or the keyboard.
+944	Select
+945	Mouse
+946	Move the mouse cursor to the thing you want to select.
+947	Keyboard
+948	Use the [TAB] key to change items, and [8], [2], [4] and [6] to move the cursor up, down, left and right.
+949	OK
+951	Click [OK] or the item itself.
+953	Press [Enter] or [Space].
+954	Cancel
+956	Click [Cancel] or [Back].
+958	Press [Esc].
+959	Opening the Menu
+961	Right-click. The menu of commands appears.
+963	Press [0]. The menu of commands appears.
+964	Going On (Sometimes Also Confirm)
+966	Click [OK].
+968	Press [Enter] or [Space] while [OK] is shown. This is also used when entering numbers, for example when buying and selling.
+t971	See Information That Does Not Fit
+975	If there is too much information for the screen, use the scroll bar to see the rest.
+977	There are three ways to use the scroll bar.
+978	(A) Drag the scroll box *. The screen scrolls as far as you move the box.^(B) Click * or * to scroll one screen in that direction.^(C) Click above or below the scroll box to move the box there. The screen scrolls as far as the box moves.
+979	Note: On the keyboard, use the up and down arrow keys to scroll.
+t980	Call Up Commands
+984	Some commands in the game are opened with a right-click.^Right-click on the following screens to see commands.^At sea and on land, commands only appear when you right-click.^On the keyboard, press [0].
+985	{Town}^{Town (Building)}^{At Sea}^{On Land}^{Land Battle}
+t988	Town Commands 1 (Right-Click)
+991	Town Commands (Right-Click)
+992	Move the mouse cursor to a place without buildings or people^and right-click to see these commands.
+994	[Enter Map Point] shows a list of buildings.^Choose a building to go inside.^[Quit Game] takes you back to the main menu.^[Back] closes the menu of commands.^The other commands show all kinds of information.
+t997	Town Commands 2 (Right-Click)
+1000	Building Commands (Right-Click)
+1001	Move the mouse cursor to a building and right-click to see these commands.
+1003	[Go Inside] takes you into the building.^[Back to Town] closes the menu of commands.
+t1006	Sea Commands (Right-Click)
+1010	These commands are used at sea. Right-click to see them.
+1012	Normally you see [Info], [Arrange], [Formation], [Town Position], [View Logbook] and [Options].^Near land, [Land] is added. Near a town, [Enter "(town name)"] is added.
+t1015	Land Commands (Right-Click)
+1019	These commands are used on land. Right-click to see them.
+1021	Normally you see [Info], [Town Position], [View Logbook] and [Options].^Near your ship, [Board] is added. Near a town, [Enter "(town name)"] is added.
+t1024	Land Battle Commands (Right-Click)
+1028	These commands can be used in a land battle in addition to those on the screen.^Right-click while choosing a command to see them.
+t1032	Enter Numbers
+1036	To set the amount of supplies or the number of trade goods to buy, enter a number in one of the following ways.
+1037	With the Calculator
+1038	When you can use the calculator, a {calculator mark} is shown.^Click it to open the calculator.
+1041	By Right-Clicking
+1042	You can also enter certain numbers by right-clicking.^Right-click on the screen where you enter a number.^One right-click enters half of the highest possible value.^Two right-clicks enter the highest possible value.^Three right-clicks set it to 0 (or 1).
+1043	With the Keyboard
+1044	Select the field to the left of the calculator mark and type the number on the numeric keypad.
+1048	Number Display
+1049	Shows the number you have entered.
+1051	Number Buttons
+1052	Enter the number you click.
+1054	AC Button
+1055	Sets the number to 0.
+1057	DEL Button
+1058	Deletes the digits one by one, starting from the right.
+1060	MAX / MIN Buttons
+1061	MAX enters the highest possible value.^MIN enters the lowest possible value.
+1063	ENTER / CANCEL Buttons
+1064	ENTER confirms the number you have entered.^CANCEL discards it.
+t1065	Move Your Ship
+1069	Use the mouse or the numeric keypad.
+1070	Sailing and Stopping
+1071	With the Mouse
+1072	At sea, click any point on the sea. The ship begins to move.^Click any point on the sea while the ship is moving to stop it.^Click again to go on.
+1073	With the Keyboard
+1074	At sea, press [5]. The ship begins to move.^Press [5] while the ship is moving to stop it.^Press [5] again to go on.
+1075	Moving
+1076	The wind blows at sea.^Keep an eye on its direction and steer your ship well.
+1078	The ship moves toward the mouse cursor.
+1080	Press a key on the numeric keypad to move the ship in that direction.
+t1083	Move on Land
+1088	Walking and Stopping
+1090	On land, click any point on the land. The expedition begins to move.^Click any point on the land while it is moving to stop it.^Click again to go on.
+1092	On land, press [5]. The expedition begins to move.^Press [5] while it is moving to stop it.^Press [5] again to go on.
+1095	The expedition moves toward the mouse cursor.
+1097	Press a key on the numeric keypad to move the expedition in that direction.
+t1101	What You Can Do in Towns
+1102	Commands Used in Towns
+1105	On the town screen you can speak to people and go into buildings.
+1108	On the town screen, click a building to go inside, or a person to speak to them.^Right-click anywhere else to see the {town commands}.^{[Enter Map Point]} shows a list of buildings. Choose one to go inside. The information commands show information about people, hints and more.
+1110	{Buildings in Towns}^{The Course of the Game}^{Town Commands (Right-Click)}^{Voyage Information}^{View Information}^{Nautical Chart / Local Map}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Choosing the Information Shown}
+1113	People in Town
+1114	Click a person to hear what they have to say.
+1116	Buildings
+1117	Move the mouse cursor to a building to see its name.^Click it to go inside.^Right-click a building to see^[Go Inside] and [Back to Town].^Click [Go Inside] to enter the building.^Click [Back to Town] to return to the town screen.
+1119	Building Name
+1120	When you move the mouse cursor to a building,^its name is shown.
+t1121	Buildings in Towns
+1125	There are the following buildings in towns.
+1126	{Library}>Get hints for adventures.^{Palace}>Get funds for adventures. You may not be let in if your fame is low.^{Mansion, Trading House, Scholar's House}>Get funds for adventures. You may not be let in if your fame is low. In some of them you can also learn skills.^{Church}>Get funds for adventures and learn skills.^{Guild}>Learn skills. Sometimes you are offered a job.^{Tavern}>Drink, play poker and hire navigators.
+1127	{Inn}>Rest, and save your progress.^{Market}>Buy and sell items.>^{Trading Post}>Buy and sell trade goods.^{Home}>Rest, save your progress, and look at the chronology and the encyclopedia.^{Port}>The way from the town to the sea. Prepare to set sail here.^{Shipyard}>Buy, sell, refit and repair ships.^{City Gate}>The way into and out of the town. From here you can go out on land.
+1128	Note: There are other buildings too, such as mosques, governor's offices, embassies, government offices and temples.
+t1131	Library Commands
+1132	Commands Used in Towns| - Library Commands
+1135	At the library you read books and get hints for adventures.^You cannot give a presentation to a {sponsor} until you have read books at a library.^The library commands are as follows.
+1137	Read the books in the library.
+1138	Leave
+1139	Leave the library and return to the {town screen}.
+t1142	Read
+1146	Read the books in the library.^Books give you hints for adventures.^With these hints you can give a {sponsor} a presentation about the goal of your adventure.
+1150	Choosing a Book by Clicking
+1151	(1) Use [Read]. The bookshelf appears.^(2) Move the mouse cursor to a book to see its title.^      Click the book you want to read.^(3) The book opens. Click a {"turn page" button} in the corner of the book (or near it) to turn the pages back and forth.^      If there is no "turn page" button, there are no other pages.
+1152	Choosing a Book from the Menu
+1153	Right-click to open the menu,^then click the book you want to read in the list.
+1154	About the Colors of the Books
+1155	The books have three colors that show their kind.
+1156	Blue|: a book you can get information from.^Red|: a book you cannot understand because your skills are too low.^Green|: a book you cannot read, or one you have already read.
+1160	"Turn Page" Button
+1163	Title and Author (or Source)
+1164	The title and author of the book.^They are shown when you move the mouse cursor to the book.^If your skills are too low to read the book, the letters are not shown correctly.
+1166	Books
+1167	These are the books.^Click one to open it.
+t1168	Mansion, Trading House and Scholar's House Commands
+1169	Commands Used in Towns| - Mansion, Trading House and Scholar's House Commands
+1172	In mansions, trading houses and scholars' houses (and embassies, government offices and so on) you make adventure contracts with {sponsors}.^To make a contract, you must first gather hints for an adventure at a library. When the adventure is over, you report the results here.^The commands are as follows.
+1174	Give a sponsor a presentation about the goal of your adventure.
+1176	Borrow a ship from your sponsor.
+1177	Note: This command appears if you did not borrow a ship when you made the contract.
+1179	Cancel the contract with your sponsor.
+1181	Dump the inspector overboard and make a contract with another sponsor.
+1183	Decide not to dump the inspector overboard.
+1185	Report the results of the adventure to your sponsor.
+1187	Give the inspector an item as a bribe.
+1189	Learn skills.
+1190	Leave
+t1194	Presentation (Mansion, Trading House, Scholar's House)
+1197	Presentation
+1198	Give a {sponsor} a presentation about the goal of your adventure.^If the adventure is hard to achieve, the sponsor may refuse.
+1200	(1) Use [Presentation].^(2) The possible goals are listed. Click the one you want to present.^(3) If the sponsor is interested, you are offered {contract terms}.^      Use [Accept] to agree to them, or [Negotiate] if you are not happy with them.^(4) If you use [Accept], the contract is made.^      If you use [Negotiate], choose [Increase Funds] or [Extend Deadline].^(5) After you negotiate, the sponsor names new terms and the contract is made.
+1201	(6) You are asked whether you want to borrow a ship. If so, click [YES]. You collect the ship at the port.
+1202	Note: You cannot refuse the terms the sponsor names after you negotiate.
+1204	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Mansion, Trading House and Scholar's House Commands}
+t1205	Borrow Ships (Mansion, Trading House, Scholar's House)
+1208	Borrow Ships
+1209	Borrow a ship from your {sponsor}.^Even if you did not borrow one when you made the contract, you can visit the sponsor during the contract and borrow one.^You collect the ship at the port with {[Arrange Fleet] - [Add Ship]}.
+1212	{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Mansion, Trading House and Scholar's House Commands}
+t1213	Cancel Contract (Mansion, Trading House, Scholar's House)
+1216	Cancel Contract
+1217	Cancel the contract with your {sponsor}.^You may be punished for this.
+1218	Note: This command appears if you have a contract with the sponsor.
+t1221	Dump the Inspector Overboard (Mansion, Trading House, Scholar's House)
+1224	Dump the Inspector Overboard
+1225	Dump the inspector overboard and make a contract with another {sponsor}.^If you do this, pursuers may attack you.
+1226	Note: This command appears if you visit another sponsor while you have a contract.
+t1229	Think Again (Mansion, Trading House, Scholar's House)
+1232	Think Again
+1233	Decide not to dump the inspector overboard.^After that you can only use {[Report]}.
+t1236	Report (Mansion, Trading House, Scholar's House)
+1239	Report
+1240	Report the results of the adventure to your {sponsor}.^You need the evidence of the discovery for the report.^You get it when you find the discovery.
+1241	Note: This command appears after you have made the discovery or the time limit has passed.
+1243	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Mansion, Trading House and Scholar's House Commands}
+t1244	Bribe Inspector (Mansion, Trading House, Scholar's House)
+1247	Bribe Inspector
+1248	Bribe the inspector and give the sponsor false evidence.^This is useful if you want to keep the evidence for yourself.^To bribe the inspector, you need a fake of the evidence and gold.^If it works, the inspector puts in a good word for you with the {sponsor}.
+1249	Note: This command appears if you have the evidence of a discovery and a fake of it.
+t1252	Training (Mansion, Trading House, Scholar's House)
+1255	Training
+1256	Learn skills. Each building teaches different skills.^Learning a skill takes some time and gold, depending on the skill.
+1258	(1) Use [Training].^(2) The skills you can learn are listed. Click the one you want to learn.
+1259	Note: You can only learn a certain number of skills. It depends on your Wits.
+1263	Contract Terms
+1264	The advance, the time limit and the reward.^You receive the reward if you complete the contract within the time limit.^To complete it, you must report the results of the adventure to the sponsor.
+t1265	Palace Commands
+1266	Commands Used in Towns| - Palace Commands
+1269	In palaces you make adventure contracts with {sponsors}.^To make a contract, you must first gather hints for an adventure at a library. When the adventure is over, you report the results here.^You are not let into a palace unless you have a certain amount of fame.^The palace commands are as follows.
+1285	Leave
+1286	Leave the palace and return to the {town screen}.
+t1289	Presentation (Palace)
+1299	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Palace Commands}
+t1300	Borrow Ships (Palace)
+1307	{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Palace Commands}
+t1308	Cancel Contract (Palace)
+t1316	Dump the Inspector Overboard (Palace)
+t1324	Think Again (Palace)
+t1331	Report (Palace)
+1338	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Palace Commands}
+t1339	Bribe Inspector (Palace)
+t1347	Church Commands
+1348	Commands Used in Towns| - Church Commands
+1351	In churches you make adventure contracts with {sponsors}.^To make a contract, you must first gather hints for an adventure at a library. When the adventure is over, you report the results here.^You can also learn skills.^The church commands are as follows.
+1369	Leave
+1370	Leave the church and return to the {town screen}.
+t1373	Presentation (Church)
+1383	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Church Commands}
+t1384	Borrow Ships (Church)
+1391	{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Sponsor Info}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Church Commands}
+t1392	Cancel Contract (Church)
+t1400	Dump the Inspector Overboard (Church)
+t1408	Think Again (Church)
+t1415	Report (Church)
+1422	{Ask for Support}^{Make a Contract}^{Report the Results}^{Cancel a Contract}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Church Commands}
+t1423	Bribe Inspector (Church)
+t1431	Training (Church)
+1435	Learn skills. Each church teaches different skills.^Learning a skill takes some time and gold, depending on the skill.
+t1441	Guild Commands
+1442	Commands Used in Towns| - Guild Commands
+1445	At guilds you learn skills and take on jobs.^The guild commands are as follows.
+1448	Leave
+1449	Leave the guild and return to the {town screen}.
+t1452	Training (Guild)
+1456	Learn skills. Each guild teaches different skills.^Learning a skill takes some time and gold, depending on the skill.
+t1462	Tavern Commands
+1463	Commands Used in Towns| - Tavern Commands
+1466	In taverns you can do many things: gather information, hire navigators, court women... If you get stuck on an adventure, be sure to come here.^The tavern commands are as follows.
+1468	Get information about a discovery from the barkeep.
+1469	Note: Only possible while you have an adventure contract. You get more detailed information when the discovery is nearby.
+1471	Drink.
+1472	Note: The menu of commands shows the names of the drinks.
+1474	Gamble at {turn-over poker}.
+1476	Change the posts of the navigators you have hired.
+1477	Leave
+1478	Leave the tavern and return to the {town screen}.^^Click a person in the tavern to see these commands.
+1479	{Buy a Drink / Speak (Women)}
+1480	Speak to a woman in the tavern.
+1481	Note: This command appears when you click a woman in the tavern.
+1482	{Buy a Drink / Speak (Men)}
+1483	Buy the person a drink to put them in a good mood.
+1484	Note: This command appears when you click the barkeep or a navigator.
+1486	Stop speaking to the customer.
+1487	Note: This command appears when you click a person in the tavern.
+t1490	Ask for News (Tavern)
+1493	Ask for News
+t1498	Drink (Brandy, Wine...)
+1502	After a drink it is easier to get information from the barkeep.^But if you drink too much, you may pass out and be robbed of your gold. Be careful not to overdo it.
+t1506	Play Poker
+1510	Gamble at turn-over poker. If you win, you get gold.^In turn-over poker the players show their hands one card at a time and enjoy the bluffing.^Poker is a game in which players compete with hands made of five cards. Show your cards in a clever order and pretend to have a strong hand, and you can win even with nothing.
+1514	(1) Use [Play Poker] in a tavern.^(2) The going stake is shown. If you agree, choose [YES].^(3) When the cards have been dealt, click the cards you want to keep. You can also right-click and click them in the menu.^      The cards you chose are marked "HOLD".^(4) Choose [OK] to exchange the others.^(5) Click Call, Raise or Fold, then click one card to show to your opponent. Click [OK].^(6) Repeat (5) until one player folds.
+1515	      When all cards have been shown, the stronger hand wins.^(7) The winner becomes the dealer. A dealer who wins stays the dealer.^(8) After each game you are asked whether to go on.^      Click [NO] to stop.^      You cannot stop while you are the dealer.
+1517	{Play Poker}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Tavern Commands}
+1519	Player Character
+1520	This is the player character.
+1522	Opponent
+1523	This is your opponent.
+1525	Stake of the Player Character (Opponent)
+1526	The gold the player character (opponent)^is betting now.
+1528	The Player Character's Hand
+1529	The cards the player character holds.
+1531	Commands
+1532	The commands shown depend on the situation.^They are as follows.
+1533	Suit Sort>Sorts the cards by suit from the left (clubs, diamonds, hearts, spades).^Sort>>Sorts the cards by number from the left, lowest first.^Undo>>Takes back your last choice (input).^Call>>Matches the opponent's stake.^Raise>>Raises the stake. Enter the amount with the calculator.^Fold>>Gives up the game.
+1536	Click [OK] when you have finished.
+1538	Gold / Stake
+1539	Your gold and the going stake.
+1540	The stake goes up when a player uses [Call] or [Raise].
+1542	Dealer Mark
+1543	This mark is shown while you are the dealer.^*
+t1544	Assign Crew (Tavern)
+1547	Assign Crew
+1550	(1) Use [Assign Crew].^(2) The posts are shown on the left.^      Click the line of the post you want to give out.^(3) Click the name of the officer for this post.
+1552	While giving out posts, you can look at information about your officers.
+1554	(1) Move the mouse cursor to the name of the officer and right-click.^(2) A menu appears.^(3) Use [View Info] in the menu.
+t1557	Speak / Buy a Drink (Women) (Tavern)
+1560	Speak / Buy a Drink (Women)
+1561	Speak to a woman in the tavern.^[Speak] / [Buy a Drink] has the following commands.
+1563	Talk
+1564	Talk with the woman.
+1565	Flirt
+1566	Flirt with the woman.
+1567	Give a Present
+1568	Win the woman's heart with a present.^This is only possible if you have an item you can give away.
+1569	Note: This command appears if you have an item you can give as a present.
+1570	Propose
+1571	Ask the woman to marry you. If all goes well, you are married.
+1572	Note: This command appears when you have become fairly close to the woman.
+1573	Leave
+1574	Leave the woman you spoke to.
+t1577	Speak / Buy a Drink (Men) (Tavern)
+1580	Speak / Buy a Drink (Men)
+1581	Buy the person a drink to put them in a good mood. They may then give you useful information or be willing to negotiate.^[Speak] / [Buy a Drink] has the following commands.
+1584	Get information about discoveries and adventures.
+1585	Hire
+1586	Hire a navigator who has no job. When hiring, you choose the {post}.
+1587	Challenge to a Duel
+1588	Get in the person's way, for example by challenging them to a duel.^By hindering their actions you can change history.
+1589	Note: This command appears if the person is a historical figure or a {legacy character}.
+1591	Leave the person you spoke to.
+t1594	Ignore (Tavern)
+1597	Ignore
+1598	Stop speaking to the customer or navigator.
+1603	Turn-Over Poker
+1604	A highly strategic poker game in which you show your hand one card at a time.^If you show the cards in a clever order,^you can win even with an empty hand.
+1606	Posts
+1607	First Mate, Navigator, Surveyor and Interpreter.
+t1608	Inn Commands
+1609	Commands Used in Towns| - Inn Commands
+1612	At inns you recover from Fatigue, save and load data, and give your officers posts.^Use them as resting places during your adventures. If you want to stop playing, be sure to come here and save.^The inn commands are as follows.
+1614	Rest and recover from {Fatigue}.
+1616	Change the {posts} of the navigators you have hired.
+1618	{Save} (suspend), {load} or {quit} the game.
+1619	Leave
+1620	Leave the inn and return to the {town screen}.^^Click a person in the inn to see these commands.
+1622	Speak to a customer or the innkeeper.
+1623	Note: This command appears when you click a person in the inn.
+1628	Do odd jobs at the inn to earn gold.
+1629	Note: This command appears when you have 100 gold or less.
+t1632	Lodging
+1637	A month passes while you rest.
+t1640	Assign Crew (Inn)
+t1653	Options (Inn)
+1656	Options
+1657	Save, load or quit the game.^[Options] has the following commands.
+1658	Save (Cancel)
+1659	Saves the game. Anywhere except at home and in your own country it is called [Cancel]. In that case the game is saved and you return to the main menu.
+1660	Note: Data saved with [Cancel] is lost when you load it. If you load it, go on playing and then load once more, you start from the point where you last saved at home (or at an inn in your own country).
+1661	Load
+1662	Loads the game. The data you saved last is loaded.
+1663	Quit Game
+1664	Quits the game.
+1665	Back to Game
+1666	Goes on with the game.
+t1669	Speak (Inn)
+1672	Speak
+1673	Speak to a customer or navigator in the inn.^Depending on the person, you can also hire them or challenge them to a duel.^There are the following commands.
+1676	Get information about adventures.
+1678	Hire a navigator who has no job. When hiring, you choose the {post}.
+t1686	Ignore (Inn)
+1690	Stop speaking to the customer or navigator.
+t1694	Odd Jobs
+1698	Do odd jobs at the inn for one year to earn gold.^This is only possible at an inn in a town, when you have 100 gold or less.
+1701	{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Inn Commands}
+1703	Save
+1704	This records the progress of your adventure.^You can then go on playing from that point.^To go on, load the game.^You can save at home or at an inn in your own country.
+1705	Note: You can load data saved with [Save] as often as you like, but data saved with [Cancel] only once.
+1708	This calls up the progress of your adventure.^You can go on playing from the point where you saved.
+1711	This ends the game without saving.^All data that has not been saved is lost.^If you want to keep your progress, save before you quit.
+1713	Fatigue
+1714	Fatigue rises while you travel at sea or on land.^When it is high, your crew begin to collapse.
+t1715	Market Commands
+1716	Commands Used in Towns| - Market Commands
+1719	At markets you buy and sell items.^The market commands are as follows.
+1721	Buy items.
+1723	Sell items.
+1724	Leave
+1725	Leave the market and return to the {town screen}.
+t1728	Buy (Market)
+1731	Buy
+1734	(1) Use [Buy].^(2) A list of items appears.^(3) Click the item you want to buy to see a description of it.^      When you have read it, click [OK].^(4) Click [OK].
+t1737	Sell (Market)
+1740	Sell
+1743	(1) Use [Sell].^(2) A list of the items you can sell appears.^(3) Click the item you want to sell. You are asked whether you accept the price.^(4) Click [OK].
+1745	{Buy / Sell Items}^{List of Items}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Market Commands}
+t1746	Trading Post Commands
+1747	Commands Used in Towns| - Trading Post Commands
+1750	At trading posts you buy and sell trade goods.^You can also get information about the town's specialty.^The trading post commands are as follows.
+1752	Buy and sell trade goods.
+1754	Hear information about trade goods.
+1755	Leave
+1756	Leave the trading post and return to the {town screen}.
+t1759	Trade
+1763	Buy and sell trade goods.^The prices change with the Price Index.
+1767	(1) Use [Trade].^(2) The purchase window appears.^      If there are trade goods on your ships, the sales window appears as well.^(3) Click the goods you want to buy or sell.^(4) Enter the amount to buy or sell.^(5) The trade balance window shows the result of the trade (load weight, capacity, gold). If something is shown in red, you are over your capacity or your budget and cannot buy.^(6) Check the trade balance window, then click [OK].
+1769	{Buy / Sell Trade Goods}^{Earn Money by Trading}^{Enter Numbers}^{List of Trade Goods}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Trading Post Commands}
+1771	Trade Goods You Can Buy
+1772	The goods sold at this trading post.^They differ from place to place.^The town's own specialty is cheaper here than in other towns.
+1774	Trade Goods You Can Sell (on Your Ships)
+1775	The trade goods on your ships.^You can sell them at a trading post.^The price paid for specialties in particular differs from town to town.^The prices also change with the Price Index.
+1777	Item
+1778	The name of the goods.
+1780	Unit Price
+1781	The price of one unit.^It changes with the Price Index.
+1783	Weight
+1784	The weight of one unit.
+1786	Supply / Load
+1787	Supply is the amount of the goods on sale here.^If you buy all of it, you cannot buy any more until next month.^Load is the amount of the goods on your ships.
+1789	Buy / Sell Quantity
+1790	Buy quantity is the amount you are buying.^Sell quantity is the amount you are selling.
+1792	Cost / Sales
+1793	Cost is the total price of the goods you buy.^Sales is the total price of the goods you sell.
+1795	Added / Removed Weight
+1796	Added weight is the weight you gain by buying.^Removed weight is the weight you lose by selling.
+1798	Weight / Capacity
+1799	The load weight / maximum load weight and the load capacity / maximum load capacity after the trade.^They turn red when they are over the maximum.^In that case, buy less.
+1801	Spent / Income / Gold
+1802	Spent is the total price of the goods you buy.^Income is the total price of the goods you sell.^Gold is what you have now (before the trade).
+t1803	Talk
+1807	Hear information about trade goods.^You can learn what the town's specialty is.^You can also see this under {[... Info] - [Town Info]}.
+t1810	Home Commands
+1811	Commands Used in Towns| - Home Commands
+1814	At home you save and load the game, keep savings and store items.^You can also look back on your adventures and start a family.^The home commands are as follows.
+1818	Store items and take them out.
+1820	Deposit and withdraw gold.
+1822	Look at the encyclopedia.
+1824	Look at the chronology.
+1826	End the adventures of your {player character} and register them as a legacy character.
+1830	Have a child.
+1831	Note: Possible after you have married.
+1833	Teach your son skills.
+1834	Note: Possible when your son is 10 or older.
+1836	Let your son take over. He becomes the player character.
+1837	Note: Possible when your son is 18 or older.
+1838	Go Out
+1839	Leave your home and return to the {town screen}.
+t1842	Rest (Home)
+1845	Rest
+1847	Resting takes a month or more.
+1848	Rest for a Month
+1849	Rest for one month.
+1850	Long Rest
+1851	Rest for 1 to 12 months, as long as you like. You choose the number of months.
+t1854	Storage
+1858	Store items at home.^You can also take them out or exchange them.^You can only carry up to 16 items.^Before you run out of room, store your precious items and those you will not use for a while.
+1862	To Store an Item
+1863	(1) Use [Storage] at home.^(2) Under Carried Items, click the item to store.^(3) Click an empty line under Stored Items.^(4) Click [Exchange]. The item moves to Stored Items.
+1864	Note: You can also swap items. In step (3), click the item you want in exchange.
+1865	To Take Out an Item
+1866	(1) Use [Storage] at home.^(2) Under Stored Items, click the item to take out.^(3) Click an empty line under Carried Items.^(4) Click [Exchange]. The item moves to Carried Items.
+t1870	Savings
+1874	Put gold into your savings.^You can also withdraw the gold you have deposited at home.
+1877	(1) Use [Savings].^(2) Use [Deposit] or [Withdraw].^(3) Click the {calculator mark}. The calculator appears.^(4) Enter the amount to deposit (withdraw).^(5) Click [OK].
+t1880	Encyclopedia (Commands)
+1884	Look at the encyclopedia. It shows information about your discoveries and the movies that were shown when they were made.
+1885	For each discovery it gives the name, a description, the discoverer and the year of the report.
+1888	Normal Use
+1889	(1) Use [Encyclopedia]. The bookshelf appears.^(2) Move the mouse cursor to a volume to see its title.^      Click the volume you want to read.^(3) The encyclopedia opens. Click a {"turn page" button} in the corner of the book (or near it) to turn the pages back and forth.^      If there is no "turn page" button, there are no other pages.
+1890	By Right-Clicking
+1892	Picture
+1893	Click [Picture] to watch the movie that was shown when the discovery was made.
+t1896	Chronology
+1900	Look at the chronology. It records the history of the discoveries made on voyages. Whoever finds something first is entered here.^The entry stays until someone breaks the record.^When you have finished the game once, you can use another character to break the records.
+1901	Note: Discoveries of supporting characters that were not reported (announced) to the world are not recorded.^Note: The records of the player character are shown in black. Those of supporting characters (other navigators, historical figures and so on) are shown in red.
+t1904	Retire
+1908	End the adventures of your {player character} and retire.^You choose whether to register the retired character as a {legacy character}.
+1910	(1) Use [Retire] at home.^(2) You are asked whether to register the character you are playing as a legacy character.^      Choose [YES].^(3) You return to the main menu. To play again, use {[NEW GAME]}.
+1911	Note: In the cases below, you must delete all your legacy characters before you can register the character you are playing. If you do not want to delete them, delete the character you are playing instead. To do so, use [NEW GAME] in the main menu and click [Delete this character] in the menu that appears.^  (A) You already have five legacy characters.^  (B) You did not let the legacy characters appear in the game.^Note: A beginner's character cannot be registered as a legacy character after retiring.
+1920	Have a child. You can have one son and one daughter.
+t1924	Education
+1928	Teach your son skills. This is possible when he is 10 or older.^He can only learn skills that the {player character} has learned. After he has taken over from you, he can learn other skills at churches, guilds and scholars' houses.
+1929	Note: Possible if you have a son. You cannot teach a daughter.
+1931	(1) Use [Education]. The skills you can teach your son are listed.^(2) Click the skill he should learn.^(3) Click [OK].
+t1934	Next Generation
+1938	Let your son take over. He becomes the {player character}.^The player character's data (fame and so on) changes and is passed on to him as his abilities.
+1939	Note: Possible when your son is 18 or older.
+t1942	Options (Home)
+1948	Saves the game. You can load the saved data as often as you like.
+t1957	Port Commands
+1958	Commands Used in Towns| - Port Commands
+1961	At the port you prepare to set sail and go out to sea.^You can also announce things you discovered before giving a presentation about them.^The port commands are as follows.
+1963	Leave the port and go out to sea.
+1965	Load supplies onto your ships.
+1967	Arrange your fleet.
+1969	Recruit or dismiss crew (expedition members).
+1971	Pay to be told the position (latitude and longitude) of a town.
+1973	Announce something you discovered while exploring.
+1974	Note: Possible if you discovered something you had not given a presentation about.
+1975	Enter Town
+1976	Leave the port and return to the {town screen}.
+t1979	Depart
+1983	Leave the port and go out to sea.^It takes 10 days to prepare.
+t1986	Supply
+1990	Load supplies onto your ships.^You cannot set sail without enough supplies.
+1991	All supplies cost gold.
+1992	Note: This command cannot be used without a crew.^Click the parts marked * to see an explanation.
+1995	Setting the Amounts with the Up / Down Buttons
+1996	(1) Use [Supply].^(2) Set the amounts with the up and down buttons.^(3) Click [OK].
+1997	Setting the Amounts by Entering Numbers
+1998	(1) Use [Supply].^(2) Move the mouse cursor to Water, Food, Materials or Ammo.^(3) Right-click to open the screen for entering the amount.^(4) Enter the number and click [OK].^      Numbers are entered in the same way as elsewhere.^(5) Click [OK].
+1999	Note: If you do not use [Max], [10 Days] and so on, the amounts loaded last time are entered.
+2003	Water, Food
+2004	Water and food go down every day^according to the size of your crew.^The amount you load decides^how many days you can sail.
+2006	Materials
+2007	Needed to repair ships^damaged during a voyage.
+2009	Ammo
+2010	The shot for your cannons.^You cannot use cannons without it.
+2012	Max
+2013	Enters the largest amount you can load,^up to the limit of your capacity (weight) or your gold.
+2015	Last Time
+2016	Enters the amounts you loaded last time.
+2018	10 Days
+2019	Enters enough for a voyage of 10 days.
+2021	Set Days
+2022	Enters enough for a voyage of the number of days you choose.
+2024	Trade Goods
+2025	The trade goods on your ships.^The number in [ ] is their shelf life (in months).^Move the mouse cursor to [ ] to see in which town you bought them.
+2027	Capacity / Weight
+2028	The current load capacity / maximum load capacity.^The current load weight / maximum load weight.^You cannot set sail if you are over the maximum.
+2030	Gold
+2031	The gold you have now.
+2033	Current Amount of Cargo
+2034	The amount of supplies and so on on your ships.
+2036	Weight and Price of Cargo
+2037	The weight / price of one unit of cargo.
+2039	Amount of Supplies to Load
+2040	The amount of supplies you are going to load.
+2042	Price of the Supplies
+2043	The gold needed^to load the supplies.
+2045	Total
+2046	The gold needed^to load all the supplies.
+2048	Up / Down Buttons
+2049	The up arrow raises the number by 1.^The down arrow lowers the number by 1.
+t2050	Arrange Fleet
+2054	Arrange your fleet: collect ships or store them.^[Arrange Fleet] has the following commands.
+2055	Note: This command cannot be used without a ship.
+2056	Change Flagship
+2057	Choose another flagship.
+2058	Add Ship
+2059	Collect a stored ship or a borrowed ship.^Not possible if your fleet already has 8 ships.
+2060	Remove Ship
+2061	Store a ship.
+2062	Scrap Ship
+2063	Scrap a ship.
+2065	All of these commands are used in the same way.
+2066	(1) Use [Change Flagship] (or [Add Ship] / [Remove Ship] / [Scrap Ship]).^(2) Click the ship you want to change (store, collect).^(3) Click [OK].
+t2069	Arrange Crew
+2073	Recruit or dismiss crew (expedition members).^[Arrange Crew] has the following commands.
+2074	Recruit Crew
+2075	Recruit crew (expedition members).^You pay gold for each person you hire.
+2077	(1) Use [Recruit Crew].^(2) When people have gathered, click the {calculator mark} and enter how many you want to hire.^(3) Click [OK].
+2078	Dismiss Crew
+2079	Dismiss crew you have hired.
+2081	(1) Use [Dismiss Crew].^(2) Click the {calculator mark} and enter how many you want to dismiss.^(3) Click [OK].
+t2084	Town Info
+2090	(1) Use [Town Info].^(2) A list of towns appears.^      Click the name of the town you want to know about.^(3) The position of the town is shown. When you have seen it, click [Back] to return to the town screen.
+t2093	Report
+2097	Announce something you discovered while exploring.^Your fame goes up a little, and you can keep the evidence for yourself.^You cannot give a presentation or a report to a {sponsor} about the discoveries shown under [Report].
+t2101	Shipyard Commands
+2102	Commands Used in Towns| - Shipyard Commands
+2105	At shipyards you buy, sell and refit ships.^The shipyard commands are as follows.
+2107	Buy a ship.
+2109	Sell one of your ships.
+2111	Repair your ships.
+2113	Refit one of your ships.
+2114	Leave
+2115	Leave the shipyard and return to the {town screen}.
+t2118	Buy (Shipyard)
+2122	Buy a ship.^Not possible if your fleet already has 8 ships.
+2124	(1) Use [Buy]. A list of ships appears.^(2) Click the ship you want to buy, then click [OK].^(3) The price is shown. Click [YES].^(4) A list of ship names appears. Click a name, then click [OK].
+2126	{Get (Buy) a Ship}^{Fleet Info}^{Fleet Data}^{Enter Numbers}^{List of Ships}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Shipyard Commands}
+t2127	Sell (Shipyard)
+2133	(1) Use [Sell]. A list of the ships in your fleet appears.^(2) Click the ship you want to sell, then click [OK].^(3) The price is shown. Click [YES].
+t2136	Repair
+2140	Repair your ships. This costs gold.^Repairs restore the durability and propulsion of the ship.
+t2143	Refit
+2149	(1) Use [Refit]. A list of ships appears.^(2) Click the ship you want to refit, then the kind of refit.^(3) For some refits you then choose something from a list.^(4) Click [OK] / [YES].
+2150	Note: For the kinds of refit, see "Change a Ship's Performance" and "Change a Ship's Fighting Power and More" under Related Topics.
+t2153	City Gate Commands
+2154	Commands Used in Towns| - City Gate Commands
+2157	At the city gate you go into the town or out on land.^The city gate commands are as follows.
+2159	Leave the town and go out on land.
+2160	Back to Town
+2161	Return from the city gate to the town screen.
+t2164	Go Exploring
+2168	Leave the town and go out on land.^You cannot do so without a ship (a borrowed one will do) and a crew (expedition members).^It takes 10 days to prepare.
+t2171	Other Commands
+2172	Commands Used in Towns| - Other Commands
+2175	You can also look at information about your {player character} and your fleet, or read notes about famous buildings. All commands except [Notes] are opened with a right-click.^The other commands are as follows.
+2177	Go into a building.^Appears when you right-click a building on the town screen.
+2179	Return to the town screen.
+2181	Go into a building.^Appears when you right-click a place without buildings or people on the town screen.
+2183	See information about the player character, the town and so on.^Appears when you right-click a place without buildings or people on the town screen.
+2185	See the whole building and read notes about it.^Sometimes appears when you enter a building.
+t2189	Go Inside
+2193	Go into a building.^Appears when you right-click a building on the town screen.
+t2203	Enter Map Point
+2207	Go into a building.^Appears when you right-click a place without buildings or people on the town screen.
+t2210	... Info
+2214	See information about your {player character}, the town and so on.^Appears when you right-click a place without buildings or people on the town screen.
+2216	See information about the player character and officers.^Click [Skills] to see a list of the skills they have learned.
+2218	See information about your fleet and its cargo, or change its formation.
+2220	See a list of your belongings (items and evidence) and your discoveries.
+2222	See information about the town you are in.^Click the specialty to see information about it.
+2224	See your hints for adventures (the information you read in library books).
+2226	See information about your contract, if you have one.
+2227	{Sponsor Info}
+2228	See information about {sponsors}.
+2229	{View Map}
+2230	Shows the regions you have sailed to on a map of the world.
+2232	Quits the game and returns to the main menu.
+t2235	Notes
+t2242	What You Can Do at Sea
+2243	Commands Used at Sea and on Land
+2246	This page explains the sea screen and what you can do at sea.
+2253	{Fight Enemies: Sea Battle}^{Get Water and Food}^{Voyage Information}^{Nautical Chart / Local Map}^{View Information}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Choosing the Information Shown}
+2255	Your Fleet
+2256	The fleet of the player character.^Move it with the mouse or the keyboard.
+2258	The Clouds
+2259	The clouds in the sky show the direction and strength of the wind.^They can turn into rain clouds. The weather affects your voyage.
+2261	Town
+2262	These are towns. You can enter one when you come near it.^Larger towns are shown larger.^Besides the towns on the screen, there are towns that nobody knows yet.
+2264	Ruins
+2265	Ruins that have been discovered or that you are looking for.^Undiscovered ruins, and those you have no contract for, are not shown.
+2267	Sea Commands
+2268	The commands used at sea.^They appear when you right-click.
+t2269	What You Can Do on Land
+2273	This page explains the land screen and what you can do on land.
+2280	{Fight Enemies: Land Battle, Arranging Units}^{Fight Enemies: Land Battle, Fighting}^{Voyage Information}^{Nautical Chart / Local Map}^{View Information}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Choosing the Information Shown}^{Land Commands}
+2282	Voyage Information
+2283	The information shown depends on your settings.
+2285	Information Area
+2286	Messages in this area at the bottom of the screen explain the situation.^For example, a message tells you when you raise or drop the anchor at sea.^Look here when you want to know what is going on.
+2288	Actions at Sea
+2289	You can do the following at sea. The commands are given in [ ].
+2290	(A) Travel to other continents and towns.^(B) Travel from town to town and earn money by trading.^(C) Look for unknown towns.^(D) Search for ruins and treasures.^(E) Fight other fleets.^(F) Arrange your crew.>» [Arrange]^(G) Change the formation of your fleet.>» [Formation]^(H) Go ashore.>>» [Land] - [Search]^(I) Get water and food.>» [Land] - [Supply]^(J) Repair ships.>>» [Land] - [Repair]^(K) See information.>>» [Info]^(L) Save the game.>» [Options] - [Suspend Game]^(M) Quit the game.>» [Options] - [Suspend Game] / [Quit Game]
+2291	Note: (H), (I), (J): [Land] appears when you are at a coast.
+2293	Actions on Land
+2294	You can do the following on land. The commands are given in [ ].
+2295	(A) Travel to other towns.^(B) Look for unknown towns.^(C) Search for ruins and treasures.^(D) Fight enemies on land.^(E) Return to your ship.>>>» [Board]^(F) See information.>>» [Info]^(G) Save the game.>» [Options] - [Suspend Game]^(H) Quit the game.>» [Options] - [Suspend Game] / [Quit Game]
+2296	Note: (E): [Board] appears when you come near your ship after landing.
+2298	Expedition
+2299	The expedition of the player character.^Move it with the mouse or the keyboard.
+2301	Land Commands
+2302	The commands used on land.^They appear when you right-click.
+t2303	Sea Commands
+2304	Commands Used at Sea and on Land| - Sea Commands
+2307	At sea you sail to other continents, look at information and so on.^Right-click to open the menu and use a command.^The sea commands are as follows.
+2308	Enter "(Town Name)"
+2309	Enter the town.
+2311	Land to search on land or to get water and food.
+2313	See all kinds of information.
+2315	Change the crew of each ship in your fleet.
+2317	Change the positions of your ships in battle.
+2319	See the positions (latitude and longitude) of the towns you have visited.
+2321	See the record of the player character's discoveries.
+2323	Suspend (save) or quit the game.
+t2326	Land
+2330	Land to search on land or to get water and food.^[Land] has the following commands.
+2331	Search
+2332	Leave the ship and search on land. To go back to the ship, come near it and choose [Board].
+2334	(1) Use [Search].^(2) The places where you can land are shown with numbers. Click one of them.^      On the keyboard, type the number on the numeric keypad.
+2336	Get water and food, if there is any where you landed.
+2338	Repair your ships. This restores their durability and propulsion.^To repair ships, the player character or the First Mate must have Shipcraft at level 1 or higher. You also need Materials.
+2340	{Search on Land}^{Look for Unknown Discoveries}^{Get Water and Food}^{Repair Ships}^{Sea Commands}
+t2341	Info (at Sea)
+2344	Info
+2345	See all kinds of information.^Appears when you right-click anywhere at sea.^[Info] has the following commands.
+2347	Information about all the ships in your fleet (such as load capacity, load weight and cargo).
+2349	Information about the {player character} and officers.^Click [Skills] to see a list of the skills they have learned.
+2351	A list of the items you have and your discoveries.
+2353	The hints for adventures you got at libraries.
+2355	Information about your current contract.
+2356	{View Map}
+2357	A map of the area around you or of the world.
+t2362	Arrange
+2372	List and Data of Your Fleet
+2373	A list of the ships you have (or have borrowed).^Click the ship whose crew you want to change.^The up and down buttons change the Crew value.^The following data is shown.^Name>>The name of the ship.^Crew>>The crew on the ship now.^Need>>The smallest crew the ship needs.^Max>>The largest crew the ship can hold.
+2375	Crew Not Assigned
+2376	The number of crew who are not assigned to any ship.^You cannot finish until this is 0.
+2378	OK / Cancel
+2379	Click [Cancel] to stop without changes,^or [OK] when you have finished.
+2381	Optimize
+2382	Click [Optimize]^to give each ship the best possible crew.
+2385	Click the up arrow^to raise the crew of the selected ship by one.^Click the down arrow^to lower the crew of the selected ship by one.
+t2386	Formation
+2390	Change the positions of your ships in battle.^The top of the formation screen is the front in battle.^The filled circle is the flagship. The empty circles are the other ships.^You can choose one of eight formations.
+t2393	Town Position (at Sea)
+2396	Town Position
+2397	See the positions (latitude and longitude) of the towns you have visited.^At ports you can pay to be told the positions of towns you have not visited.^To do so, use {[Town Info]} at a port.
+t2400	View Logbook (at Sea)
+2403	View Logbook
+2404	See the record of the player character's discoveries (except towns). The logbook shows you what you have discovered so far.
+t2407	Options (at Sea)
+2411	Suspend the game.^[Options] has the following commands.
+2412	Suspend Game
+2413	{Saves} the game and returns to the {main menu}.
+2414	Click [LOAD GAME] in the main menu to go on playing from this point.
+2415	Click [QUIT GAME] in the main menu to quit the game completely.
+2416	Note: Data saved with [Suspend Game] is lost when you load it. If you load it, go on playing and then load once more, you start from the point where you last saved at home (or at an inn in your own country).
+t2421	Land Commands
+2422	Commands Used at Sea and on Land| - Land Commands
+2425	On land you board your ship, look at information and so on.^Right-click to open the menu and use a command.^The land commands are as follows.
+2429	Return from the land to your ship.
+2430	Note: This command only appears when you are near your ship.
+t2441	Board
+2445	Return from the land to your ship.^Appears when you come near your ship and right-click.
+t2448	Info (on Land)
+2463	{View Map}
+t2469	Town Position (on Land)
+t2476	View Logbook (on Land)
+t2483	Options (on Land)
+t2497	What You Can Do in a Sea Battle
+2498	Commands Used in Battle
+2500	The Course of a Sea Battle
+2501	A sea battle goes as follows.
+2502	While traveling at sea, you may see other ships.^A sea battle begins if you attack them or they attack you.^It goes as follows.
+2503	(1) {Meet an enemy}^(2) {Give orders to your fleet}^(3) {The battle begins}^(4) {The battle ends}
+t2507	What You Can Do in a Land Battle
+2510	The Course of a Land Battle
+2511	While traveling on land, you may have to fight other expeditions.^A land battle goes as follows.
+2512	(1) {Meet an enemy}^(2) {Arrange your units}^(3) {Give orders to your units}^(4) {The battle begins}^(5) {The battle ends}
+t2515	Sea Battle Commands
+2516	Commands Used in Battle| - Sea Battle Commands
+2519	In a sea battle your fleet fights another fleet.^You use commands to fight it.^The sea battle commands are as follows.
+2521	Tell your fleet where to move and so on.
+2522	Note: This command is not shown on the screen.
+2524	Exchange cannon fire and gunfire with the enemy fleet. This runs by itself.
+2527	Fight a duel with the enemy leader.
+2529	Capture an enemy ship.
+2531	Leave the battle.
+2538	Tell your fleet where to move and so on.^A sea battle goes on as you tell your ships where to move.^There are two kinds of movement orders.
+2539	Note: If you have a First Mate, you can leave the orders to them at the start of the battle. To take over command again, right-click and cancel this. To hand it over once more, click [NO] when you are asked whether to finish your orders.
+2540	Moving a Ship
+2541	To move a ship, tell it where to go.
+2543	Turning a Ship
+2544	Turn a ship to change its course, or to change its direction without moving. A ship can turn up to 60 degrees from the way it is facing.^Turning takes one turn. The ship can move from the next turn on.
+2546	Note: The movement commands are not shown on the screen.
+2550	How to Move
+2551	(1) Click a ship to see the spaces it can move to.^(2) Click the space it should move to.^(3) Repeat (1) and (2) to give orders to your other ships. Click [Cancel] on the way to give them again.^(4) When you have given orders to all ships, or click [Set] at the bottom right, you are asked whether to finish. Click [YES] to begin moving. The ships of the fleet move in order, starting with the one that can move farthest.^(5) When your ships come near the enemy fleet, they fight by themselves.
+2553	How to Turn
+2554	(1) Click a ship to see the spaces it can move to.^(2) Click the ship (its own space). The directions it can turn to are shown with arrows.^>*^(3) Click the arrow for the direction you want.^(4) Then go on with your other ships as described in "How to Move".
+t2555	Combat
+2559	Combat between the enemy fleet and yours runs by itself. Whether ships fight depends on their positions. There are three kinds of combat: gunfire, cannon fire and boarding.
+2561	When Ships Are Next to Each Other
+2562	They exchange gunfire. Gunfire reduces the crew.
+2563	When a Ship Is Within Cannon Range
+2564	The cannons fire. Cannon fire reduces a ship's durability. With low propulsion, a ship can fire fewer times per turn. To fire, you must have bought cannons at a shipyard and loaded ammo at a port.
+2566	When Ships Collide
+2567	When two ships move to the same space, both lose durability, whether the other ship is an enemy or one of your own. A collision with an enemy ship is followed by boarding, which reduces the crew.^After boarding there may be a duel, and ships may be captured (yours or the enemy's).^The ship that was rammed can move on the next turn, but the ship that rammed it cannot.
+2571	Cannon Range
+2572	For a ship facing north or south
+2574	Types of Cannons and Their Effects
+2575.1	Name
+2575.2	Range
+2575.3	Power
+2575.4	Features
+2576.0	Cannon
+2576.2	Highest
+2576.3	Has the strongest attack, but a short range.
+2577.0	Perrier
+2577.1	•, double circle
+2577.2	High
+2577.3	Has a strong attack and a fairly long range.
+2578.0	Saker
+2578.2	Low
+2578.3	Has a weak attack and a fairly long range.
+2579.0	Culverin
+2579.1	•, double circle, empty circle
+2579.2	Medium
+2579.3	Its attack is a little weak, but it has a long range.
+t2581	Duel (Sea Battle)
+2584	Duel
+2585	Fight a duel with the enemy leader.^Your {player character} or First Mate fights the enemy.^You defend when the enemy attacks, and attack when the enemy defends.^Attack and defense are divided into high, mid and low, and each of the three has its own health. Whoever has one of them drop to 0 loses.^If you lose a duel, the game is over.
+2586	In duels in taverns and the like only, the game may go on if you are lucky or have little fame.^Click the parts marked * to see an explanation.
+2588	If You Win a Duel
+2589	If you win a duel, choose what to do with the enemy.
+2590	Note: [Let Go] and [Strip Bare] appear if you won the duel in a tavern or the like.
+2591	Kill
+2592	You kill the enemy.
+2593	Let Go
+2594	You let the enemy go.
+2595	Strip Bare
+2596	You take the enemy's items.
+2598	The damage and who attacks next depend on how attack and defense go together. A [Finisher] is twice as strong as a normal attack, but you can use each only once in a duel.
+2600	{Fight Enemies: Sea Battle}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Sea Battle Commands}
+2602	Player Character (First Mate)
+2603	This is the player character or the First Mate.
+2605	Enemy Leader
+2606	This is the enemy leader.
+2608	Attack
+2609	The attack being made now.
+2611	High Health
+2612	The health of the player character's side is on the right, the enemy's on the left.^The blue part is the health left.^The red part is the health lost.^Whoever has one of the bars turn completely red^loses.
+2614	Mid Health
+2617	Low Health
+2618	The health of the player character's side is on the right, the enemy's on the left.^The blue part is the health left.^The red part is the health lost.^Whoever has one of the bars turn completely red loses.
+2620	Attack and Defense
+2621.3	Jump
+2621.4	Parry
+2621.5	Duck
+2622.0	High / High Finisher
+2622.1	Heavy damage
+2622.2	Medium damage
+2622.3	No damage
+2623.0	Mid / Mid Finisher
+2624.0	Low / Low Finisher
+2625	Note: If the damage dealt by the attacker (taken by the defender) is medium or none, attacker and defender change places.
+2626	>You make a high attack and the enemy chooses "Jump": you deal heavy damage and can attack again.^>You make a high attack and the enemy chooses "Parry": you deal damage, then attacker and defender change places.^>You make a high attack and the enemy chooses "Duck": your attack fails, and attacker and defender change places.
+t2627	Capture Ship
+2631	Capture an enemy ship. This is possible if the abilities of the player character are far higher when boarding.
+2632	Note: This command appears if the abilities of the player character are far higher when boarding.
+t2635	Retreat (Sea Battle)
+2638	Retreat
+2639	Leave the battle.
+2641	Retreating with the Fleet
+2642	(1) Move your flagship to the {"ESCAPE" mark}.^(2) Click the flagship on the next turn. You are asked whether to retreat. Choose [YES].^      Not all of your ships may get away. Those that cannot are captured by the enemy fleet. You sail on with a fleet of the ships that got away.
+2643	Retreating with Some Ships
+2644	You can also retreat with some of your ships instead of the whole fleet.^(1) Move the ship that should retreat to the "ESCAPE" mark.^(2) Click it on the next turn. You are asked whether to retreat. Choose [YES].
+2648	"ESCAPE" Mark
+t2650	Land Battle Commands
+2651	Commands Used in Battle| - Land Battle Commands
+2654	In a land battle the expedition of your {player character} fights another expedition.^The expeditions fight in units.^You use commands to fight the battle.^The land battle commands are as follows.
+2656	Attack normally.
+2658	Hold back the attack and strengthen the defense.
+2660	Neglect the defense and put your strength into the attack.
+2664	Use a special attack, for example to hinder the enemy.
+2668	Choose whether to see the animation of the units in battle.
+2669	Note: This command also appears when you right-click.
+2671	See information about the player character's units and the enemy's.
+2672	Note: This command appears when you right-click.
+t2675	Normal Attack
+2679	Attack normally.^Damage from enemy attacks reduces the number of your expedition members.
+t2682	Guarded Attack
+2686	Hold back the attack and strengthen the defense.^Damage from enemy attacks reduces the number of your expedition members.
+t2689	Charge
+2693	Neglect the defense and put your strength into the attack.^Damage from enemy attacks reduces the number of your expedition members.
+t2696	Duel (Land Battle)
+2715	{Fight Enemies: Land Battle, Fighting}^{Achieving the Goal of Your Voyage: How to Get Gold and Ships}^{Land Battle Commands}
+t2716	Ruse
+2720	Use a special attack, for example to hinder the enemy.^[Ruse] has the following commands.
+2721	Note: A ruse can fail or harm the player character's own units.
+2722	Judgment
+2723	Deals random damage to enemy units and your own. You cannot use it without a certain book.
+2724	Ambush
+2725	Your units strike before the enemy's.
+2726	Trap
+2727	One enemy unit cannot act for one turn.
+2728	Assassin
+2729	Finishes off one enemy unit with a single blow.
+t2732	Retreat (Land Battle)
+2736	Leave the battle. This always succeeds.^After a retreat you get back the expedition members you lost through damage.
+t2739	Animation
+2743	Choose whether to see the animation of the units in battle.^Click [ON] to see it or [OFF] not to.
+t2747	Info (Land Battle)
+2751	See information about the units of your {player character} (left) and the enemy (right).^You can compare their fighting abilities and the number of troops.^Troops is the total health of all units.^The game is over when it drops to 0.
+t2756	Character Info
+2757	Character Information
+2760	See information about your {player character} and officers.
+2761	Use this to see a character's abilities, skills, gold and so on.^Use {[... Info] - [Character Info]}, {[Info] - [Character Info]} or {[Assign Crew] - [View Info]} to see this screen.
+2768	The character's face.
+2770	Name
+2771	The character's name.
+2773	Basic Abilities
+2774	The character's basic abilities.^They affect how the game goes.
+2775	Health>>The character's physical strength.^Wits>>The character's intelligence. Affects how many skills can be learned, events and so on.^Might>>The character's attack power. Affects battles and so on.^Charm>>The character's charm. Affects how easy it is to hire navigators and crew, and so on.
+2776	Note: There is also Luck, which is shown when you create a player character.^>Luck is how lucky the character is. It affects how often you meet enemies on land, events and so on.
+2778	Fame / Infamy
+2779	Fame>How well the world thinks of the character.^           Goes up when you fulfill contracts and announce discoveries.^           With high fame you can enter palaces and so on.^Infamy>How notorious the character is.^           Goes up when you attack towns or other ships.^           With high infamy, people may pick quarrels with you in taverns or hunt you for the price on your head.
+2781	Profile
+2782	The character's profile.^Shows the name, age, date of birth, zodiac sign, blood type, nationality and job.
+2784	Gold / Savings / Debt
+2785	The character's gold, savings and debt.^You can keep savings at home.^Debt is the money a sponsor has advanced to you (contract money).
+2787	Skills
+2788	Click here to see the skills the character has learned.
+t2789	Sponsor Info
+2793	To see data about {sponsors}, use {[... Info] - [Sponsor Info]}.^The following screen appears.
+2803	The sponsor's profile.^Shows the sponsor's name, nationality, town and job.^Power and Friendship are explained below.
+2804	Power>>How much power the sponsor has.^           A is the highest and E the lowest.^           A sponsor with little power does not offer contracts for adventures that are hard to achieve.^Friend>How well the sponsor and the player character get along.^           When friendship is high, you can get a contract even for an adventure the sponsor has no interest in.
+2806	Likes
+2807	The kinds of discoveries the sponsor likes.^Sponsors have no interest in kinds that are not shown here.^Use this as a guide when you give a presentation.
+t2808	List of Skills
+2809	Character Information| - About skills
+2812	Skills have a great effect on the game.^If you have not learned the languages of a region, you cannot even get the information you need for your adventures. Skills such as Swordplay and Gunnery can decide battles.^Skills add to the basic abilities of your {player character}.
+2813	Learning Skills
+2814	You can learn skills at churches, scholars' houses and guilds.^As a rule you cannot learn them anywhere else.^Learning takes some gold and time.
+2815	Note: Very rarely you can learn a skill in another place.
+2816	Kinds of Skills
+2817	There are two main kinds of skills.
+2818	{Skills}
+2819	Useful for all kinds of things in the game.^What each one is good for differs.
+2820	{Languages}
+2821	Needed to talk to people of each region and to read many of the books in libraries.^Without the language you cannot even give a presentation about an adventure.^If you have no room for languages, hire an interpreter in a tavern.
+t2824	Skills
+2828	To see the skills a character has learned, use {[Character Info]}, {[Info] - [Character Info]} or {[Assign Crew] - [View Info]}.^The following screen appears.
+2834	Skill Level
+2835	Shows how well the skill has been learned.^0 is the lowest and 3 the highest.
+2837	The Skills
+2838	The skills do the following.
+2839	Navigation>The crew's Fatigue and discontent rise more slowly at sea.^Seamanship>Your gold is used up more slowly on land.^Swordplay>>You deal heavy damage in duels.^           Makes hand-to-hand troops (cavalry, spearmen and so on) stronger in land battles.^Gunnery>>Your cannons hit more often in sea battles.^           Makes artillery stronger in land battles.^Firearms>Your guns hit more often in sea battles.^           Makes matchlock men stronger in land battles.^Medicine>>You lose fewer soldiers in land battles and fewer crew to disease.
+2840	Rhetoric>>You can convince sponsors in presentations.^           It also helps when negotiating to enter a town that is closed to foreigners.
+2844	Surveying>>Shows a wider area on the map and helps you find towns over a wider area.^History>You get better results from searches.^Accounting>>You trade goods more efficiently.^           You are given discounts.^Shipcraft>Helps when repairing ships.^Theology>>Useful in events and so on.^Science>>Useful in events and so on.
+2846	The Languages
+2847	These skills let you understand the languages of each region.^They are as follows.
+2848	Spanish>>>The languages of Spain and its sphere of influence.^Portuguese>>The languages of Portugal and its sphere of influence.^Romance>>>The languages of southern Europe.^Germanic>>>The languages of northern Europe.^Slavic, Greek>The languages of eastern Europe.^Arabic>>>The languages of the Islamic region (around the Arabian Peninsula).^Persian>>>The languages of the Islamic region (around the Persian highlands).^Chinese>>>The languages of Asia.
+2849	Hindi>>The languages of Asia (around India).^Uyghur>>>The languages of Asia (Central Asia).^African>The languages of Africa.^Native American>>The languages of the New World (the Americas).^SE Asian>The languages of Asia (Southeast Asia).^East Asian>The languages of Asia (Japan).
+t2850	Fleet Info
+2854	To see this data, use {[... Info] - [Fleet Info]} or {[Info] - [Fleet Info]}.^The following screen appears.
+t2859	Fleet Data
+2863	Each ship has many kinds of data.^They are shown when you choose a ship, for example for a refit.^Click the line with the headings (Ship Name, Crew and so on) to switch to other data.^On the keyboard, use the left and right arrow keys.
+2867	{Fleet Info}^{Cargo Information}^{Fight Enemies: Sea Battle}^{Arrange Your Fleet}^{Get (Buy) a Ship}^{Change a Ship's Performance}^{Change a Ship's Fighting Power and More}^{Arrange}^{Formation}^{Shipyard Commands}^{Port Commands}^{What You Can Do at Sea}
+2869	Ship Name
+2870	The names of the ships in your fleet are listed here.^Click a name to see information about that ship.
+2872	Nationality / Position
+2873	The nationality of the player character^and the latitude and longitude of your position.
+2875	Fatigue, Total Crew, Cargo Capacity and Cargo Weight
+2876	Each value is shown as a graph and as a number.^The numbers are the current value / the maximum.
+2877	Fatigue>How tired the crew are.^>>At 100, they collapse one after another.^Total Crew>The total crew of the whole fleet.^Capacity>The load capacity of the whole fleet: the amount of goods loaded (trade goods and so on).^Weight>The load weight of the whole fleet: how heavy the goods on your ships are.
+2879	Formation / Cargo / Back
+2880	Click [Formation] to change the formation of the fleet in battle.^Click [Cargo] to see information about the cargo of the fleet.^Click [Back] to close the window and return to the previous screen.
+2883	The name of the ship.^You can change it with [Refit] - [Rename Ship].
+2885	Crew
+2886	The crew on the ship now.^A larger crew uses up more water and food.^When you go out on land, the crew become the members of your expedition.^In a land battle their number is the health of all your units.^Hire many if you are going out on land.
+2888	Minimum Crew
+2889	The crew needed to sail the ship.
+2891	Durability
+2892	The durability of the ship.^It sinks when this drops to 0.
+2895	The current load weight of the ship.^The higher it is, the more cargo you can load.
+2897	Capacity
+2898	The current load capacity of the ship.^The higher it is, the more cargo you can load.
+2900	Fleet
+2901	The flagship is marked "Flagship".^Ships stored at the port (not part of the fleet) are^marked "Moored".^The propulsion of the whole fleet depends greatly on the flagship.^If you are slow, try a ship with high propulsion as your flagship.
+2903	Propulsion
+2904	The propulsion of the ship.^The higher it is, the faster the ship.
+2906	Cannon Name
+2907	The name of the cannons on the ship.
+2909	Cannons
+2910	The number of cannons on the ship.
+2912	Sail Types
+2913	The types of sails on the masts of the ship.^From the left: foremast, mainmast, stern mast.
+2914	A triangle is a lateen sail, a square is a square sail.^A line means there is no mast.
+2916	Hull Type
+2917	The type of the ship.^Each type has a different performance.
+2919	Gun Ports
+2920	The number of gun ports of the ship.^With more gun ports, you can fire more cannons at once.
+2922	Figurehead
+2923	If the ship has a figurehead,^its name is shown here.^A figurehead may protect the ship^from storms, cannon fire in battle and so on.
+2925	Owned / On Loan
+2926	Shows whom the ship belongs to.^Ships you bought or captured are marked "Owned".^Ships borrowed from a sponsor are marked "On Loan".
+t2927	Cargo Information
+2931	See information about the supplies and trade goods on your ships.^Use {[Info] - [Fleet Info] - [Cargo]}.
+2934	Trade Goods Information
+2935	Click the name of the goods in the screen above to see information about them.
+2936	Amount of supplies: the amount of supplies on your ships now.
+2937	Name>The name of the trade goods on your ships.^                                     Click it to see information about the goods.^Kind>The kind of the trade goods on your ships.^Weight>The weight of one unit of the trade goods on your ships.^Shelf life>Months passed / shelf life of the goods in months.^                                     The shelf life is the time until the goods lose their value.^                                     When it is over (the whole bar is red), they are worthless. Goods with a shelf life of 7 never lose their value, however many months pass.
+2941	Amount of Supplies
+2942	The amount of supplies on your ships now.
+2944	Name of the Trade Goods
+2945	The name of the trade goods on your ships.^Click it to see information about the goods.
+t2946	List of Ships
+2947	Ship Information| - About ships
+2950	There are four main kinds of ships.
+2952	They are cheap. In return, you cannot expect much performance.^Good for coastal waters.^Use them when you have little gold and experience, such as right after the start of the game.
+2954	They are fast.^Good for the open sea.^Use them if you would rather go adventuring all over the world than carry a lot of cargo.
+2956	They can carry a lot of cargo.^Depending on the type, they are good for coastal waters or the open sea.^Use them to trade with a lot of cargo.
+2958	They have high fighting power and durability.^Good for both coastal waters and the open sea.^Use them to attack enemy ships and so on.
+2959	Types of Ships
+2960	You can buy the following ships at shipyards.^Each has very different features.^{Cog}    >>{Caravel}^{Large Caravel}>{Carrack}^{Large Carrack}>{Heavy Carrack}^{Galleon}>>{Dhow}
+2962	{Get (Buy) a Ship}^{Change a Ship's Performance}^{Change a Ship's Fighting Power and More}^{Port Commands}^{Shipyard Commands}^{What You Can Do at Sea}
+t2963	Ships for Your First Voyages
+2968	Cog
+2970	Caravel
+2973	{Get (Buy) a Ship}^{Change a Ship's Performance}^{Change a Ship's Fighting Power and More}^{Port Commands}^{Shipyard Commands}^{List of Ships}^{What You Can Do at Sea}
+2976	A merchant ship of northern Europe that goes back to the Viking ships.^It has one mast, which can only take a square sail.^It is at its best in a tailwind.^The clinker-built hull (a way of building ships used in northern Europe)^is strong, but the capacity is small.^Its advantage is the low price.
+2979	A ship that was widely used at the dawn of the Age of Exploration.^It can take lateen sails and is at its best in a headwind.^Its propulsion and durability are lower, but it turns very well.^Its performance is better than the Cog's.^Good for sailing along the coast.
+t2980	Ships for Adventure
+2985	Carrack
+2987	Dhow
+2993	A ship that combines the advantages of the Cog and the Caravel.^It can take both lateen and square sails.^Good for voyages on the open sea.
+2996	The Islamic ship from which the Caravel developed.^It can take lateen sails.^The hull is fairly small, but it turns very well and can sail against the wind.^Its performance is better than the Carrack's.^Good for voyages on the open sea.
+t2997	Ships for Trade
+3002	Large Caravel
+3004	Large Carrack
+3010	A Caravel enlarged for use as a merchant ship, making the most of the^carvel-built hull (a way of building ships used in the Mediterranean).^It can take both lateen and square sails.^Its propulsion is lower than the Caravel's, but its capacity is larger.^Good for trade in coastal waters, and it can handle the open sea too.
+3013	An enlarged Carrack.^Its performance is better than the Large Caravel's.^Good for trade on the open sea, but it is also strong in battle.
+t3014	Ships for Sea Battles
+3019	Heavy Carrack
+3021	Galleon
+3027	A ship built for battle.^It has the largest capacity and holds the largest crew. It is also well armed from the start.^It is strong in battle, but its low propulsion and payload make it a poor choice for the open sea.^Good for fighting in coastal waters.
+3030	The best ship of all, without the weak points of the Heavy Carrack.^Its hull has a low center of gravity and is well balanced.^Both its propulsion and its fighting power are high.^Good for every kind of voyage.
+3032	Other Information
+3035	Useful information for your voyage is shown at the top of the screen.^What is shown depends on your settings.^The information is as follows.
+3036	Date>The current date.^Crew / Men>The number of ship's crew or expedition members.^Water / Food>The amount of water and food.^Longitude / Latitude>Your position. A Sextant is needed.^Gold>The gold you have.^Fatigue>The Fatigue of your crew.^Fame>The fame of the player character.^Town>The name of the town you are in.^Language>The language used in the town you are in.^Price Index>The price level of goods in the town you are in.
+3037	Contract>The days left until the time limit, if you have a contract with a sponsor.
+3044	See information about the town you are in.^You can see its size, language, Price Index, specialty and so on.^This is useful when you cannot understand the people in town or when you trade.^Use {[... Info] - [Town Info]} to see the following screen.
+3050	Town / Owner
+3051	The name of the town you are in, and the country it belongs to.
+3053	Size / Status / Price Index / Language
+3054	The size and status of the town you are in, its Price Index and its language.^The size is shown as a graph. The red part shows how large the town is.^The status shows what is going on in the town.^The Price Index shows the price level of goods in the town.^The language is the one used in the town.
+3056	Specialty
+3057	The specialty of the town you are in.^You can buy it at the trading post.^Specialties sell at a high price in other towns.^Click here to see information about it.
+t3058	Hints
+3062	See the hints for adventures you got at libraries.^This is useful for looking at information about a discovery or finding out how hard it is to discover. Look at it before you give a presentation.^Use {[... Info] - [Hints]} / {[Info] - [Hints]}.
+t3065	Contract Info
+3069	See your current contract.^This is useful when you want to know what to look for and whom to report to.^Use {[... Info] - [Contract Info]} or {[Info] - [Contract Info]} to see the following screen.
+3075	Name of the Discovery
+3076	The name of the discovery you are looking for (the goal of your adventure).
+3078	Name and Town of the Sponsor
+3079	The name of your current sponsor^and the town the sponsor lives in.
+3081	Reward / Advance / Unpaid
+3082	The terms of your current contract.^The reward is the total you receive for fulfilling it.^The advance is what you have already received.^Unpaid is what you receive after fulfilling it.
+3084	Time Limit
+3085	The terms of your current contract.^This is the time left to fulfill it.^Within this time you must find the discovery^and report it to the sponsor.^If you are late, the contract has failed.^You still receive a small reward, however.
+3087	Discovery / Evidence
+3088	If you have already found the discovery and its evidence,^their names are shown here.
+t3089	Nautical Chart / Local Map
+3093	See a map of the world or of the region you are in.^This is useful when you want to know where you are or where you have sailed.^In towns you can see the {Nautical Chart}. At sea and on land you can see the Nautical Chart and the {Local Map}.
+3094	The Nautical Chart shows the regions you have sailed to on a map of the world.
+3095	The Local Map shows the region around your position.^To see the Nautical Chart, use {[... Info] - [View Map]} or {[Info] - [View Map] - [Nautical Chart]}.^To see the Local Map, use {[Info] - [Local Map]}.
+3096	Marks on the Map
+3097	The marks on the map mean the following.^White mark|: your position^Light brown mark|: town^Blue mark|: ruins (already discovered)^Blue area|: sea^Brown area|: land
+3101	Nautical Chart
+3104	Local Map
+t3106	Belongings Info
+3110	Shows a list of the items you have and your discoveries (evidence).
+3116	Belongings List
+3117	A list of the items you have.^Double-click here to see a description of an item.
+3119	Discovery List
+3120	A list of the discoveries you have not reported (announced) yet.
+t3121	List of Units
+3122	Other Data| - About units
+3125	There are the player character's units and the enemy's units.
+3126	Leveling Up Units
+3127	Your units level up to a higher unit when the player character (Admiral) improves certain skills. This applies to all units of the same kind. The enemy has higher units too, and enemy units of different levels appear together.
+3128	Kinds of Units
+3129	There are four main kinds of units.
+3130	(1) {Short Range}
+3131	>Can attack one unit in the front row.^>The leader's unit is of this kind.
+3132	(2) {Medium Range}
+3133	>Mostly attack all units in the front row.
+3134	(3) {Long Range}
+3135	>Mostly attack several units in the front and back rows.
+3136	(4) {Special}
+3137	>Support the attack, for example by raising the attack power of units.
+3138	Note: The same unit may look different in different regions.
+3139	Strengths and Weaknesses
+3140	Each kind of unit is strong against another.
+3141	(A) Long range is strong against medium range.^(B) Medium range is strong against short range.^(C) Short range is strong against long range.
+t3144	Short Range: The Player Character's Units
+3153	Cavalry
+3154	Can attack one unit in the front row.^Region: Europe
+3156	Heavy Cavalry
+3157	A higher unit of the Cavalry.^Cavalry level up with Swordplay at level 3.^Can attack one unit in the front row.^Region: Europe
+3159	Admiral
+3160	The leader's unit.^Can attack one unit in the front row.^Region: Europe
+3162	Invincible Admiral
+3163	A higher unit of the Admiral.^The Admiral levels up with Swordplay, Firearms and Gunnery all at level 3.^Can attack one unit in the front row.^The strongest of all units.^Region: Europe
+t3164	Short Range: Enemy Units
+3174	Can attack one unit in the front row.^Region: China, Asia
+3177	A higher unit of the Cavalry.^Can attack one unit in the front row.^Region: China, Asia
+3179	Light Infantry
+3180	Can attack one unit in the front row.^Region: Africa, Southeast Asia
+3183	Can attack one unit in the front row.^Region: Islamic countries, India
+3185	Camel Troops
+3186	A higher unit of the Light Infantry.^Can attack one unit in the front row.^Region: Islamic countries
+3188	Elephant Troops
+3189	A higher unit of the Light Infantry.^Can attack one unit in the front row.^Region: India
+3191	Samurai
+3192	Can attack one unit in the front row.^Sometimes strikes back at direct attacks.^Region: Japan
+3194	Hatamoto
+3195	A higher unit of the Samurai.^Can attack one unit in the front row.^Often strikes back at direct attacks.^Region: Japan
+3197	Rappa
+3198	Can attack one unit in the front row.^Sometimes dodges attacks with a body-switching trick.^Region: Japan
+3200	Indio
+3201	Can attack one unit in the front row.^Its attack is higher than the Cavalry's, but its defense is low.^Region: the Americas
+t3202	Short Range: Enemy Units (Leaders)
+3211	General
+3212	The leader's unit.^Can attack one unit in the front row.^Region: Islamic countries, India
+3215	The leader's unit.^Can attack one unit in the front row.^Region: China, Central Asia
+3217	Chieftain
+3218	The leader's unit.^Can attack one unit in the front row.^Region: the Americas
+3221	The leader's unit.^Can attack one unit in the front row.^Region: Africa, Southeast Asia
+3223	Daimyo
+3224	The leader's unit.^Can attack one unit in the front row.^Sometimes strikes back at direct attacks.^Region: Japan
+t3225	Medium Range
+3237	Matchlock Men
+3238	Can attack all units in the front row.^Region: Europe
+3240	Musketeers
+3241	A higher unit of the Matchlock Men.^Can attack all units in the front row.^Matchlock Men level up with Firearms at level 3.^Region: Europe
+3243	Spearmen
+3244	Can attack a unit in the front row and the unit behind it at once.^Region: Africa, Southeast Asia
+t3245	Long Range
+3257	Artillery
+3258	Can attack all units at once.^Region: Europe
+3260	Cannoneers
+3261	A higher unit of the Artillery.^Artillery level up with Gunnery at level 3.^Can attack all units at once.^Region: Europe
+3264	Can attack all units at once.^Region: Islamic countries
+3267	A higher unit of the Artillery.^Artillery level up with Gunnery at level 3.^Can attack all units at once.^Region: Islamic countries
+3269	Firearm Troops
+3270	Can attack all units at once.^Region: China
+3272	Archers
+3273	Can attack any unit, but the attack is weak.^Region: Africa, India, Islamic countries, the Americas, Southeast Asia
+3276	Can attack any unit, but the attack is weak.^Region: China, Central Asia
+t3277	Special
+3287	Shaman
+3288	Cannot attack, but calls down rain with magic that makes guns and cannons useless.^Region: Africa, Southeast Asia
+3290	High Priest
+3291	Cannot attack, but restores the health of one friendly unit.^Region: India
+3293	Jaguar
+3294	Cannot attack, but raises the attack of friendly units for one turn with a dance.^Region: the Americas
+t3295	List of Items
+3296	Other Data| - About items and trade goods
+3299	Here are some of the items.^You do not need to equip items.^Arms and armor are only useful in duels.
+3302	Note: There are other items in the game besides these.
+3306	Compass
+3307	A must for every voyage. It tells the direction of the ship.
+3309	Sextant
+3310	A tool for navigation. It tells the ship's position by latitude and longitude.
+3312	Telescope
+3313	A telescope made by Copernicus himself.^It shows a wider area on the Local Map and lets you find distant towns.
+3315	Rapier
+3316	A long, slender sword for thrusting.^As firearms developed on the battlefield, defense with the sword became more important than heavy armor.^This gave birth to swordsmanship and fencing, and the rapier spread among the knights.
+3318	Leather Armor
+3319	Armor made of tanned hide sewn together with thread.^It is easy to move in and gives fairly good protection.
+3321	Diver's Bomb
+3322	An invention of da Vinci.^It is attached to the bottom of an enemy ship and blown up.
+3323	Note: If you have one, your men may use it in battle.
+3325	Rapid-Fire Gun
+3326	An invention of da Vinci.^A cannon with several barrels side by side. It can fire in rapid succession.
+3329	Explosive Shell
+3330	An invention of da Vinci.^The shell is packed with many small shots and has great destructive power.
+3333	Millet Dumplings
+3334	A specialty of Zipangu.^One bite, and friendship begins to bloom.
+3336	Powder Snow Rondo
+3337	A beautiful, pure white dress.^They say every girl dreams of wearing it.
+t3338	List of Trade Goods
+3342	Here are some of the trade goods.
+3345	Note: There are other trade goods in the game besides these.
+3349	Cloves
+3350	The buds of a tall tropical evergreen native to the Moluccas.^Used as medicine, spice and dye.
+3352	Pimento
+3353	A spice native to South America.^It smells like cinnamon, cloves and nutmeg combined.
+3355	Cinnamon
+3356	The dried bark of the cinnamon tree, a tall evergreen native to Indochina.^The greenish black bark is fragrant and pungent and is used as a spice.
+3358	Nutmeg
+3359	Taken from the seeds of the nutmeg tree, a tall evergreen native to the Malay region.^It has a sweet, sharp smell and is used as a spice, stomach medicine and so on.
+3361	Calico
+3362	Cotton or silk cloth with patterns of people, birds, animals and so on,^woven or printed in many colors.
+3364	Musk
+3365	A powder taken from the musk gland of the male musk deer.^It has a strong fragrance and is used for perfume and medicine.
+3367	Ivory
+3368	The tusks of the elephant's upper jaw. They are hard and yellowish white.^Used for jewelry and many kinds of utensils.
+3370	Coral
+3371	The skeletons of coral polyps living on the sea floor,^piled up into branches or lumps.
+3373	Jade
+3374	A kind of hard gemstone with a bright green luster,^prized for jewelry and ornaments.
+3376	Guns
+3377	A weapon that fires bullets with gunpowder.^It is very deadly.
+t3378	About the Q&A
+3379	Q&A
+3382	Here you find answers to questions that often come up during the game.^Look here when there is something you do not understand.^Look for your question on the four pages: Town, Sea, Land and Other.
+t3384	Questions About Towns
+3389	{Q3: When I spoke to someone, the answer was "XXX is XXXXXXX"... What on earth are they saying?}
+3392	{Q6: I can't learn skills any more...}^{Q7: Tell me about the languages of each region.}^{Q8: What happens when Fatigue rises?}^{Q9: What should I look out for when buying a ship?}^{Q10: What should I do with a ship I no longer need?}^{Q11: Tell me about the types of masts and sails.}^{Q12: I want to hire a navigator, but they won't listen to me.}^{Q13: What is the difference between load capacity and load weight?}
+3394	{About the Q&A}^{What You Can Do in Towns}
+3396	A1: Give a presentation about something the sponsor is interested in.
+3397	^Each sponsor likes different goals.^Unless you come up with something that makes the sponsor say "Hm, interesting", you will never get a contract. If your presentation is completely off the mark, the sponsor even gets angry and will not see you for a month.^Before the presentation, think about which adventure the sponsor may like, and read books that fit it.^If the information from the books suits the sponsor's taste, the presentation succeeds and you get a contract.
+3398	To check what a sponsor likes, use [... Info] - [Sponsor Info].
+3400	A2: You just have to get rid of the inspector.
+3402	When you visit another sponsor, have the inspector dumped overboard.^This cancels your current contract, and you can make a new one.^In the country of the sponsor whose contract you broke, however, there will be a price on the player character's head, and the sponsor's fleet may attack you during your voyage.
+3404	A3: Learn the language.
+3406	You cannot talk to people unless you have learned the language they speak. How much you understand depends on how well you have learned it.^You can also talk to them if your First Mate or Interpreter has learned the language.
+3407	You can learn languages by training at guilds, churches and scholars' houses.
+3409	A4: Skills give you an advantage on your adventures.
+3411	Here are some of them. For details, see Related Topics.
+3412	Navigation>The crew's Fatigue and discontent rise more slowly at sea.^Seamanship>Your gold is used up more slowly on land.^Gunnery>Your cannons hit more often in sea battles. Makes artillery stronger in land battles.^History>You get better results from searches.^Accounting>You trade goods more efficiently.^>You are given discounts.^Theology>Useful in events and so on.^Languages>Help you understand the languages of each region.
+3414	A5: Because one of your officers has learned Arabic.
+3415	^You can make use of a skill if your First Mate or Interpreter has learned it, not only the player character. For example, even if you have not learned Arabic, you can talk to people in Islamic regions if your First Mate or Interpreter has.^This means you do not need to learn a great number of skills. Leave the skills you lack to your First Mate and Interpreter, and concentrate on learning the others.
+3417	A6: You need Wits to learn skills.
+3418	^You have learned as many skills as your Wits allow. A skill takes 1 point of Wits at level 1, 3 at level 2 and 6 at level 3.^For example, with 30 Wits you can learn only five skills (30 / 6) if you raise each of them to level 3.^Skills are divided into languages and other skills, and each group has its own limit (Wits x 3 / 5).^For example, with 30 Wits the limit is 18 (30 x 3 / 5), so you can learn up to three languages (18 / 6) to level 3.
+3419	If you need more skills, hire navigators who have them.
+3421	A7: If you cannot talk to people, learn their language.
+3423	The languages of the regions are as follows.^You can also see which language is used in a town under [... Info] - [Town Info].
+3424	Spanish>The languages of Spain and its sphere of influence.^Portuguese>The languages of Portugal and its sphere of influence.^Romance>The languages of southern Europe.^Germanic>The languages of northern Europe.^Slavic, Greek>The languages of eastern Europe.^Arabic>The languages of the Islamic region (around the Arabian Peninsula).^Persian>The languages of the Islamic region (around the Persian highlands).^Chinese>The languages of Asia.
+3425	Hindi>The languages of Asia (around India).^Uyghur>The languages of Asia (Central Asia).^African>The languages of Africa.^Native American>The languages of the New World (the Americas).^SE Asian>The languages of Asia (Southeast Asia).^East Asian>The languages of Asia (Japan).
+3427	A8: Fatigue affects the morale of your crew.
+3428	^When Fatigue reaches 100, your crew collapse one after another. If you do nothing, nobody is left in the end and your adventure is over.^High Fatigue can also lead to a mutiny. You then have to fight a duel with one of the crew.
+3430	A9: Buy a ship that suits the goal of your voyage.
+3431	^When you buy a ship, think about what you want to use it for.^For trade in coastal waters, look for a large load capacity. For the open sea, also look at the durability, so that the ship can survive storms.
+3433	A10: Sell it, or leave it at the port.
+3434	^You can sell a ship you no longer need at a shipyard.^You can also store it at the port of the town where your home is.^To store a ship, use [Arrange Fleet] - [Remove Ship].
+3436	A11: There are three places for masts and two types of sails.
+3437	^Masts are added in this order: mainmast, foremast, stern mast. More masts raise the propulsion but lower the durability.^There are square sails, which are good in a tailwind, and lateen sails, which are good in a headwind.
+3439	A12: Become someone navigators look up to.
+3440	^You want navigators to serve under you, so you need the ability to lead them. If your fame and charm convince them, they will join you. Until then, improve yourself by making voyages and learning skills.
+3442	A13: They are the amount and the weight of the goods a ship can carry.
+3443	^Load capacity is the amount of goods (trade goods and so on) on a ship, and load weight is how heavy they are. Both differ from ship to ship.^When you load goods and supplies, take care not to go over the maximum load capacity and the maximum load weight.
+t3444	Questions About the Sea
+3448	{Q14: I can't get the ship to move well...}^{Q15: What if I can't enter a town?}
+3450	{About the Q&A}^{What You Can Do at Sea}
+3452	A14: Find out which way the wind blows. You can also try other masts and sails.
+3454	How fast and how easily a ship moves depends on the direction and strength of the wind and on the currents.^It also depends on the number of masts and the type of sails.
+3455	With more masts the ship can carry more sails, and it is faster when it goes with the wind and the currents. (To see the wind and the currents on the sea screen, turn off screen effects under [Options] - [Settings] in the menu bar.)
+3456	Above all, know your sails and make use of the wind and the currents.^With square sails you are fast when you go with the wind.^With lateen sails you are fast when you go against the wind.
+3458	A15: You can slip in, for example, but you need certain skills.
+3460	If the town is closed to foreigners, a gatekeeper or the like blocks your way. In that case, try one of the following. It is hard to get in if you cannot talk to the gatekeeper. If everything fails, you cannot enter the town. Come back another time.^(A) Attack the town and make it part of your country.^(B) Slip in.^(C) Negotiate (tempt the gatekeeper with gold).
+t3461	Questions About the Land
+3467	{About the Q&A}^{What You Can Do on Land}
+3469	A16: Ask your sponsor to cancel the adventure.
+3471	Even if you could not fulfill the contract in time, always return to the sponsor.^The reward is much smaller, but that is better than running off without a report. Who knows what an angry sponsor will do to you...^You did break the contract, however, so you may be punished.
+3473	A17: Announce the discovery at a port.
+3475	You can announce things you discovered before giving a presentation at the port of the town where your home is. Your fame goes up (less than with a contract), and you can keep the evidence for yourself.
+t3476	Other Questions
+3480	{Q18: How can I beat Columbus (Cristobal Colon) to the discovery of the New World?}^{Q19: What are legacy characters good for?}^{Q20: When I tried to register the character I am playing as a legacy character, I was asked whether to delete all the old legacy characters...}^{Q21: How do I register as many legacy characters as possible?}
+3482	{About the Q&A}
+3484	A18: Foresee what Columbus (Cristobal Colon) will do, then get in his way or be faster than he is.
+3485	^Columbus (Cristobal Colon) discovers the New World on October 12, 1492.^Unless this record is broken, he always discovers the New World (America) on October 12, 1492.^Hinder his voyage before then, for example by challenging him to a duel, and delay his discovery.^If you discover the New World in the meantime, the record is rewritten. Or make a contract with a sponsor for an adventure on the westward route and discover the New World before Columbus.
+3487	A19: They show you which of your own records to beat.
+3488	^Legacy characters help you to achieve your own best records.^For example, if you discovered the New World in 1500 in your first game, your legacy character discovers it in 1500 in your second game. If you get there first, your own best record is entered in the chronology.^Legacy characters who appear in the game act just as they did when they were player characters (if you registered them as legacy characters).^If you use legacy characters well, you can enter every discovery in the encyclopedia.
+3490	A20: This happens, for example, if you did not let your legacy characters appear in the game.
+3491	^When you register the character you are playing as a legacy character, you sometimes have to delete all your old legacy characters.^This happens in the following cases.^(A) You did not let the legacy characters appear in the game.^(B) You already have five legacy characters.^You must then either delete all your old legacy characters and register the character you are playing, or delete the character you are playing.^If you register the character you are playing, you have one legacy character.
+3492	If you delete the character you are playing, you keep your five legacy characters.
+3494	A21: Let your legacy characters appear in the game.
+3495	^If your legacy characters appear in the game, you can add the character you are playing to them when you use [Retire].^As long as you let them appear, you can go on adding legacy characters until you have five.^If you create a new character and start a game when you already have five, you cannot add another. To register the character you are playing, you must then delete all your legacy characters.
+3496	To register as many legacy characters as possible, choose [Use legacy characters] after you use [NEW GAME].
+t3497	Copyright and Health Notices
+3498	How to Use the Manuals and Help| - About the manuals
+3501	Note: For the sake of your health, do not play for too long. Very rarely, flashing lights or watching television can cause convulsions or seizures in some people. If this applies to you, ask your doctor before you play.^The official name of Windows (R) 95 is Microsoft(R) Windows(R) 95 operating system.^Microsoft(R) and Windows(R) are registered trademarks of Microsoft Corporation in the United States and other countries.^DirectX(TM) is a trademark of Microsoft Corporation in the United States and other countries.
+3502	Note: The DirectX(TM) 2 included in this product is protected by the copyright law of the United States and the Universal Copyright Convention. Microsoft Corporation prohibits the redistribution of the files known as DirectX(TM) 2 (giving copies of the files to third parties). Please handle them with care.^i486(TM) and Pentium(TM) are trademarks of Intel Corporation of the United States.^Note: This program is protected by copyright law. It may not be used without our permission.^Note: We do not permit the copying, rental or second-hand sale of any software to which we own the copyright. We also give no support for copies and second-hand products.
+3503	Note: Please note that we take no responsibility for any effects of this program.
+t3504	The Manuals and How to Use Them
+3508	This product has the following four manuals.^Each has a different purpose, content and use.
+3509	Note: Be sure to read the Startup Manual before you begin.
+3510	Startup Manual (the size of a CD case)
+3511	Explains how to set up Daikoukai Jidai III for Windows 95, how to start and quit it, user support, what to do when there is trouble, and so on. Be sure to read it before the setup.
+3512	Playing Manual: "The Navigator's Reader"
+3513	Explains what Daikoukai Jidai III for Windows 95 is about, how to play it and so on. Read it when you want to know how to progress in the game.
+3514	Sub-Manual: "Illustrated Natural History"
+3515	Presents some of the discoveries that appear in Daikoukai Jidai III for Windows 95.^Use it to understand the world of Daikoukai Jidai III.
+3516	Online Help: "Help for Daikoukai Jidai III for Windows 95"
+3517	Contains what is in the Startup Manual and the Playing Manual, and explains the controls, data, screens and so on in detail.^Use it when you want to know more about how to play, or when you want to see an explanation during the game.^To open it, click [Contents] in the Help menu.^Use it in place of the Startup Manual and the Playing Manual when, for example, you do not know what to do during the game.^Press the [F1] key to see help for the current situation.
+3518	Note: The help of Daikoukai Jidai III for Windows 95 is used in the same way as the standard help of Windows 95. See the following topics.
+3520	{Starting and Quitting Help}^{Using Help}^{See Help with the [F1] Key}
+t3521	Using the Mouse
+3525	You play this game mainly with the mouse.^These manuals describe what to do as follows.
+3526	Move the Cursor
+3527	Move the mouse.
+3528	Click
+3529	Press the left mouse button.
+3530	Double-Click
+3531	Press the left mouse button twice in quick succession.
+3532	Right-Click
+3533	Press the right mouse button.
+3534	Drag
+3535	Move the mouse while holding down the left mouse button.
+3536	Drop
+3537	Release the left button at the place you want while dragging.^^For the use of the mouse during the game, see Related Topics below.
+t3540	Using the Keyboard
+3544	You can also play this game with the keyboard.^For the use of the keyboard, see Related Topics below.
+t3547	Starting and Quitting Help
+3548	How to Use the Manuals and Help| - How to use Help
+3551	The help of Daikoukai Jidai III for Windows 95 explains the game, its rules and the terms used in it in detail. It also tells you how to set up and start the game, and where to get support when there is trouble.
+3552	Note: The help of Daikoukai Jidai III for Windows 95 is basically used in the same way as the online help of Windows.
+3553	Starting Help
+3554	During the game, click {[Help] - [Contents]} or {[Help] - [Search for Keyword]} in the menu bar, or press the [F1] key. Help starts.^On the help screen, click [Contents] to see the contents, or [Index] to see the screen for searching keywords.^Choose a topic from the contents or the keywords and click it to see the explanation.^Click the tabs to switch between the contents and the keyword search.
+3556	Quitting Help
+3557	To quit the help of Daikoukai Jidai III for Windows 95, click [File] - [Exit] in the menu bar of the help screen, or the {[Exit]} button.
+3559	{Using Help}^{Searching Help}^{See Help with the [F1] Key}^{Search from the Contents}^{Search by Keyword}^{Using the Mouse}^{Using the Menu Bar}^{The Manuals and How to Use Them}
+t3560	Using Help
+3566	See a Detailed Explanation
+3567	Click a green word with a solid or dotted underline while the mouse cursor looks like * to see a detailed explanation.
+3568	See an Explanation of a Screen
+3569	Some parts of the screen pictures can be clicked. Click them while the mouse cursor looks like * to see an explanation.
+3571	{Starting and Quitting Help}^{Searching Help}^{See Help with the [F1] Key}^{Search from the Contents}^{Search by Keyword}^{Using the Mouse}^{The Manuals and How to Use Them}
+3573	Contents
+3574	Click to see the contents of the help.
+3576	Keywords
+3577	Click to search by keyword.^When you type a keyword, the topics related to it are found^and listed. Choose a topic to see the explanation.
+3579	Back
+3580	Click to return to the topic you saw before.
+3582	Print
+3583	Prints what is shown.
+3585	«
+3586	You can look at the help topics one after the other.^Click to see the topic^before this one.
+3588	»
+3589	You can look at the help topics one after the other.^Click to see the topic^after this one.
+3592	Click to quit the help.
+3594	Pop-Up Window
+3595	Click a green word with a dotted underline^to see an explanation.
+3597	Green Word with a Dotted Underline
+3598	Click it to see an explanation.
+3600	Green Word with a Solid Underline
+3601	Click it to go to a page that explains more.^To return to the page before, click [Back].
+t3605	Searching Help
+3609	There are two ways to search the help.
+3610	Note: Click a word with a solid underline to go to a page that explains it in detail.
+3611	(A) {Search from the Contents}^(B) {Search by Keyword}
+3613	{Starting and Quitting Help}^{Using Help}^{See Help with the [F1] Key}^{Using the Mouse}^{The Manuals and How to Use Them}
+t3614	Search from the Contents
+3618	Click the topic you want to see. Double-click * to see more topics below it.^Select a topic with the mark * and click [Display], or double-click *, to see the explanation.
+3619	What the Marks Mean
+3620	*>The title of a help topic. Double-click to see the explanation.^*>The topics below this one are hidden. Double-click to see them.^*>All topics below this one are shown. Double-click to hide them.
+3622	{Starting and Quitting Help}^{Using Help}^{Searching Help}^{See Help with the [F1] Key}^{Using the Mouse}^{The Manuals and How to Use Them}
+t3623	Search by Keyword
+3627	Type the first letters of a keyword at "1." to see the keywords that begin with them.^Or click a keyword in the list at "2." to highlight it. Click [Display] to see the topic for the keyword. If there are several, "Topics Found" appears.
+3630	Choosing a Topic in "Topics Found"
+3631	If "Topics Found" appears, choose a topic and click [Display]. The explanation of the topic is shown.
+3635	Typing a Keyword
+3636	Type the first letters of a keyword^to see the keywords that begin with them.
+3638	Choosing a Keyword
+3639	Click a keyword in the list.^It is highlighted, and the topics for it are shown.
+t3640	See Help with the [F1] Key
+3644	Press the [F1] key at the top left of the keyboard to see help for the current situation.^For example, if you press [F1] while the shipyard commands are shown, the page "Shipyard Commands" opens.
+t3647	System Requirements
+3648	Checking the Settings and Setup| - Checking the system and the settings
+3651	You need the following to run this game.
+3652	Computer
+3653	A computer with an i486DX2 at 66 MHz or faster (Pentium at 100 MHz or faster recommended) that runs Microsoft(R) Windows(R) 95.
+3654	OS
+3655	Windows 95, Japanese version.
+3656	Memory
+3657	16 MB or more (24 MB or more recommended).
+3658	Hard Disk
+3659	At least about 35 MB of free space.
+3660	CD-ROM Drive
+3661	A drive that can play CD audio and transfers data at double speed or faster.
+3662	Display
+3663	640 x 480 pixels (dots) or more, with 256 colors.
+3664	Sound Board
+3665	A board that can play PCM sound (8-bit, mono, 22 kHz WAVE files).
+3666	Mouse or Keyboard
+3667	One that works with the Japanese version of Windows 95.
+3668	Note: About the setup of DirectX 2^>To play Daikoukai Jidai III, DirectX 2 must be set up on your hard disk. If it is not, it is set up on your hard disk together with Daikoukai Jidai III. Be sure to read {Setting Up DirectX 2} before you set up Daikoukai Jidai III.^^About the CD-ROM drive^>You can play the game with a CD-ROM drive of normal speed, but the picture may break up in movies.
+3669	^Note: About the letters on the screen^>The game uses the Windows fonts "MS Mincho" and "MS Gothic". If they are missing, another font is used instead. The text may then be a little harder to read.
+t3672	Display Settings: Colors
+3676	Before you set up Daikoukai Jidai III, set the display to 256 colors in the Control Panel.
+3677	(1) Open the Control Panel
+3678	Click this button {*}.^The Control Panel appears.
+3679	(2) Set the Display to 256 Colors
+3680	Double-click "Display". "Display Properties" appears.^Choose "Settings", then choose "256 Color" under "Color palette".
+3681	Note: If the display is already set to 256 colors, you do not need to do this. Click [Cancel] to quit.^Note: On some computers, the display becomes extremely slow if the "Desktop area" is set to 800 x 600 pixels or more.
+3682	(3) Restart Windows
+3683	Click [OK]. "System Settings Change" appears.^Click [Yes] to restart Windows 95. The new settings then take effect.
+3684	Note: If the display was already set to 256 colors, "System Settings Change" does not appear, and you do not need to restart.
+t3687	Display Settings: Screen Area
+3691	If you start Daikoukai Jidai III at a display resolution of 640 x 480 pixels (dots), the following message may appear.^In that case, change the settings of the screen area in one of the ways below.
+3693	Changing the Settings of the Taskbar
+3694	Change the settings of the taskbar before you start Daikoukai Jidai III.
+3695	(1) Click [Start], then "Taskbar" in the "Settings" menu. "Taskbar Properties" appears. Click "Taskbar Options".^(2) Remove the check mark at "Always on top", or check "Auto hide". Then click [OK].
+3696	Changing the Resolution to 800 x 600 Pixels (Dots) or More
+3697	Change the display resolution in the Control Panel before you start Daikoukai Jidai III.
+3698	(1) Click this button {*}. The Control Panel appears.^(2) Double-click "Display". "Display Properties" appears.^      Choose "Settings", then choose 800 x 600 pixels (dots) or more under "Desktop area". Then click [OK].^(3) You are asked to confirm the change. Click [OK] if you agree.^(4) The setting is changed. You are asked whether to keep it.
+3699	      Click [Yes] to keep the setting. Click [No] to go back to the old setting.
+t3702	Installing the CD-ROM Drive
+3706	To play this game you need a CD-ROM drive with double speed or more. Install the drive so that it works correctly.^To use a CD-ROM drive, you must install and connect it and set up its device driver.^After installing it, you can check it with an ordinary audio CD.
+3707	For details about connecting a CD-ROM drive, see the manual of your computer or of the drive.
+3709	{Connecting the Sound}^{Installing the CD-ROM Driver}^{Checking the CD-ROM Drive}^{Troubleshooting Topics}
+t3710	Connecting the Sound
+3714	If the CD-ROM Drive Is External or Was Added Later
+3715	You must do either (A) or (B).
+3716	(A) Connect the PHONE (or LINE-OUT) jack of the CD-ROM drive to the LINE-IN jack of the computer.
+3717	(B) Connect external speakers to the CD-ROM drive.
+3719	You can use an ordinary audio cable for this.
+3720	If the CD-ROM Drive Is Built In
+3721	On some computers you must connect the sound even if the CD-ROM drive is built in. See the manual of your computer.
+3723	{Installing the CD-ROM Driver}^{Checking the CD-ROM Drive}^{Installing the CD-ROM Drive}^{Troubleshooting Topics}
+t3724	Installing the CD-ROM Driver
+3728	This game plays its music as CD audio. To hear it, you must install the CD-ROM driver. For details, see the manuals of your computer, Windows 95 and the CD-ROM drive.
+3730	{Connecting the Sound}^{Checking the CD-ROM Drive}^{Installing the CD-ROM Drive}^{Troubleshooting Topics}
+t3731	Checking the CD-ROM Drive
+3735	Before you play this game, or if a message such as "Cannot open the CD device" appears, check with an ordinary audio CD whether the CD-ROM drive works correctly.^If it does not, check whether the drive is installed correctly and whether its driver is installed in Windows.
+3737	{Connecting the Sound}^{Installing the CD-ROM Driver}^{Installing the CD-ROM Drive}^{Troubleshooting Topics}
+t3738	How to Set Up the Game
+3739	Checking the Settings and Setup| - Setting up the game
+3742	To play this game, you must set it up on your hard disk.^The setup installs DirectX 2 as well as the game itself.^For the steps, see the following topics.^Before you begin, be sure to read about DirectX 2 ("Setting Up DirectX 2" under Related Topics).
+3744	{Setting Up DirectX 2}^{Setting Up the Game (AutoPlay)}^{Setting Up the Game (Manually)}^{Setting Up Again}^{Removing the Game}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3745	Setting Up DirectX 2
+3749	This game uses DirectX 2.^If DirectX 2 is not on your hard disk, it is installed automatically when you set up the game.^If your display driver does not work with DirectX 2, a message may ask you to replace the driver. In that case, follow the message and replace it.
+3751	Click [Yes] to replace the current display driver.
+3752	Click [No] to go on with the setup without replacing the display driver. The screen of the game may then not be shown correctly. To enjoy the game at its best, replace the driver.^Replacing the display driver may, however, cause display problems on your computer and in other applications.^In that case, install the display driver that came with your computer or application (the original driver), or set up the application again.
+3753	If a driver newer than DirectX 2 is already on your computer, you are asked whether to replace it with the DirectX 2 driver.^In that case, do not replace it.
+3755	{Setting Up Again}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3756	Setting Up the Game (AutoPlay)
+3760	^When the display settings are done, set up Daikoukai Jidai III on your hard disk with its setup program. If the setup program does not start automatically, start it manually.^Follow steps (1) to (6) below.
+3761	(1) Start Windows 95
+3762	Start Windows 95. If it is already running, close all other applications.
+3763	(2) Insert the CD-ROM
+3764	Put the CD-ROM of Daikoukai Jidai III for Windows 95 into the CD-ROM drive.^The setup program starts automatically (AutoPlay).
+3765	Note: On some computers the setup program does not start automatically. In that case, start it as described under "Manually".
+3766	(3) Choose Where to Set Up the Game
+3767	Click [Next] and choose the drive and folder.^The default is "X:\Program Files\KOEI\Costa Del Sol" (X is the drive with Windows 95).^To change it, type another drive and folder, or click [Browse] to choose them.^Then click [Next].
+3768	Note: Do not choose a drive with removable media, such as a floppy disk. The game may not work correctly.
+3769	(4) Run the Setup
+3770	You are asked to confirm.^Click [Finish] to run the setup.
+3771	(5) Finish the Setup
+3772	When the setup is done, "The setup is complete." appears. Click [OK].
+3773	Note: You may need to restart Windows 95 after the setup.^Note: Some computers shut down but do not start again when you restart.^  In that case, start Windows 95 in the usual way.^Note: If the setup does not work, check the system requirements and the settings of Windows 95, then run the setup again.
+3775	{Setting Up DirectX 2}^{Setting Up the Game (Manually)}^{Setting Up Again}^{Removing the Game}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3776	Setting Up the Game (Manually)
+3780	If the setup program does not start automatically, set up the game manually.
+3781	(1) Open "Add/Remove Programs" in the Control Panel
+3782	Click this button {*}. "Add/Remove Programs Properties" appears.
+3783	(2) Click [Install]
+3784	Click "Install" under "Install/Uninstall". "Install Program From Floppy Disk or CD-ROM" appears. Insert the CD-ROM of Daikoukai Jidai III for Windows 95 and click [Next].
+3785	This may not work if there is a disk in another drive. Remove all disks except the CD-ROM.
+3786	(3) Check the Command Line
+3787	Check whether the command line is "X:\Setup.exe" (X is the CD-ROM drive).^If not, click [Browse], choose "Setup(.exe)" on "X:" (the CD-ROM drive) and click [Open].
+3790	Click [Finish] to start the setup program.
+3795	{Setting Up DirectX 2}^{Setting Up the Game (AutoPlay)}^{Setting Up Again}^{Removing the Game}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3796	Setting Up Again
+3800	Set up the game again if its data was lost or the screen looks wrong. Follow steps (1) to (3) of "Setting Up the Game (Manually)". The following screen appears.
+3802	Setting Up Only Daikoukai Jidai III for Windows 95 Again
+3803	Do this if, for example, data of Daikoukai Jidai III for Windows 95 itself was lost.^Choose "Normal setup" and click [Next]. The rest is the same as in a normal setup.^See "Setting Up the Game (AutoPlay)" under Related Topics.
+3804	Setting Up Only DirectX 2 Again
+3805	If you set up another application and it overwrites DirectX 2,^Daikoukai Jidai III for Windows 95 may no longer work correctly.^In that case, set up DirectX 2 again.^Choose "Set up only DirectX(TM) 2" and click [Finish].
+3807	{Setting Up the Game (AutoPlay)}^{Setting Up the Game (Manually)}^{Setting Up DirectX 2}^{Removing the Game}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3808	Removing the Game
+3812	If you no longer need this game, remove it as follows.
+3813	Note: After removing the game you must set it up again to play it. To play again, follow the steps for the display settings, the CD-ROM drive and the setup of the game.
+3816	(2) Remove Daikoukai Jidai III for Windows 95
+3817	Choose "Daikoukai Jidai III for Windows 95" in the list and click "Add/Remove".^You are asked whether you want to remove it. Click [Yes]. The Koei uninstaller starts and removes the game.
+3818	(3) Restart Windows 95
+3819	Click [Start], then "Shut Down".^"Shut Down Windows" appears.^Choose "Restart the computer?" and click [Yes].^When Windows 95 has restarted, the game has been removed.
+3821	{Setting Up the Game (AutoPlay)}^{Setting Up the Game (Manually)}^{Setting Up Again}^{Setting Up DirectX 2}^{Troubleshooting Topics}^{Trouble with DirectX 2}
+t3822	Start the Game
+3823	From Start to Finish| - Starting the game
+3826	Start Daikoukai Jidai III for Windows 95 as follows.
+3827	(1) Start Windows 95
+3828	Start Windows 95. If it is already running, close all other applications.
+3829	(2) Insert the CD-ROM
+3830	Put the CD-ROM of Daikoukai Jidai III for Windows 95 into the CD-ROM drive. The start menu of the game appears.
+3832	If it does not appear, click [Start], then "Daikoukai Jidai III for Windows 95" in the Koei folder under "Programs".
+t3835	Start a New Game
+3839	Click [Start Game] in the start menu. The {main menu} appears.^Click {[NEW GAME]} in the main menu.^You now register a player character.^You can create a character yourself or start with a ready-made one.
+t3842	How to Quit the Game
+3843	From Start to Finish| - Quitting the game
+3846	There are three ways to quit the game.^(1) {Quit with [Options]}^(2) {Quit from the Menu Bar}^(3) {Quit with the [x] Button}
+3847	You can also quit by holding down the Alt (GRPH) key and pressing F4.
+t3850	Quit with [Options]
+3854	(1) In a town, go into an inn or your home and click {[Options]} in the menu. If you are not in a building, right-click to open the menu of commands. At sea and on land, right-click or press [0] to open the menu and click {[Options]}.^(2) Click [Suspend Game] / [Quit Game].^(3) You are asked whether to quit. Click [OK].^(4) The main menu appears. Choose [QUIT GAME] to quit the game.
+3855	Note: If you click [Suspend Game], your progress is saved.
+t3858	Quit from the Menu Bar
+3862	(1) Click {[File] - [Exit]} in the menu bar.^(2) You are asked whether to quit. Click [OK].^(3) The game ends.
+t3865	Quit with the [x] Button
+3869	(1) Click the [x] button at the top right of the window.^(2) You are asked whether to quit. Click [OK].^(3) The game ends.
+t3872	Save Data
+3873	From Start to Finish| - Saving, loading and settings
+3876	You can save your progress.^There is one save on the hard disk.^There are two ways to save.
+3877	(A) Save with [Options] - [Save]
+3878	Go home or into an inn in your own country and use {[Options] - [Save]}.^You can load the saved data as often as you like.
+3879	(B) Save with [Options] - [Cancel] ([Suspend Game])
+3880	Go into an inn outside your own country and use [Options] - [Cancel].^At sea and on land, right-click or press [0] to open the menu of commands, then use [Options] - [Suspend Game].^After saving, you return to the {main menu}.^You can load the saved data only once.
+3881	Note: Data saved with [Cancel] ([Suspend Game]) is lost when you load it.
+t3884	Load Data
+3888	Load the saved data to go on playing.
+3889	(A) Load with [Options] - [Load]
+3890	In a town, go into an inn or your home and use {[Options] - [Load]}.^This is not possible at sea or on land.^The data you saved last is loaded.
+3891	(B) Load with [LOAD GAME] in the main menu
+3892	Click {[LOAD GAME]} in the main menu.^The data you saved last is loaded.
+t3895	Change the Settings
+3899	You can change settings such as the screen display.^To do so, use {[Options]} in the menu bar.^Click an item or its box to change it.^When you have finished, click [OK].
+3900	Screen Effects
+3901	Choose whether changes in the weather, such as clouds in the wind and rain, are animated. If not, the direction of the wind, the speed of your ship and so on are shown as text.^Check the box to see the animation.
+3902	Note: Remove the check mark if you want the game to run faster.
+3903	Screen Effects During Events
+3904	Unexpected things happen at sea, such as running into an iceberg.^Choose whether animations are shown for such events. This is only possible if screen effects are on.^Check the box to see the animations.
+3905	Play Music
+3906	Choose whether music is played.^Check the box to hear it.^Remove the check mark to turn it off.
+3907	Play Sound Effects
+3908	Choose whether sound effects are played.^Check the box to hear them.^Remove the check mark to turn them off.
+3909	Volume (Button)
+3910	Sets the volume. The volume control of Windows appears.
+t3913	What Is in the Main Menu
+3914	Main Menu and Menu Bar| - About the main menu
+3917	Click {[Start Game]} in the start menu to see the following menu.^Here you start a new game, go on with a game, quit and so on.
+t3921	NEW GAME
+3925	Starts a new game.
+3926	If you play for the first time
+3927	Choose whether to start with a beginner's character or create a new one. You can create one character at a time.
+3928	If you have played before (and there is saved data)
+3929	If there is a character in play, choose what to do with that character.
+3930	Retire this character
+3931	The character in play retires and is registered as a {legacy character}.^You can have up to five legacy characters.^For the steps, see "Registering a Legacy Character" under Related Topics.^You then register a new player character. If you have legacy characters, you also choose whether they appear in the game.
+3932	Delete this character
+3933	The data of the character in play is deleted.^You then register a new player character. If you have legacy characters, you also choose whether they appear in the game.
+3934	Do not make a new character
+3935	Returns to the main menu.
+3942	The character you play.
+3944	Legacy Character
+3945	The double of a player character.^It does the same things in the game as the character did before.^When you register a player character as a legacy character, the record of their discoveries is passed on to your next player character.^With your next player character, you can then look for things you did not discover last time.
+t3946	LOAD GAME
+3950	Goes on with the last game (from the point where you saved).
+t3953	MINI GAMES
+3957	Lets you play the mini games you have cleared in the game.
+t3960	QUIT GAME
+3964	Closes the main menu and quits the game.
+t3967	Using the Menu Bar
+3968	Main Menu and Menu Bar| - About the menu bar
+3971	With the menu bar at the top of the screen you can quit the game, change the settings, open the help and so on.
+t3975	File Menu
+t3984	Options Menu
+3988	You can change settings such as the screen display.^Click an item or its box to change it.^When you have finished, click [OK].
+4001	{Change the Settings}^{Using the Menu Bar}
+t4002	Help Menu
+4007	Opens the help of Daikoukai Jidai III.
+4008	Search for Keyword
+4009	Opens the page you want from a list of keywords.
+4010	Using Help
+4011	Explains how to use the online help.
+4012	About
+4013	Shows the version of this game.
+4015	{Starting and Quitting Help}^{Using Help}^{Searching Help}^{Search from the Contents}^{Search by Keyword}^{See Help with the [F1] Key}^{The Manuals and How to Use Them}^{Using the Menu Bar}
+t4016	About the Information on the Screen
+4020	Messages in the area at the bottom of the screen explain the situation.^For example, a message tells you when you raise or drop the anchor at sea.^Look here when you want to know what is going on.
+t4025	Choosing the Information Shown
+4029	You can choose which information is shown at the top of the screen.
+4030	Items You Can Choose
+4031	Turn the following items ON to show them at the top of the screen.^Only a limited number fits.^If there is not enough room, turn other items OFF.^The items also change automatically depending on whether you are in a town, at sea or on land.
+4032	Date>The current date.^Crew / Men>The number of ship's crew or expedition members.^Water / Food>The amount of water and food.^Longitude / Latitude>Your position.^>Not shown unless you have a quadrant or a Sextant.^Gold>The gold you have.^Fatigue>The Fatigue of your crew.^Fame>The fame of the player character.^Town>The name of the town you are in.^Language>The language used in the town you are in.
+4033	Price Index>The price level of goods in the town you are in.^Contract>The days left until the time limit, if you have a contract with a sponsor.
+4035	(1) Move the mouse cursor to the place where the information is shown and click.^(2) A menu appears.^      It lists the items you can choose.^      Click an item to turn it ON or OFF.^      Turn ON the items you want to see and turn OFF the others.^(3) When you have finished, click [Back].
+t4039	Troubleshooting Topics
+4040	Trouble and User Support| - Before you think it is broken
+4043	If something seems to be wrong, click the topic that fits. It explains what to do.^If no topic fits, or the problem remains, please contact our user support.
+4045	{The Game Cannot Be Set Up}^{The Game Does Not Start}^{The Game Stops / The Screen Is Not Shown Correctly}^{Trouble with DirectX 2}^{The Game Is Slow}^{Music and Sound Effects Are Not Played Correctly}^{Movies Are Not Played}^{An Error Message Appears During the Game}
+t4046	The Game Cannot Be Set Up
+4050	- Is the CD-ROM drive installed correctly?
+4051	Check whether the CD-ROM drive is installed correctly.
+4052	- Does your computer meet the system requirements?
+4053	Check your computer against the system requirements, then run the setup again from the beginning.
+4055	{Installing the CD-ROM Drive}^{System Requirements}^{Troubleshooting Topics}
+t4056	The Game Does Not Start
+4060	- Are other applications running in Windows?
+4061	If other applications are running, there may not be enough memory to start the game. Close all other applications, then start the game.
+4062	- Do the system and the setup match the manual?
+4063	To play this game, your computer must meet the system requirements and the game must be set up correctly. If not, an error message appears when you try to start it. Check the system requirements and the setup of the game.
+4065	{System Requirements}^{Setup Steps}^{Troubleshooting Topics}
+t4066	The Game Stops / The Screen Is Not Shown Correctly
+4071	If other applications are running in Windows, the game may stop. Close all other applications, then start the game.
+4072	- Does your CD-ROM drive transfer data at double speed or faster?
+4073	To play this game, you need a CD-ROM drive that transfers data at double speed or faster. Check whether your drive transfers data at double speed (300 kB/s) or faster.
+4074	- Is "Show video in" set to "Full screen"?
+4075	If "Show video in" is set to "Full screen", the game may stop. Change the setting as follows.
+4076	(1) Click this button {*}. "Multimedia Properties" appears.^(2) Click "Video".^     Under "Show video in", click the circle at [Window].
+4078	{System Requirements}^{Troubleshooting Topics}
+t4079	Trouble with DirectX 2
+4082	Trouble with DirectX 2
+4083	- You Are Asked to Replace the Display Driver
+4084	While you set up Daikoukai Jidai III for Windows 95 and DirectX 2, the following message may appear.
+4086	Click [Yes] to replace the current display driver.^Click [No] to go on with the setup without replacing the display driver. The screen of the game may then not be shown correctly. To enjoy the game at its best, replace the driver.^Replacing the display driver may, however, cause display problems on your computer and in other applications.^In that case, install the display driver that came with your computer or application (the original driver), or set up the application again.
+4087	- A Driver Newer Than DirectX 2 Is on Your Computer
+4088	During the setup you are asked whether to replace the current driver (the one on your computer) with the DirectX 2 driver.^In that case, do not replace it.
+t4091	The Game Is Slow
+4095	24 MB of memory are recommended for this game. With about 16 MB, the game may be slow because Windows uses the hard disk to make up for the missing memory. Check how much memory your computer has.
+t4098	Music and Sound Effects Are Not Played Correctly
+4103	If other applications are running, the music and sound effects may not be played correctly. Close all other applications, then start the game again.
+4104	- Is the volume turned down?
+4105	Turn up the volume of your computer or of the external speakers.
+4107	Check whether the CD-ROM drive is installed correctly. The drive must be able to play the music of this game. Check with an audio CD whether it plays music correctly.
+4108	- Does your computer support PCM sound?
+4109	This game uses PCM sound for its sound effects. Check in the manual of your computer whether it can play PCM sound (8-bit, mono, 22 kHz WAVE files). If not, you need a sound board that supports PCM sound.
+4111	{Installing the CD-ROM Drive}^{Troubleshooting Topics}
+t4112	Movies Are Not Played
+4116	If you set up Windows 95 with the minimum configuration, its video playback is not installed.^In that case, install it as follows.
+4117	Installing Video Playback
+4118	(1) Click this button {*}. "Add/Remove Programs Properties" appears.
+4119	(2) Click "Windows Setup".
+4120	(3) Choose "Multimedia" under "Components" and click [Details].^(4) Check the box to the left of "Video Compression".^(5) Click [OK].^(6) Click [Apply].^(7) The "Copying Files" dialog appears. Insert the CD-ROM or floppy disk of Windows 95 and click [OK].^(8) When the files have been copied, click [OK] to close "Add/Remove Programs".
+t4123	An Error Message Appears During the Game
+4127	If the game stops at the start or while running and an error message appears, there may be a problem with Windows 95 on your computer.^Check your Windows 95 system. If you cannot find or solve the problem, write down the error message and contact our {user support}.
+t4130	User Support
+4134	If the game you bought does not start, or stopped working after you played it a few times, please send^(1) the warranty card and^(2) the {support sheet} (filled in)^to the user support for Daikoukai Jidai III for Windows 95. We will look into the problem and then handle it as follows. Please note that we cannot give our usual warranty without the warranty card.
+4135	(1) If the fault is our responsibility, for example a manufacturing defect,^      we will take care of it.^(2) If the fault is not our responsibility, for example a scratch on the CD-ROM caused by carelessness,^      we cannot give support.^(3) We do not exchange games that were bought by mistake.^(4) We give no support for copies and second-hand products.
+4136	Note: Checking and repairing a faulty product may take some time. It may take longer if you do not describe the problem.^Note: We cannot take responsibility for items lost in the mail.
+4137	Address (1996)
+4138	Koei Co., Ltd., 1-23-3 Minowa-cho, Kohoku-ku, Yokohama 223, Japan^User Support, Daikoukai Jidai III for Windows 95
+4139	Questions (1996)
+4140	Please understand that we cannot answer questions about the content of the game.^Phone 045(561)6861    Monday to Friday (except holidays), 10:00 to 12:00 and 1:00 to 5:00 p.m.
+4141	New Products (1996)
+4142	Phone 045(561)1100 (computer games only)
+t4145	Support Sheet
+4149	Print this page or copy the support sheet at the end of the Startup Manual.^^Reading of your name^Name>>>>>Phone^^Address^^^- Computer^(Model:>>>>)^- OS^Windows 95>[ ] Preinstalled    [ ] Other^  If other^(Maker / product / version:>>>>>)^- Memory (RAM)^(>>) MB^- Memory expansion board^  [ ] No    [ ] Yes^(Size / how it was added:>>>>>>)^- Hard disk^(Maker / model / how it was added:>>>>)
+4150	- Display^(Maker / model:>>>>>)^- CD-ROM drive^(Maker / model:>>>>>)^- Graphics accelerator board^(Maker / model:>>>)^- {Display driver}^(File name / size / date / time:>>>>)^- Sound board^(Maker / model:>>>>>)^- CPU clock speed^(>>) MHz^- Error message^  [ ] No    [ ] Yes^(Error name:>>>>>>)^Where it happened: module (          ) address (          )
+4151	- Other expansion boards^  [ ] No    [ ] Yes^(Maker / model:>>>>>)^When removed: ([ ] works  [ ] does not work)^>^----------------------------------------------------------------------^Description of the problem (please be as specific as possible)
+t4152	Checking the Display Driver
+4156	If you do not know the manufacturer, version or current files of your display driver, find them out as follows.
+4157	(1) Open "Display Properties" from the Control Panel
+4158	Click this button {*}. "Display Properties" appears.
+4159	(2) Open "Change Display Type"
+4160	Click "Settings", then the [Change Display Type] button. "Change Display Type" appears.
+4161	(3) Check the Adapter Type
+4162	Look at "Manufacturer / Version / Current files" under "Adapter Type".
+c3	Getting Ready to Play - Startup
+c4	How to Use the Manuals and Help
+c5	About the Manuals
+c10	How to Use Help
+c16	See Help with the [F1] Key
+c17	Checking the Settings and Setup
+c18	Checking the System and the Settings
+c26	Setting Up the Game
+c33	From Start to Finish
+c34	Starting the Game
+c37	Quitting the Game
+c42	Saving, Loading and Settings
+c46	Title Menu and Menu Bar
+c47	About the Main Menu
+c53	About the Menu Bar
+c60	Trouble and User Support
+c61	Before You Think It Is Broken
+c74	The World of Daikoukai Jidai III
+c75	The Spirit of Daikoukai Jidai III
+c90	Creating a New Character
+c105	Call Up Commands with a Right-Click
+c115	How to Progress in the Game
+c116	Choosing the Goal of Your Voyage
+c124	Preparing for the Voyage
+c133	Preparing to Set Sail
+c144	During the Voyage
+c157	Search on Land
+c170	The Commands
+c174	Library Commands
+c177	Mansion, Trading House and Scholar's House Commands
+c187	Palace Commands
+c206	Guild Commands
+c209	Tavern Commands
+c212	Drink (Brandy, Wine...)
+c218	Inn Commands
+c222	Options
+c226	Market Commands
+c230	Trading Post Commands
+c234	Home Commands
+c246	Port Commands
+c253	Report
+c254	Shipyard Commands
+c260	City Gate Commands
+c263	Other Commands
+c273	Sea Commands
+c282	Land Commands
+c292	Sea Battle Commands
+c299	Land Battle Commands
+c309	Data
+c315	Skills
+c320	About Ships
+c321	List of Ships
+c333	Other Data
+c334	About Units
+c342	About Items and Trade Goods
+c346	About the Q&A
+k0	[x] Button
+k1	[F1] Key
+k5	Setting Up DirectX 2 Again
+k7	Deleting the Files of Daikoukai Jidai III
+k21	Using the Q&A
+k22	Buying and Selling Items
+k23	Taking Out Items
+k24	Exchanging Items
+k25	Buying Items
+k27	Selling Items
+k28	Storing Items
+k32	Spain
+k33	When an Error Message Appears
+k35	Online Help
+k43	Characters
+k44	Character Data
+k45	Creating a Character
+k46	Checking a Character's Data
+k49	Gambling
+k50	Guild
+k52	Clicking
+k55	How to Progress in the Game
+k56	System Requirements
+k59	Saving the Game
+k60	Setting Up the Game
+k63	Loading the Game
+k64	Playing at a Comfortable Speed
+k66	Setting Up the Game Again
+k67	Going On with a Game
+k69	Starting a Game
+k70	Quitting the Game
+k72	About the Game
+k73	What You Can Do During the Game
+k74	Changing the Screen Display During the Game
+k78	Showing the Commands
+k79	List of Commands
+k81	Sub-Manual
+k82	Support
+k85	Using the Scroll Bar
+k86	Startup Manual
+k88	Sponsors' Interests
+k89	Seeing Information About Sponsors
+k90	Looking for a Sponsor
+k93	Notes on the Setup
+k94	Other
+k96	Other Data
+k98	Other Attacks
+k100	Taskbar Settings
+k101	Double-Clicking
+k104	Display Settings
+k105	Data
+k106	Loading Data
+k107	Saving Data
+k110	Dragging
+k111	Drag and Drop
+k113	Fold
+k117	Seeing Hints
+k120	Eiji Fukuzawa
+k121	Death of the Player Character
+k124	Seeing Information About the Player
+k125	Playing Manual
+k128	Giving a Presentation
+k129	How to Give a Presentation
+k130	Discoveries Made Before a Presentation
+k132	A Word from the Producer
+k136	Starting Help (How to)
+k141	Starting Help
+k142	Quitting Help
+k144	How to Play Poker
+k146	Seeing Other Characters' Records
+k147	Breaking Other Characters' Records
+k148	Going to Other Ports
+k149	Portugal
+k153	Add a Mast
+k156	Playing Mini Games
+k160	Menu Bar
+k166	Finding Ruins and Treasures
+k167	Searching for Ruins
+k169	Buy a Drink
+k170	Taking Out (Items)
+k171	Withdraw (Gold)
+k173	Right-Clicking
+k175	Luck
+k178	Palace
+k181	Finding Out What to Do
+k182	Add Sails
+k183	Screen Resolution
+k184	The Parts of the Screen
+k185	Messages at the Bottom of the Screen
+k187	Setting the Screen Area
+k191	Sea
+k193	Things to Do at Sea
+k196	When You Have Trouble at Sea
+k197	You Cannot Go Out to Sea
+k198	If You Cannot Go Out to Sea
+k199	Going Out to Sea
+k202	Sea Battle
+k206	The Course of a Sea Battle
+k207	Leaving a Sea Battle
+k209	You Cannot Leave a Town
+k210	How to Leave a Town
+k215	Finding Out Where a Town Is
+k216	Size of a Town
+k217	Buildings in a Town
+k218	Seeing Information About a Town
+k219	Status of a Town
+k220	People in a Town
+k221	In a Town
+k222	What You Can Do in a Town
+k224	When You Have Trouble in a Town
+k228	Scholar's House
+k236	Seeing Information About Your Fleet
+k237	Seeing the State of Your Fleet
+k238	Seeing the Performance of Your Fleet
+k244	Changing the Flagship
+k245	Changing the Flagship
+k247	Seeing the Records
+k248	Skills
+k250	You Cannot Learn a Skill
+k257	Resting (in a Town)
+k260	Church
+k261	Short Range
+k262	Withdrawing Gold
+k264	Depositing Gold
+k265	When a Contract Has Run Out
+k266	Finding Out the Time Limit of a Contract
+k267	Seeing Information About a Contract
+k268	Seeing the Terms of a Contract
+k269	Making a Contract
+k271	Canceling a Contract
+k276	Health Notice
+k277	Seeing a Building and Its Notes
+k278	Going into a Building
+k279	How to Search
+k280	Finding Out Where You Are
+k281	Language
+k282	Finding Out the Language of a Region
+k286	Trading Post
+k288	Handling Trade Goods
+k289	Getting Information About Trade Goods
+k293	Setting Sound Effects and Volume
+k294	Port
+k295	If You Cannot Leave Port
+k296	How to Leave Port
+k297	Finding Out Where a Port Is
+k299	Seeing Where You Have Sailed
+k300	Achieving the Goal of Your Voyage
+k302	Navigators
+k307	Logbook
+k309	Getting Supplies During a Voyage
+k311	Buy (Ships)
+k312	Seeing What You Have Done So Far
+k314	Children
+k316	Market
+k318	Items You Have
+k319	Passing the Time
+k320	Historical Background
+k321	Home
+k322	Setting Up Automatically
+k323	Topics with a Solid Underline
+k324	Undoing
+k325	Strengthening the Defense
+k326	Setting Up Manually
+k327	Drinking
+k328	Tavern
+k329	Women in Taverns
+k335	Exchanging Gunfire
+k336	Inn
+k341	How to Set Sail
+k343	Beginner's Characters
+k344	If You Have 0 Gold
+k345	Seeing Information About Your Belongings
+k347	Repairing a Damaged Ship
+k348	Trading House
+k351	Landing
+k354	State of the Crew
+k355	Changing the Number of Crew
+k356	How to Dismiss Crew
+k357	Recruiting Crew
+k358	How to Recruit Crew
+k360	City Gate
+k364	Getting Information
+k366	Seeing Help for the Situation
+k367	When Food Runs Low
+k369	Listening to People
+k370	Seeing Information About a Person
+k372	Library
+k373	Loading Water / Food / Materials / Ammo
+k374	When Water Runs Low
+k376	Getting Water and Food
+k378	Heirs
+k381	After a Battle
+k382	Battle
+k383	Skipping the Battle Animation
+k385	Avoiding a Battle
+k386	Changing the Battle Formation
+k388	Sorting Out Booty
+k389	Ships
+k390	Making a Ship Hold More Cargo
+k391	Giving Ships Movement Orders
+k392	Return to Ship
+k395	Restoring a Ship's Durability
+k396	Changing a Ship's Name
+k397	Getting a Ship for Free
+k398	Moving a Ship (Sea Battle)
+k399	Collecting a Ship
+k400	Refitting a Ship
+k401	Making a Ship Stronger
+k403	Getting a Ship
+k405	Repairing a Ship
+k407	Getting More Ships
+k408	Making a Ship Faster
+k410	Moving a Ship
+k412	Buying a Ship
+k413	Selling a Ship
+k414	If You Have Several Ships
+k415	Storing a Ship
+k418	Rename Ship
+k422	Controls
+k423	Price Index
+k424	Shipyard
+k426	Health
+k433	Buy Cannons
+k434	Exploration
+k436	State of the Expedition
+k438	Wits
+k439	View Map
+k442	Copyright
+k448	Mansion
+k449	Checking the Strength of Units
+k456	Dealing Heavy Damage to the Enemy
+k457	The Enemy Leader's Unit
+k459	Topics with a Dotted Underline
+k460	Using the Calculator
+k461	Registered Characters
+k466	Getting Information About a Specialty
+k469	Chronology
+k472	Deciding the Abilities
+k474	Sell (Ships)
+k476	List of Your Discoveries
+k477	Seeing the Record of Discoveries
+k478	Seeing Hints About Discoveries
+k480	Seeing the Description of a Discovery
+k481	Getting Information About a Discovery
+k482	If You Cannot Report a Discovery to a Sponsor
+k483	When You Have Made a Discovery
+k484	Finding Out the Date of a Discovery
+k486	Change Sails
+k487	Recovering from Fatigue
+k491	Choosing the Information Shown
+k492	Attacking Normally
+k493	Add Buoyancy
+k494	Might
+k495	Seeing Information About Your Officers
+k496	Changing Your Officers' Posts
+k497	How to Find Officers
+k500	Units
+k501	Unit Data
+k505	Arranging Units
+k508	Reading Books
+k509	Letters on the Screen
+k512	Storage (Items)
+k516	Reinforce
+k518	Reward
+k519	Exchanging Cannon Fire
+k520	Change Gun Ports
+k527	The Steps of an Adventure
+k528	Gaining an Advantage on Adventures
+k536	Charm
+k538	Entering a Name
+k539	Entering a Name (List)
+k541	Choosing the Right Ship for Your Goal
+k542	Add Volume
+k543	Land
+k544	Going from Land to Sea
+k546	Things to Do on Land
+k549	When You Have Trouble on Land
+k553	Moving on Land
+k556	Land Battle
+k560	The Course of a Land Battle
+k561	Leaving a Land Battle
+k562	How to Fight a Land Battle
+k563	Plunder
+k567	Choosing Legacy Characters
+k568	Legacy Save System
+k571	Historical Figures
+k572	Chronology of History
+k574	Stop Speaking to Someone

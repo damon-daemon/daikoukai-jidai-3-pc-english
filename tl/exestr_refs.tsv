@@ -333,6 +333,7 @@
 52387c	164	-	5278d4:ptr
 523920	264	-	5278d0:ptr
 523a28	212	-	5278cc:ptr
+523afc	220	-	5278c8:ptr
 523bd8	152	-	5278c4:ptr
 523c70	176	-	5278c0:ptr
 523d20	136	-	5278bc:ptr
@@ -2372,10 +2373,22 @@
 536bdc	8	-	537080:ptr
 536be4	16	-	53704c:ptr
 536bf4	16	-	537018:ptr
-536c08	13	MID	4222ed:other,434445:other,4344c3:other,4344f9:other
-536d0c	16	ARR	
-536e10	8	ARR	
-536f14	12	ARR	
+536c08	65	ARR	4222ed:other,434445:other,4344c3:other,4344f9:other
+536c49	65	ARR	
+536c8a	65	ARR	
+536ccb	65	ARR	
+536d0c	65	ARR	
+536d4d	65	ARR	
+536d8e	65	ARR	
+536dcf	65	ARR	
+536e10	65	ARR	
+536e51	65	ARR	
+536e92	65	ARR	
+536ed3	65	ARR	
+536f14	65	ARR	
+536f55	65	ARR	
+536f96	65	ARR	
+536fd7	65	ARR	
 537558	8	-	4344ed:push
 537590	36	-	4f6058:ptr
 5375b4	40	-	4f6038:ptr
@@ -3306,6 +3319,7 @@
 53e82c	12	-	436b0d:push,436b66:push,436bf2:push,436c48:push,436c9d:push,436d79:push,436f00:push,436f19:push,436f32:push,436f4b:push,436f64:push
 53e838	32	-	436f46:push,436f5f:push
 53e858	12	-	436607:push,436797:push
+53e864	4	-	4361be:push,43621f:push
 53e870	72	-	4377fa:push,437fd3:push
 53e8b8	32	-	437f82:push
 53e8d8	32	-	437e53:push
@@ -3522,6 +3536,7 @@
 53f8a8	20	-	439c8b:push
 53f8bc	20	-	439c77:push
 53f8d0	20	-	439c5d:push
+53f8fc	28	-	43a555:push
 53f918	152	-	43a540:push
 53f9b0	44	-	43a3e2:push
 53f9f8	48	-	43a976:push,43aad6:push
@@ -4303,6 +4318,10 @@
 5447e4	4	ARR	
 545098	28	-	448cf4:push,448d32:push
 5450c0	32	-	448cb9:push
+5450e0	96	-	448f9b:push,448fdc:push
+54514c	100	-	448f32:push
+5451b0	108	-	448efd:push
+545228	96	-	448ec9:push
 545294	136	-	448e79:push
 54531c	20	-	44a180:push
 545330	20	-	44a130:push
@@ -5415,6 +5434,7 @@
 5510ac	16	-	48a059:push,48a926:push,48afe1:push
 5510bc	8	-	48a986:push
 5510c4	8	-	48b0ed:push
+5510cc	4	-	48b097:push
 5510d0	8	-	48b041:push
 5510e8	16	-	48b964:push
 551100	20	-	48b94c:mov
@@ -5439,6 +5459,7 @@
 5512c4	16	-	48cf7e:push
 5512d4	12	-	48cd17:push
 5512e0	12	-	48ccb4:push
+5512ec	12	-	48cc61:push
 5512f8	16	-	48cc08:push
 551308	12	-	48cb82:push
 551314	12	-	48cb13:push

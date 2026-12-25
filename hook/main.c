@@ -7,7 +7,7 @@
 #include <windows.h>
 #include "hook.h"
 #define GAME_STAMP 0x375636f5u                /* PE timestamp of CDS95.EXE 1.2 */
-static char dir[MAX_PATH];
+char dir[MAX_PATH];                            /* game folder */
 static HANDLE lf = INVALID_HANDLE_VALUE;
 
 /* TEXTLOG.TXT next to the game, written only if it exists (tools/install.py --log) */
@@ -44,7 +44,7 @@ void branch(DWORD va, DWORD len, DWORD check, BYTE op, void *to)
     b[0] = op; *(DWORD *)(b + 1) = (DWORD)to - (va + 5);
     poke(va, len, check, b);
 }
-static void import(DWORD slot, const char *dll, const char *name, void *to)
+void import(DWORD slot, const char *dll, const char *name, void *to)
 {
     if (*(DWORD *)slot == (DWORD)GetProcAddress(GetModuleHandleA(dll), name)) put(slot, &to, 4), ok++;
     else bad++, note(name, slot, *(DWORD *)slot);
@@ -84,7 +84,7 @@ BOOL WINAPI DllMain(HINSTANCE h, DWORD why, void *x)
     import(0x6143d8, "gdi32.dll", "GetSystemPaletteEntries", syspal);
     /* Game bug: the pressed-button shift (0x428260) fills w + 1 bytes, one of them before the buffer = heap header: two "inc eax" -> nop */
     poke(0x4282be, 1, fnv((const BYTE *)"\x40", 1), "\x90"); poke(0x4282cd, 1, fnv((const BYTE *)"\x40", 1), "\x90");
-    text_init();
+    text_init(); rsrc_init(); entry_init(); help_init(); format_init();
     note("system / text patches ok, bad", ok, bad);
     ok = bad = 0; exe_patches(); note("EXE string patches ok, bad", ok, bad);
     return TRUE;

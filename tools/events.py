@@ -7,13 +7,14 @@ The game's files are not changed: hook/text.c looks the text up when the interpr
 
 A text starts with "speaker：": the game finds the portrait by that name in its own tables, so the English has no speaker; the
 header puts there what tl/exestr.txt has for the name (or the Japanese). %s = the player's name (％ｓ in the game).
+A choice menu is one text here, its answers divided by "／" ("/" in the English); the game splits it first, so the header has a row for each answer.
 
-  events.py export | save | header | stats"""
+  events.py export | save | apply FILE | header | stats      apply: HASH<TAB>English lines into script/ and tl/"""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import exestr, ls11, patchgen, paths  # noqa: E402
 
-FILES = ['STORY0', 'STORY1', 'DISEV', 'ECQ', 'EDG', 'EEX', 'EHT', 'PCQ', 'PDG', 'PEX', 'PHT', 'HIST_EV']
+FILES = ['STORY0', 'STORY1', 'DISEV', 'ECQ', 'EDG', 'EEX', 'EHT', 'PCQ', 'PDG', 'PEX', 'PHT', 'HIST_EV', 'HISTCHR']
 TEXT = re.compile(rb'\x0a((?:[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]|[\x20-\x7e\xa1-\xdf])+)\x00')
 TL, WORK = os.path.join(paths.TL, 'events'), os.path.join(paths.SCRIPT, 'events')
 
@@ -67,6 +68,28 @@ def save():
                 o.writelines('%08x\t%s\n' % (h, en[h]) for h in d if h in en)
 
 
+def apply():
+    known = {h for d in japanese().values() for h in d}
+    export()
+    new = {}
+    for i, ln in enumerate(open(sys.argv[2], encoding='utf-8'), 1):
+        h, sep, e = ln.rstrip('\n').partition('\t')
+        if not ln.strip() or ln[0] == '#':
+            continue
+        if not (sep and e and int(h, 16) in known):
+            sys.exit('%s:%d: unknown hash or no English: %s' % (sys.argv[2], i, ln))
+        if int(h, 16) in new:
+            sys.exit('%s:%d: hash twice: %s' % (sys.argv[2], i, ln))
+        new[int(h, 16)] = e
+    for f in FILES:
+        p = os.path.join(WORK, f + '.txt')
+        rows = [ln.rstrip('\n').split('\t') for ln in open(p, encoding='utf-8')]
+        with open(p, 'w', encoding='utf-8') as o:
+            o.writelines('%s\t%s\t%s\n' % (h, t, new.get(int(h, 16), e)) for h, t, e in rows)
+    save()
+    print('%d lines applied' % len(new))
+
+
 def names():
     """{Japanese EXE string: its English}; a speaker must read the same everywhere"""
     jp = exestr.japanese()
@@ -91,6 +114,15 @@ def header():
                 continue
             n += h in en
             e = en.get(h, body)
+            if h in en and '／' in t:
+                a, b = t.split('／'), e.split('/')
+                if len(a) != len(b):
+                    bad.append('%08x: number of answers differs: %s' % (h, e))
+                for x, y in zip(a, b):
+                    x, y = patchgen.fnv(x.encode('cp932')), y.strip().encode('cp932')
+                    if rows.setdefault(x, y) != y:
+                        bad.append('answer with two English forms: %s / %s' % (rows[x].decode('cp932'), y.decode('cp932')))
+                continue
             if h in en:
                 if len(re.findall('％[ｓＳ]', body)) != e.count('%s'):
                     bad.append('%08x: %%s differs: %s' % (h, e))
@@ -117,4 +149,4 @@ def stats():
 
 
 if __name__ == '__main__':
-    {'export': export, 'save': save, 'header': header, 'stats': stats}.get((sys.argv + [''])[1], lambda: sys.exit(__doc__))()
+    {'export': export, 'save': save, 'apply': apply, 'header': header, 'stats': stats}.get((sys.argv + [''])[1], lambda: sys.exit(__doc__))()

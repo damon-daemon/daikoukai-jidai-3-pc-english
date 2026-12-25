@@ -1,4 +1,5 @@
-"""Install the build into a game folder (or --restore it): KOEIDSND.DLL -> KOEIDSNJ.DLL, then ours.
+"""Install the build into a game folder (or --restore it): KOEIDSND.DLL -> KOEIDSNJ.DLL, then ours + CDS95EN.PAK
+(the DLL makes english\\ from it when the help is opened).
 
 usage: install.py [FOLDER, default dump/test/game] [--log] | install.py FOLDER --restore"""
 import hashlib, os, shutil, sys
@@ -20,11 +21,13 @@ def main():
         os.rename(real, kept)
     if '--restore' in sys.argv:
         os.replace(kept, real)
-        for f in ('TEXTLOG.TXT',):
+        for f in ('TEXTLOG.TXT', paths.PAK_NAME):
             if os.path.exists(j(d, f)):
                 os.remove(j(d, f))
+        shutil.rmtree(j(d, 'english'), ignore_errors=True)
         return print('restored')
     shutil.copyfile(j(paths.BUILD, 'KOEIDSND.DLL'), real)
+    shutil.copyfile(j(paths.BUILD, paths.PAK_NAME), j(d, paths.PAK_NAME))
     if '--log' in sys.argv:
         open(j(d, 'TEXTLOG.TXT'), 'w').close()
     print('installed in', d)

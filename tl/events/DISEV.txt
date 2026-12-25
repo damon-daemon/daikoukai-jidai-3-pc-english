@@ -1,0 +1,1899 @@
+# DISEV.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+3cb32af0	The coastline bends away to the northeast! We've reached the southern tip of Africa!
+f190619e	You discovered the Southern Tip of Africa!
+ef5109d2	Admiral, will you give this cape a name?
+c653324c	 Cape
+ef53f817	Cape of Good Hope
+1bc519d6	You got the Map of South Africa!
+963a26ae	Fatigue and discipline have recovered a little!
+58b4bc1a	Admiral, so this is the land of the Indies! We've done it at last!
+319d9921	So the Indies are this close if one sails west...
+f7f19bef	You discovered the Westward Route!
+2bf0ed81	You got the Westward Route Chart!
+f46601ef	Fatigue and discipline have recovered!
+b1d3acd6	Admiral, I'm deeply moved! I've never been so glad that I took up this life of adventure.
+b3083176	Let's hurry back. I'm sure everyone is waiting for your return.
+7ce60d16	Look, we've finally arrived in India!
+0d8055ce	You discovered India!
+ce1a4176	You got the India Route Chart!
+5eeaf738	Look, they're selling pepper!
+99fb1868	Our pepper has an especially fine aroma! Here, pick some up and see for yourself!
+adf0dc2e	You got peppercorns!
+1a8a7f6b	We did it, Admiral. We've come to "India" at last.
+84e188b9	I'm sure your father is rejoicing in Heaven, too.
+2d82e364	To be honest, I was a little worried when I first met you. I wondered if such a greenhorn could ever reach this "India" everyone talks about.
+b03675ce	But you're an amazing person, Admiral. I'm sure people will speak of you for generations to come.
+d429cc21	I'll go on following you, Admiral.
+b2ef7a23	Admiral, we're about to pass through the Strait of Malacca!
+b3116da1	You discovered the Strait of Malacca!
+b1b1fec2	You got the Malacca Strait Chart!
+1925e328	These are the Spice Islands!
+7640d564	You discovered the Spice Islands!
+25294438	You got the Spice Islands Map!
+f4f46fb2	Oh, there they are! Look at all the cloves they're selling!
+4a769341	You got clove buds!
+8e289675	We're here at last. This is the city of Cathay!
+b8e7f50f	You discovered China!
+883d0cf3	You got the Map of China!
+0c0076ca	Admiral! We've found a passage through to the sea on the other side!!
+c33100b0	Oh, dear God!
+18f71294	You discovered the New World Strait!
+5786af8f	You got the New Strait Chart!
+d750cbb6	Admiral, will you give this strait a name?
+f390c19d	 Strait
+33e01cd4	New World Strait
+e843f149	Well, so this is Zipangu.
+3dc65adc	You discovered Zipangu!
+abd09f5a	I had heard it was a land of gold...?
+8b73a244	Well, I suppose you can only believe half of what you hear. Anyway, let's make a map.
+4f1c94c0	You got the Map of Zipangu!
+df67c23b	This is quite a large continent. It must be the Southern Continent!
+453d107f	You discovered the Southern Continent!
+f4886d43	You got the Southland Map!
+9215dd3f	Admiral, will you give this continent a name?
+9c26b0c0	 Continent
+dab73fd7	Southern Continent
+9839de0f	Brrr, it's freezing! This really is a continent of ice!
+aad11efb	You discovered Antarctica!
+955abde9	Eek, m-my face is freezing!
+f72992a7	You got the Map of Antarctica!
+0afad196	Look! This is where the Old World and the New World part!!
+6ce01ac0	You discovered the Northern Strait!
+f472b8ca	You got the North Strait Chart!
+a7f4b138	Northern Strait
+8feb7eb9	You discovered beautiful limestone terraces!
+1a33c3de	It looks like a good place to bathe. Let's give the expedition a little rest.
+d8a561a2	That's our Admiral! I knew you'd understand!
+ffb5eeff	Not that it makes any difference now. There isn't a man in the expedition with his clothes on.
+5db5122d	In no time the springs of Pamukkale were filled with splashing and shouts of joy...
+6c66df7f	At times like this, even these ruffians are just like children.
+42b0a424	Admiral! One of the men found this!
+f44f159b	You got the Miracle Flower!
+a05cccae	Come now, that's enough relaxation. It's time we were going.
+c824fe81	Wh-what's that mountain?
+bcd7d335	You discovered a mysterious mountain!
+9ad28348	<Old Man's Voice> ...So you have come at last...
+58483cae	...? There's nobody here?
+0e1d7455	Waah!!
+424f0828	<Old Man's Voice> 200 years ago, a blue-eyed traveler who came to this land left this statue in my care...
+94415fc8	<Old Man's Voice> I promised to return it to the next blue-eyed one to appear. Take it.
+11bb9294	You got the Spirit Statue!
+bfcf5352	<Old Man's Voice> Farewell.
+fce6f902	W-wait! Who was that traveler...?
+1349d289	...He seems to be gone.
+ad4eeaea	I can see it now! That must be it!
+33a700cd	Admiral! What could that be?
+b2420ff0	You discovered a gigantic rock jutting out of the ground!
+ecbd7677	There are lots of strange wall paintings. The natives must have drawn them.
+58e9f321	They seem to depict some kind of transcendent beings...
+d050dfd4	What's this carving?
+0be45980	You got the Pegasus Statue!
+517a66c9	A Pegasus... The style is clearly different from that of the wall paintings.
+78e5d85d	You discovered a canyon stretching as far as the eye can see!
+df802fa6	Breathtaking...
+46cb025e	? Huh?
+9bf46fd9	What is it?
+3fcc3723	I thought I saw some creature just now... Let's climb down and take a look.
+94056389	H-hey, wait a moment!
+27cc8415	Huh? It's not here. I'm sure it flew somewhere around here...
+24cc84ec	It flew?
+7b0f8ec7	I think it had wings... Ah!!
+07557cc3	You got the Wyvern Statue!
+104fc327	This? You mean a statue was flying around?
+ededfaf5	? I could have sworn I saw it flying about...
+aa4fb75f	Never mind. Let us take this statue home as evidence.
+aba3ff44	That's odd... Oh, well.
+39888884	Look at that!
+89d3ee36	You discovered a bizarre rock formation!
+56ad8891	Is it a mountain? Or a rock?
+0edc04cf	I'd like to see it once more.
+06d5c917	Let us have a look.
+a2388b8b	Uh-oh!
+e3d16f65	Indios! And there are a lot of them!
+df823200	They're armed!
+03e24a17	Admiral! What shall we do?
+8c3ab5b5	Fight/Negotiate/Flee
+01a5b520	We have no choice. Let's retreat and...!
+101c8eff	Oh, no!
+54bf4d81	Th-there are more behind us! Damn, we're surrounded!
+f37ebacf	Ah, ah, d-d-do something!
+660b4232	Strike first and win! We're attacking!
+8d97caed	Uh-oh, there are more enemies coming from over there!
+77d34d1c	Admiral, it's no good! We're surrounded!
+c2e50e55	Look what I got!
+bc4b4e11	You got the Rainbow Hairpin!
+dfa0e13c	Let's get out of here before their friends notice.
+7eb59723	We do not want to fight you. Understand?
+1256889a	??
+09b83ceb	This is a token of friendship. It's for you.
+c64c5356	Oh! Gold!!
+b36b4b27	<Men> Gold, gold!!
+c5933b37	You are not a bad man. I give you this.
+1e11a00a	We are leaving!!
+f19a7293	Hm? I hear water!
+1ffe6ed7	It's close!
+614d7540	You discovered Niagara Falls!
+81721705	The water is so loud I can't hear my own voice!
+c166fd04	...Ouch!
+4ef76b95	A drop of water hit me on the head... Huh? ...Why was it hard?
+1b10bec6	I-it's a jewel!
+e27499b2	You got the Goddess's Tears!
+d30cbba1	H-how did a ring get here???
+58d11431	It's no use thinking about it. In this world, nothing that happens should surprise us...
+fe1c2469	It should be somewhere around here... Oh, the sound of water!
+85a7d31f	Over there!
+0a73a45f	You discovered Iguazu Falls!
+de17a4e8	Eek, that's cold!
+b9975072	I'm thirsty. I'll go and fetch some water.
+d9668898	Admiral! I found this lying on the ground!
+d07ebe9a	You got the Ocarina of Truth!
+063d5e77	Admiral! Look at that!
+3b427e18	You discovered the Carnac Stones!
+6dccfec1	We've found them at last. So these are the "Carnac Stones". I wonder why the ancients set up these rows of giant stones.
+ab7e2a31	Hm? ...Waah! Bones!?
+4d41a578	These are... the bones of an ox. They seem to be very old.
+26160b55	You got the Ancient Ox Horn!
+e3299b63	Something is carved on it. It looks like writing...
+9b6b7f1a	Let us take this horn home as evidence.
+2ede003f	Aren't those the ruins we're looking for!?
+49e63d19	A structure of giant stones can be seen ahead.
+9e535842	You discovered Stonehenge!
+c14cebcc	I wonder if what that book said is true. I do have some water with me. Shall we put in a chip of the stone and drink it?
+0120ee12	%s cannot resist the curiosity.
+fd1492ad	%s picked up a chip of stone, soaked it in water, and drank...
+794aebd3	How is it? Let me have some, too.
+fc08d76f	Let's see... Bleagh, th-that's awful!
+89899b42	How is it? ...Huh? I have to drink it, too!? W-wait a minute, hey!
+f8ce1ac3	...Mm, mmgh, bleagh, th-that's awful!
+bf99ead1	Huh? Oh! I feel strength welling up inside me! What is this!?
+62eac664	Your body grows warm. It is a truly refreshing feeling.
+9fa45738	Health of %s and the First Mate went up by 1!
+71340689	Hm? Admiral, there's something on the ground.
+6ae994dd	You got Merlin's Staff!
+d9ba73c7	You discovered the Colosseum!
+fb421ade	After several days of digging, you seem to have unearthed some ancient ruins!
+8f93e56d	You discovered Mycenae!
+cf2f9a89	The party stepped into the ruins.
+ce52c196	The next moment, everything goes black!!
+93bcf913	Waaaah!!
+bf149aa9	The labyrinth began to collapse with a roar, and in an instant the whole party was crushed...
+bdee8fdf	We did it!
+36ded38b	You got the Mask of Agamemnon!
+aad98c52	The road up the hill is blocked.
+ee95c5ab	You discovered the Parthenon!
+9113f840	<Woman's Voice> Who dares to enter the temple without leave?
+77755ac5	No, no, we mean no harm...
+8642916f	Um... And who might you be?
+956efe34	<Woman's Voice> I am Athena, one of the twelve gods of Olympus.
+72f8d4fe	<Athena> All who visit my temple must undergo a trial.
+b3757ca7	<Athena> Should you fail, I cannot let you leave this place.
+b20a2b4f	<Athena> I am the goddess of war. I shall test your skill as a commander.
+249a372d	<Athena> A pity. From now on you too shall be one of my soldiers, and fight those who come here. Forever...
+b4b1b81e	Victory is ours!
+cd428fa8	You got the Shield of Aegis!
+efa4416f	<Athena> It has been long since anyone overcame this trial. Go, then. Perhaps we shall meet again.
+2e05f2ae	Admiral, there's something here that looks like old ruins!
+6ec82359	You discovered the Sanctuary of Delphi!
+2152ebb2	Hm? ...Admiral, do you hear something?
+2a1266c7	A young woman's voice can be heard from deep within the ruins.
+99e3b400	<Priestess> Art thou one who seeks the oracle of Delphi?
+7c46976a	Shall we hear the oracle?
+3e88fbce	Unable to resist the curiosity, %s nodded quietly.
+3a63e594	<Priestess> Wait a while.
+722f4085	<Priestess> ...Uh, ...nngh, nn, nnnnnnngh!!
+1633d9f0	Wh-what is this!?
+6367f743	<Priestess> Gh, gh... Phew...
+a4be2033	H-hey, are you all right?
+6dcd7497	<Priestess> I shall tell thee of thy nature. Listen well.
+a3c7afc7	<Priestess> I bestow this harp upon thee.
+4ba6509c	You got the Golden Harp!
+9f218d8d	<Priestess> I ask of thee an offering.
+f0ebf166	You lost 5,000 gold coins.
+1da4cdd6	You lost all your gold coins.
+362765c0	That was pushy.
+89491136	...Don't expect to claim this money as expenses.
+d0d3a801	<Priestess> It has been long since I had a visitor... Farewell.
+0aa44918	Admiral! We did it!
+7541f571	You discovered Knossos!
+d847680d	V-very well, let us go in.
+49371261	Suddenly there is a loud noise, and everything goes dark!
+9905f5e3	Waaah!!
+2fd182aa	What happened!? Gyah!!
+ab8f34d3	Eek, eek, h-help me, h-hey, wh-wh-what do we do!?
+cf82d7c0	Flee/Duel/Attack Together
+426a0c03	We'll have to go back through that maze and escape by another exit.
+fe41ccae	It looks like we're safe.
+0698c6e2	Admiral! You can't fight a thing like that and win! You're not some hero of legend!
+a7664c4f	Do you really want to fight alone?
+b7dbad6c	%s raised a sword and charged at the bull-headed giant...
+1afc6b9b	Aah! Admiral!!
+bd2b7086	Brave as it looked, the deed meant little before the monster's incredible strength.
+14c54641	One swing of the monster's huge battle-axe split the head of %s in two...
+bc3dad82	Don't take your eyes off it, men! Keep calm and aim between its eyes!
+06ae3340	Ready... Fire!!
+661b36f7	The party fired every gun they had right between the monster's eyes!
+616e19f5	A tremendous roar echoes through the labyrinth, and the bullets slam into the Minotaur's head!
+38b9f883	Did we get it!?
+a5e5334e	<Minotaur> ...............
+3a1b6975	H-haha, w-we did it. We killed the mons...
+2a16484c	<Minotaur> FUGOOOOOH!!!
+91c3a2e8	Eeeeeek!!!
+f7c72b7f	What a beast... We're no match for it!
+0a451029	There's no time to load again. We really are done for! Do we keep fighting?
+e5060a4b	Get your guns up, men! You fools, there's no time to load! Just aim at it and pretend you're going to shoot!
+5506f162	<Minotaur> ............
+0aee85b2	Hm!?
+f95e05c5	<Minotaur> ...Fu... gi...
+67564387	...It's leaving. Haha, hahaha.
+5d1fa7af	All right, it's lost the will to fight. We win!
+acac9e9a	The expedition has been wiped out!
+91e6b27c	Grrrr! In that case, it's all or nothing... Hm?
+050cfc5d	Aah, aaah... H-huh?
+6b322f10	It's leaving! The wounds are finally taking their toll!
+326b5038	The Minotaur slowly walked off into the depths of the labyrinth...
+1c83153c	It left something behind.
+cbd1f2ba	It's the axe it was carrying!
+ab379ce4	You got the Minotaur's Axe!
+c2bbe371	There's no help for it. I don't know if it will understand, but we'll have to surrender...
+289e136b	<Minotaur> FUNGOOOH!!
+7098a568	I-it's no good. That only made it angrier!
+616c19f0	Eeek! Help me!
+ae4a9f1c	Several men of the expedition were killed!
+5ca90a47	A-Admiral!
+8cdfbecb	You discovered the Pyramids of Giza!
+7732c022	Admiral! It looks like we can get inside the ruins!
+9572ce70	The party stepped into the ruins...
+2a2e51ed	<Deep Voice> Who disturbs my slumber!?
+33aff746	Eeeek!!
+ac04d50e	Eek!!
+95f9771d	<Deep Voice> ...I shall test thy wisdom. Fill all the holy cups exactly, and I shall forgive the sin of violating this sacred tomb.
+7c79b1ba	<Deep Voice> But if a cup should overflow, thou shalt offer up thy life.
+43fe0bfc	<Deep Voice> Fool. Pay with thy death for the sin of violating the king's tomb!
+b78a36f6	Oh, look!
+24dc706a	You got the Egyptian Ankh!
+82cd4982	We're saved. I was in a cold sweat, thinking the water would spill over.
+6de08c19	I thought I was going to die. ...Hm? Wh-what is this shaking!?
+a3e6e4ea	A-Admiral!! ...!!!
+9786de06	<Sphinx> ............Stranger from afar.
+e4d92d10	Th-the statue spoke!???
+370f6a5e	<Sphinx> ...Answer my question.
+1e152a22	<Sphinx> Search to the east of Alexandria. The records of ancient Egypt shall be found in that land.
+d790f8c7	<Sphinx> Thou who art worthy of the will of Isis. Restore the spiral that towers toward the heavens.
+68da3c29	Admiral! I found a stone door! It opens!
+5f96f225	You discovered the Valley of the Kings!
+34ca3a9a	Another door. ...Ngh, this one's too heavy to open.
+e29912ab	? What is this stone tablet shaped like a jar? It seems to move.
+b2aa0061	What shall we do?
+e478ee8b	Push/Turn Right/Turn Left/Pull
+e87d24da	Wh-what? It's shaking! .........!!
+dcee9655	!!
+01e38088	Suddenly the floor stones sink with terrible force! In a moment the party was swallowed up by the darkness...
+2797f254	Waaaaaah!!
+08707760	Eek!
+e2ebd975	With a violent tremor, stones come raining down from the ceiling. The floor stones sink one after another, and one by one the men of the expedition are swallowed up.
+aa481205	Admiral! That doesn't seem to be it!
+7e6c9c59	The light streaming from the door drives away the darkness...
+e28ca3f0	Whew...!
+e95f15be	You got the Mask of Tutankhamun!
+da565faa	You discovered Luxor Temple!
+17b5b7da	...So these are the remains of Thebes.
+29b08c9a	Hm? What is that?
+b18f2cfd	...Ruins! There are ruins over there, too!
+9b5df6bb	You discovered Karnak Temple!
+f5b7c122	...! Admiral! Look at this!
+6ee0d5d8	You got the Book of the Dead!
+de50f4cf	...A picture scroll of ancient Egypt!?
+7366b63c	This is a great discovery! Let us go back at once and report it!
+23236100	This is amazing!
+db552316	You discovered Abu Simbel!
+0eb5394f	Let's take a look inside.
+6b8c9765	And how do you propose to get in? I see no entrance anywh... Waah!
+5cea50f8	Oh!
+481a539d	The stone you were leaning on suddenly falls inward.
+1da8f347	It looks like we can get in here.
+1ad51073	...Whoa!
+6891b123	%s sees a human figure and stops.
+f584ba1c	What? What is it!?
+21ab276e	...Hey, don't scare us like that. It's just a bronze statue. (Slap)
+ee3e8e2f	O-ow...
+54712d84	Hey, statues aren't supposed to feel pain... Hm?
+0bfdee14	I-it's a ghost!!
+8e01eb21	Tch! It seems someone got here before us! No, is he the guard of this place?
+45d10b06	I shall not forgive those who defile the temple of the great king!
+828f41f1	Atone for your sins with death!
+cd0e2e93	Can it be? The one chosen by the great goddess Isis... is you!?
+60758768	You got the Goddess Statue!
+ed50ecb5	Oh, something's buried here! Dig it up!
+80382231	You discovered Troy!
+cee42c71	...What's that? There's light coming from under the rubble...
+438ca4d2	You got Helen's Jewels!
+4b61ac1a	You seem to have dug something up!
+1c4cb1d4	You discovered the Ishtar Gate!
+afd513ce	Huh?
+9e26413b	There's an old clay tablet lying here. Hm... Something is written on it.
+d4d61752	You got the Sumerian Clay Tablet!
+762b7844	It might be some important record. Let us take it home.
+fd2c0033	You discovered Persepolis!
+6fd4ad4b	Hm!?
+a187fc1a	You find a balance and some coins in the room ahead. At the same moment, the door behind you quietly begins to close...
+d802bac2	Oh, Lord! Must You put us to yet another trial!?
+a6cf8382	Wa-wa-waah, th-the ceiling! Gwaaah!!
+bceb72b6	You got the Silver Rhyton!
+45b25010	You discovered Mohenjo-daro!
+d276aecf	You got the Stone Seal!
+6222f789	There's some writing on it.
+5f770e81	I found this, too!
+55407bbb	You got the Earth Mother Figure!
+26e8be35	Beyond the dense forest, an unbelievable sight opens up...
+da9172ef	You discovered Angkor Wat!
+bb43332d	The party began to explore the ruins...
+4d77faf3	Admiral! Please come over here!
+fd51c64d	A little way from the ruins, yet another gigantic structure leaps into view.
+e0f8c007	You discovered Angkor Thom!
+8869e648	What's this?
+3559e50c	Among the many Hindu carvings, a statue of a snake stands out.
+32748ef6	You got the Snake God Statue!
+cfd31e2f	You found a huge carving in the grotto.
+26e8f0e2	You discovered the Yungang Buddhas!
+471fad28	Well, well.
+8f661189	Hm?
+97af7b2b	To think that a blue-eyed man would come all the way out here to worship the Buddha. How very commendable.
+6847728b	Yes, yes, not many would do it. I like you. Here, you may have this.
+786e2703	This is a statue of a white tiger, and it has mysterious powers. Well, take it to remember your visit by.
+06aee80e	You got the White Tiger Statue!
+ef36149d	Are you sure we may have it?
+38212c24	It's quite all right. Think nothing of it. Well then, farewell.
+4bf4fad3	.........You're the strange one, if you ask me...
+465284dc	Far in the distance you see a structure that winds along the horizon like a giant serpent.
+61c39287	You discovered the Great Wall!
+6b7a9d53	Hey! Who the hell are you!
+cc51845c	This is bad. They look like bandits!
+d7fe6fc3	...There are quite a few of them...
+b197d129	Hmph, you ain't dressed like poor folk. Leave all your money here.
+ea91b35a	Never seen clothes like that before. This ain't no place for strangers.
+3bbafeb4	Don't push your luck!
+2ee55f1a	Duel/Land Battle
+40e09dbc	You look pretty sure of yourself.
+26e69ea7	You must be tired of living.
+e3b7dfea	Hah! All talk and no fight. Don't let 'em get away. Kill 'em all!
+387d8ed5	You got the Sky Dragon Statue!
+06202634	You discovered the Qianling Mausoleum!
+7b6430cc	We did it! Now at last for the treasure!
+be30216a	You got the Dragon's Orb!
+184fcf65	Ohh...!!
+f497044f	...Isn't it just a glass ball?
+11b4f34c	Don't be a fool! This is beyond price!
+662401ef	...Now that I look closely, it does have a kind of indescribable glow...
+639ccaad	You discovered the Muryeong Tomb!
+a48a86c8	Admiral! Look what I found!!
+0f1b9a91	You got the Gold Crown Flower!
+5340cc69	I found it!
+80033653	You discovered the Toro Site!
+a35357f1	You got the Celestial Robe!
+577c36d5	Foreigners are not allowed to enter.
+fd455739	Don't be so strict. Here.
+488f9945	You discovered Borobudur!
+10582839	Let's go inside.
+24570992	Who might you be?
+61d92b39	So there was someone here!
+2c6ec91f	...Sorry, it's such a splendid temple that we couldn't help ourselves.
+57efdc36	...Well, very well.
+bafcc2d9	This country is being dyed with a foreign faith. This temple, too, will not last long.
+2de13b25	I will give you this statue. It serves no purpose here.
+e109e70a	You got the Lion Statue!
+33b7caf4	A lion?
+d1fb59a8	It is a statue of the sacred beast called Barong. Take good care of it.
+af9c6a00	You discovered Tula!
+bec1961a	These ruins seem to be very old.
+04f9795e	Hm? There's some kind of offering here.
+e226b8b9	You got the Aztec Knife!
+f598768f	Isn't this the knife the Aztecs use to cut out the hearts of their sacrifices?
+a26dcfdb	Indeed. It shows that the custom of human sacrifice has been handed down from ancient times.
+434ddc04	You discovered Palenque!
+e12318dc	We're going in.
+f1d9f69c	You see a stone chamber ahead.
+0f93bb3c	A-Admiral! What on earth is this...?
+348fb8e8	Aah! Admiral!
+70278f6c	Look!
+0cfca5bc	You got the Jade Mask!
+74cb962b	Admiral! There was this picture book under the mask!
+15aaaedc	You got the Popol Vuh!
+ebc3a154	You discovered the Nazca Lines!
+da175629	You got the Eagle Statue!
+5070202f	You discovered Tiwanaku!
+eaa31b6f	You got the Golden Earrings!
+86a2a879	You discovered the Jeronimos Monastery!
+9f55a24f	We must ask those who are not pilgrims to refrain from entering.
+0a24aeef	You discovered Santiago Cathedral!
+a3050de6	This land became sacred to pilgrims only because Jerusalem is in the hands of the infidels.
+69f33ab5	They say that in the old days a great many pilgrims made their way to Jerusalem, protected by the holy knights.
+6bcbde7b	But before the rising power of the Ottoman Turks the knights were defeated again and again, and the pilgrims' road was cut off.
+d5aaaded	There is a legend that the survivors of the holy knights fled to a hidden Christian village, but no one knows if it is true.
+85f99ea9	I am sure there is a book somewhere about the hidden Christian village.
+3beb4125	You discovered the Giralda!
+2b821dc4	You discovered Notre-Dame Cathedral!
+9093dffe	The names are alike, but this doesn't seem to be the same church as the Cathedral of Poitiers.
+53c91462	You discovered Chartres Cathedral!
+9ede29de	If you are interested in the "Ark of the Covenant", you should visit the church in Konigsberg.
+c2c2f375	You discovered St. Martin's Church!
+311a973c	This church was built for the pilgrims on their way to the holy city of Santiago de Compostela.
+54624273	Are you going on the pilgrimage, too?
+88e68a62	I see. Then I wish you a good journey.
+521137ce	Visit the church in Toulouse.
+7b4df440	This church was built for the pilgrims on their way to the holy city of Santiago de Compostela. We must ask those who are not pilgrims to stay away.
+e3a33705	You discovered Saint-Sernin Church!
+729cfd01	Do you know where the holy city is?
+341aad4a	Go to La Coruna, a city in the northwest of Spain.
+8cd822fa	You discovered Milan Cathedral!
+03ecd51a	You discovered Santa Maria del Fiore!
+cd4a713c	You discovered the Leaning Tower of Pisa!
+ba043f36	You discovered Santa Maria Maggiore!
+d30bba54	You discovered Monreale Cathedral!
+7273e632	You discovered Durham Cathedral!
+dd821471	You discovered St. Martin Church!
+c74d16a9	I believe the "Ark of the Covenant" may be the reliquary that the crusaders are said to have found in Jerusalem.
+f04276d3	There must be a book about it somewhere in Europe.
+f6b2ff77	Admiral, this is the very heart of the infidel faith. It's too dangerous, so let's not go near it.
+accf130e	You discovered Poitiers Cathedral!
+5e360740	You got the Silver Cross!
+19b65698	You discovered Mont-Saint-Michel!
+7d1c390b	We've found it at last. So this is the holy place of Mont-Saint-Michel, built by a saint who received a message from the Archangel Michael...
+8094ad9d	Please take this to remember your visit by.
+b2888b44	You got the Pilgrim's Cross!
+059a98b2	The door is closed.
+c7f0b6c6	You discovered a stave church!
+352aeca4	Admiral, there doesn't seem to be anyone here. Hm?
+39ed269e	What's that hanging over there?
+decae1b0	You got Mjolnir!
+84749670	What a splendid hammer...
+f1ecad54	Uh-oh! Someone's coming! Let's clear out!
+59712bf0	We do not allow worshippers of other churches.
+94f3f7ad	I do not mind. This is no time for quarrels among ourselves, when the Christian faith is in danger.
+ab541b87	The threat of the Tatars is gone, but the seat of the Greek Orthodox Church is now in the hands of the Turks.
+0f09a268	Now that the crusades have come to nothing, winning back the Holy Land has become an empty dream.
+b1e1191e	You discovered Uspensky Cathedral!
+8b886406	Take this home to remember your visit by.
+f1b9ed5c	You got the Greek Orthodox Cross!
+79be376c	Ah, one more thing... If you seek the power to stand against the infidels, look for a book about the churches of northern Europe.
+6e8f3320	It's heavily guarded. We can't get anywhere near it.
+c0e3a4c1	You discovered St. Sophia Cathedral!
+e2d2ac6c	Is there nobody here? Let's go inside.
+80992143	Amazing... It's been completely turned into a mosque. Hm?
+885be169	This must be left over from the days when it was a church.
+1517ec4a	It's a mosaic.
+39bf48f3	There's a long, narrow box here, covered in dust. Someone must have offered it to the church.
+973a7e64	You got the Spear of Longinus!
+b6a0bc51	C-can it be? Is this spear...!?
+1e1be3c6	You discovered St. George's Church!
+dd5f0799	How good of you to come to such a distant place.
+e2033bf5	Please take this. It is the greatest treasure of our church.
+606526d5	You got the Picture Bible!
+20d3a496	You discovered Cappadocia!
+3f37f8b3	Admiral, the rocks have been hollowed out. They look like dwellings.
+12f6f33b	This is proof that there are Christians here!
+75da248d	There's another room in the back. ...Waah!
+2be649af	Wa-wa-waah, th-the ceiling! Gwaaah!!
+31ff1a60	What a treasure!
+e56e699e	You got the Templar Armor!
+13088bdc	You got the Reliquary!
+ae659341	You discovered the Holy Sepulchre!
+3e41bf5f	Admiral! Please come here!
+d06d7f16	You got the Dead Sea Scrolls!
+63a8eeb5	Welcome to the land of God.
+26ba8d01	In Roman times, when Christianity had spread all around the Mediterranean, there were what we call the five patriarchates.
+72768ac8	Jerusalem, Alexandria, Antioch, Constantinople, Rome... Of these, Rome is now the only city that has escaped the rule of the infidels.
+9a5cc544	Rome is the seat of the Catholic Church, and that of the other branch, the Greek Orthodox Church, is Constantinople... now called Istanbul.
+04417fea	In the great cathedral there, a treasure of God must still be sleeping...
+123c4b61	You discovered the rock city of Petra!
+ade334b8	You found treasure in the Pharaoh's Treasury!
+9db0209a	You got the Golden Apple!
+515d9713	You discovered the Ziggurat!
+7396c0d1	A-Admiral, look up! The ceiling is coming down! Uh, gwaaah!!
+ab93813b	You got the Golden Headdress of Ur!
+f253c71f	<Great Voice> Traveler. This is one of the three holy towers that shall restore the great spiral.
+45435446	<Great Voice> When thou hast found the other two, read the writings left in the Holy Land.
+a5fda8be	You discovered El Castillo at Chichen Itza!
+bfed8303	It looks like the ruins of a city... There seems to be more here.
+aee813dc	You discovered the Temple of the Warriors!
+f0618464	A pyramid temple! This must be the Holy Promised City!
+72114f41	It seems nobody lives in the city. Huh? What could that be?
+160de958	You discovered El Caracol!
+efa1df43	A picture book!
+587dc731	You got the Peresianus Codex!
+b8518b67	You discovered the Pyramid of the Magician!
+89335f63	A strange, gigantic temple... So these are the Seven Cities of Cibola!
+300612e0	You got the Troano Codex!
+17a1e3f3	Admiral, do you hear something?
+8125322f	<Great Voice> The people of Noah came from the motherland and arrived in this land.
+b63581fd	Wh-who's there!
+4d712e2a	You discovered Noah's Ark!
+ddaebcca	Th-th-this ship is.........
+687b3307	<Great Voice> Answer the call of the empire that sank into the deep sea.
+d6c3b611	You got the Shard of Hope!
+1882eefe	You discovered the Tower of Babel!
+00ae9e59	<Great Voice> There were those who made for the heavens. None knows where they went.
+64b4694b	<Great Voice> And there were those who stayed on earth. They became the fathers of all civilizations.
+952d56f9	You got the Stele of Hammurabi!
+4331cb2f	<Great Voice> Reach the ship on the mountain...
+2c7e915b	You discovered the Mud Mosque!
+31a77014	You got the Salamander Statue!
+276ca617	You discovered Great Zimbabwe!
+eda0b325	You got the Hawk Statue!
+7228d2ff	You discovered the Taj Mahal!
+f472bf98	Whooooa! Look! The doors are all made of silver!
+8b7f8861	Wh-what!
+55f43bdc	There are jewels set in the outer walls! I can't believe how luxurious this is.
+2e1dbd11	You got Dappled Sunlight!
+fa691286	Admiral, let's clear out quickly.
+0d49a821	You discovered a Hindu temple!
+c3602a13	Hm, what's this room?
+7ad1b6b2	Ah! Th-the floor! Waaaah, I'm falling!!
+bdec4424	I found some treasure!
+e5da8a89	You got the Statue of Shiva!
+7be850e9	I must tell the legend of the Hindus to whoever takes this statue in hand.
+60b4b545	...Long ago, a small fish was raised with loving care by the hero Manu.
+6ea42587	To repay Manu's kindness, the fish advised him to make a ship ready.
+40d0eef3	In time there came a flood, and the fish was revealed to be the supreme god Prajapati Brahman.
+e75d3159	Together with seven holy sages, Manu made the world anew...
+1a5c186a	Many peoples have such legends of a flood. Seek them out. Do you hear?
+6d885f8a	You discovered the Golden Pagoda!
+3b73a49f	Admiral, look at that! Is that...?
+3b036622	Aah!! The floor! Gwaaaah!!!
+bcec9319	Ohh!!
+a1b1a0e5	You got the Golden Elephant!
+b8b9abd9	You discovered the Buddha Head of Ayutthaya!
+039f70b6	You got the Elephant Carving!
+998b303d	Foreigners are not permitted to enter.
+7e316bb5	You discovered the Potala Palace!
+5ff34a97	Who goes there!?
+f43c318e	Waah, they found us!
+cdc19989	Hm, a blue-eyed one!
+93aa208b	Undergo my trial. Otherwise you may not enter here!
+72cfc246	What's this!?
+bfedeaab	You got a prayer wheel!
+065a85e9	So the one who would lay hands on it has appeared at last...
+defaa8c8	Hmph, don't you underestimate our Admiral.
+5f1fdeac	Hm, let me tell you a passage from an old book, the "Lhasa Record". Listen well...
+89f8fca0	...When the star of Bal fell, only the sky and the sea remained.
+97141662	The seven cities shook like the leaves of a tree, and were wrapped in flame and smoke.
+3151ef56	The highest priest, wisest of men, said to the crowd:
+ceacb44f	"Ye shall turn to ashes, together with your treasures. From those ashes a new people shall be born."
+0145b05d	"When they forget that it is better to give than to gain, the same disaster shall fall upon that people, too."
+ac054d00	?? I have no idea what that's all about...
+e9532a96	Never mind that. Let us hurry back and report.
+c34d402c	Hey, you there! You can't go in there!
+57f5483b	You discovered Kinkakuji!
+c1f5170a	It really is a golden temple!
+127611d8	You got the Red-Laced Armor!
+03cb9e3b	What exotic armor! Let's take this home and...
+0f6d5862	Intruders!! Guards, guards!
+87aee3e6	Uh-oh, Admiral! They've found us!
+f221bfb1	Hm! You are...? Ah, the southern barbarians I have heard so much about!
+0842d913	Heh, how lucky I am to meet you in a place like this.
+7a09ca44	But to steal at the very feet of the Shogun! You have nerve!
+051a9b94	Let me see what the swordplay of the southern barbarians is worth! Can you stand against the sword of Tsukahara Bokuden!
+f478aa8e	Ngh, I still have much to learn... The next time we meet, I will win!
+e1d5849a	!! I-is that...?
+0cf495b9	You discovered Pueblo Bonito!
+97cb3fc1	You got the Fire God Statue!
+385bb3f0	You discovered the Pyramid of the Sun!
+c5e82c0c	You discovered the Pyramid of the Moon!
+03971f00	The party stepped into the ruins...
+1f4163eb	Hm? Wh-what could that be?
+f7180cc5	Aah, Admiral!
+0451848d	Waah! Wh-what is it!?
+ecce7b96	You got the Crystal Skull!
+9d84836d	<Great Voice> Restore the spiral tower. Then thou shalt know our will.
+6743afc0	Phew, phew, this is quite a high mountain......... Waah! Th-that's...!!
+5e11a76d	You discovered Machu Picchu!
+28801a55	You got the Inca Quipu!
+0c340a5f	It seems this was used for keeping records in place of writing.
+64c6047f	I wonder what is recorded on it.
+d5d39a5a	You discovered the Moai!
+5bb36a91	You got the Sea God Statue!
+62494944	<Great Voice> Restore the spiral tower.
+37988626	<Great Voice> Reach the ark on the mountain.
+66f117c2	<Great Voice> If thou art worthy of our will, the book of Troano shall guide thee.
+2be8ebc3	Admiral! Look at that island!
+6a470bca	So someone has finally found the way here. How long I have waited for this moment.
+051d7777	I must now tell you something of great importance, on which the future of the world depends.
+2697a75f	...This place is but a tiny part of an empire that flourished tens of thousands of years ago.
+509c85f5	But the time came when its long years of glory had to end.
+6ec53f6f	A terrible cataclysm struck, such as the world had never known.
+2bf97cb8	Less than three years after it began, the empire that was so proud of its high civilization...
+805c30f4	...saw nearly all of its lands turned from solid ground into the bottom of the sea.
+a5331d55	To survive, the people were forced to choose between two paths.
+b60096c2	One was to escape to other continents, live beside a mankind that had no civilization as yet, and endure the harsh world the cataclysm had left.
+5b1aa57e	The other was to abandon the earth, flee to another world to preserve their blood, and return once the earth had grown calm again...
+f6cd0c54	Though they were few, there were some who dared to take the first path, the path of hardship.
+f96bac58	Those who escaped by ship scattered across the world...
+a609e585	They mingled with the people of those lands and passed our civilization on to them.
+d5a27a00	That is how the many legends of a flood came to be, all over the world.
+8d528d15	But the rulers of the empire, and most of the people, chose the second path.
+05daae46	It was not only that they already had a world to live in up in the sky, and so took the safer way.
+9a30e89b	An almost excessive fear of giving civilization to mankind was a great part of that decision.
+372f50ae	The duty of telling the world in the sky when it is time to return has been handed down to me...
+465582f0	...for I am the last of the family that has lived on this small floating island.
+49e498c1	You have come here... and that means the time has come.
+398ad0c7	About 500 years from now, they will end their long voyage through the sky and return.
+070aebe3	Then the Emperor shall judge whether or not mankind is worthy to inherit their civilization.
+e8dc1452	I entrust this statue to you.
+727fcc82	You got the Demon King Statue!
+6ed485ff	Let us pray that the last judgment will not be... to reject the heirs.
+7df08413	Now, now, there you go again... It is all right, come in.
+91cdfd89	You discovered Hagia Sophia!
+e7023c64	Visit the church in Moscow.
+384ba09a	You discovered Masjid-i-Shah!
+a2e8e256	Th-this is amazing! Let's go inside.
+f86767b2	Wow, it takes your breath away...
+859f2643	Who goes there!
+b7685130	Uh-oh, let's run!
+3239a45a	Now, now, this is a sacred church. You can't go in dressed as shabbily as that.
+9386ecae	I am sorry. Only royalty and nobility may worship in the innermost part.
+fac75809	Ah, %s. Please come this way...
+def0efcb	You discovered St. Mark's Basilica!
+63b3e9ca	What a splendid church...
+6a5f8a0a	I am sorry. Only royalty and nobility may worship in the basilica.
+a8ad6871	Oh, you're that famous... er, who was it again?
+b37ebb6a	Ah, %s! Sorry, sorry. I'm Michelangelo.
+a483a837	I'm helping to rebuild this basilica at the moment. Well, take a look.
+4b970843	What do you think? They say it'll be more than a hundred years before it's finished. It makes my head swim.
+90272d8e	Ah, you're here to see the Pope, aren't you? It was an honor to meet you. So long.
+3505f089	Well then, %s. Please come this way...
+a74d0506	You discovered St. Peter's Basilica!
+62feca5b	Just what you'd expect of the Pope's lair. I wonder how much it all cost.
+8d113948	You discovered the Alhambra!
+cb10f1bb	You discovered the Dome of the Rock!
+46e89330	You discovered the Qutb Minar!
+2427eb1f	You discovered Ananda Temple!
+375c4b84	Where do you think you are! Go on, go home!
+b64833f3	You discovered the Forbidden City!
+c42c27a2	Admiral, Admiral! Look at this!
+55af163b	You got the Ming Cloisonne!
+bb28abe7	Admiral, I found it!
+ad931188	You got the Sutton Hoo Helmet!
+22f1c831	This is the Wash.
+3a911940	It's no good. We've lost sight of it.
+071dd7ab	Admiral! This was in the belly of a big fish!
+7e8786cf	You got King John's Cup!
+8419f164	You got the Rosetta Stone!
+84a4bdfe	Th-this is...!!
+98529e53	You got the Head of Sargon!
+4d6db27c	Admiral! Come over here!
+85d23871	You got the Silver Ewer!
+7579a489	There's something here!
+c59ebd80	Look out!!
+f1abc583	Suddenly an arrow came flying out of the ground!
+99fbb550	Admiral! Are you all right!?
+946f5e38	Suddenly an arrow flies out of the ground and grazes the face of %s!
+bbe93567	This looks like quite a big tomb. So it's a trap against grave robbers.
+43a9d05e	Yes. Let us go on carefully.
+769dd822	You got the Jade Burial Suit!
+42065f27	We did it! What an amazing treasure!
+c5c5ee22	You got the Shang and Zhou Bronzes!
+fd6ac37d	You got the Seismoscope!
+d1b114d9	You got the White Glass Bowl!
+bdb15999	Hey! How dare you carry off a national treasure of our country!
+b97fafd6	In-intruders... Gufh!
+398311c2	!! Admiral, they're after us!
+76e23ef6	Let's run while we can.
+927810ed	Admiral! There's something buried here!
+8bbe0896	Oh! It's a gold seal!
+73fae3b1	You got the Seal of Yamatai!
+f5d5d0f5	This is amazing! Come on, let's take it home quickly.
+fb97e144	Hold it right there! That's a nice thing you've got.
+d1f1c38d	Sorry, after you went and dug it up and all, but you'll be leavin' that here.
+46b11011	Here it is! The treasure of El Dorado!
+97f42fcf	You got goldwork worth 100,000 gold coins!
+ec52391d	Admiral! Is this...!?
+b73b5e6a	You got the Mask of Xipe Totec!
+2ad19413	You got King Arthur's Grail!
+937bcf76	Admiral, this is what they call a historic moment!
+9d538aa0	So this is the symbol of the King of Hungary...
+1b6f5189	You got the Crown of St. Stephen!
+f7144398	You got the Terracotta Figure!
+ce85ea2e	!! Ah, ah... Admiral... b-behind you...
+2801af74	? What are you talking abou...!!!!
+9be0f24a	GROOOOOOOOAAAAR
+3342a3a9	.........
+1cf0ce43	You discovered the Monster of Loch Ness!
+1edec218	...Are we dreaming?
+4e81bfba	Wh-what are you waiting for? Attack it, quickly! W-waaaaah!
+191829de	Ah, it dived again.
+4e032cf8	Search the lake from end to end!
+a5f9f84c	Let's get a boat ready.
+a2094a36	This was sticking out of the shallows.
+e481ce0a	You got Excalibur!
+bfbf4dea	Was that an illusion...?
+b7039cb0	Hm? Waah!
+2a136176	What is this thing?
+150e7139	<Troll> Me Troll. You human.
+f0f5a40a	<Troll> We friends. Give gold coin.
+62bd16ae	What shall we do? Give him some gold coins?
+d2631eb4	Not that we have any to spare.
+902845a9	You gave him 10 gold coins.
+f54bd5d7	<Troll> Pretty gold coins. Very happy, happy. Really happy.
+8c4afdab	<Troll> Troll give something, too. Huh? Pretty sword is gone. Hmm?
+790db9e1	<Troll> Oh yes, Troll lost it. Give you this instead. Here, here.
+4b30f3eb	You got the Troll's Treasure!
+0f05678e	<Troll> Troll wanted to give pretty sword, but...
+f48aa410	<Troll> Big master of lake scared Troll, and sword fell in. Troll a bit of a coward...
+657d06c8	<Troll> Bye-bye, human. Meet again. Meet again.
+afcfb874	...He just said his piece and went home.
+0fac04c9	You discovered a troll!
+a7a429d5	<Troll> You stingy. Very stingy. Stingy, stingy.
+0145cbe6	<Troll> Troll not like you. Not like you at all.
+19050111	I don't think he likes us.
+d06618f5	Phew, it's hot... I think I'll have some water. Hm?
+0e72fe83	GRRRRRRR
+4439674d	E-eeeek!!
+8fc2a8d7	What a racket. Can't you be a little quieter?
+0f5aa482	Admiral! A dragon! There was a dragon!
+50d8f44c	A dragon? Really!? Have we found it at last!
+4ca28a79	Really. Just come to the lake with me.
+2ce895fd	Just look, you'll be amazed. There... Huh? It's gone...
+221aba86	What? I thought as much... Ouch, what is this hole?
+e7add8b2	...No, it's a footprint! An incredibly big one... Which means...!!
+3661c0e3	Hm? Something's shining over there. I'll go and get it.
+7de6ff1e	You got the Water Dragon Statue!
+3464b1c3	What does this mean? ...Where did the owner of the footprints go? And what is this statue?
+d8a2f8ac	Hmm, it's a mystery. The dragon is gone, and only a statue is left...
+c800539d	Hmm, it's a pity we cannot see what the dragon really was, but...
+0a79887d	We have our evidence. Let us go home.
+c6e360d7	Huh? Admiral, you've frozen stiff. Is something wrong?
+7518af42	Stop daydreaming and let us be on our way.
+55bbe123	You discovered the Dragon of Lake Tele!
+f112fc3e	Oh, another bird I've never seen before. There are a lot of rare birds around here.
+3b6e5068	Never mind the birds and keep walking! Hey, are you listening?
+4fcfdbe0	Ah, now it's a whole flock. Hm? Something seems to be chasing them.
+cca081f0	Hmmmm???
+c52c8969	GYAAAAH!
+0efe7e3c	What do you mean, gyaaah... W-whoa, what is that!!
+b9d66a47	You discovered a monstrous bird!
+6b0ea2f9	It dropped something! Look out!!
+67974668	You got the Phoenix Statue!
+5b93613e	Wh-what on earth is this...?
+488a791c	...Was that... a bird?
+02b2b371	Phew, I'm tired... Hm, do you hear something?
+579017c0	Now that you mention it, a kind of roar... Ah.
+7fdd7a42	? ...Ah, that's...
+195d442c	Is it a man? It's coming closer... W-w-waah!
+e7b61b38	You discovered the Yeti!
+d6149d68	I-it's huge!
+f02c0959	Shh! ...(Is this it?)
+9832ba90	I'm sure this is what they call a Yeti. Let me try talking to him.
+0e574644	Errr, hell-oh! You under-STAND what I SAY-ing?
+181f0acf	Why are YOU talking like that?
+2ddef9e1	Ah, it ran away!
+15cbd0a6	Hm? It left something behind.
+42db1f09	You got the Innocent Heart!
+f165053e	Admiral, there's someone on that rock...
+e5bae108	Huh, the lower half is a fish? She's swimming toward us.
+741ef61f	You discovered a mermaid!
+8202eb5d	....
+c0b58a40	The crew had a lovely time.
+bbb1c59e	I feel wonderful, Admiral!
+5c3c6ddd	Everyone is full of energy!
+6ca82e7e	Might, Wits and Charm each went up by 1!
+986dcb82	You discovered a fairy!
+aba1d790	A fairy, Admiral, it's a fairy! They really do exist!
+8f983c1c	Admiral, she's saying something.
+18842dc1	What, she'll grant us just one wish?
+592ca028	What shall we do? What do we wish for?
+e5e0d84e	Strength/Wisdom/Beauty/Health/Good Food
+675e1915	Strength wells up through your whole body...
+43791242	Your mind grows clear...
+6f111b46	Admiral, you look so gallant...
+0a41895a	Your body seems to have grown lighter...
+e100b5a6	Oh, what a feast!
+5fce5128	Fresh fruit and meat are piled up like a mountain!
+f30ba936	I-I've never tasted anything so good!
+ab7df62a	You discovered a unicorn!
+53ff6108	Admiral, a horse with a horn!
+07b5be85	What, it'll grant us just one wish?
+cf95e019	God's Blessing/Everyone's Happiness/Good Food
+29979d6e	You feel the blessing of God...
+49e17a3a	Somehow everyone begins to feel happy...
+0278bc66	Oh, what an amazing feast!
+1c6b5817	Munch, munch, mmgh, d-delicious!
+d635840d	? ...Didn't the snow over there move just now?
+b30286bf	Nonsense. Aren't you seeing things because of the cold?
+009320bb	It did move. Look, it moved again!
+2dc3b685	You discovered a white bear!
+8948a4b0	That's the white bear we've heard about! Catch it!
+90284e27	I'll go and take it on. Wait here a moment.
+dc48a747	Yaaaah! Ouch, why you... take THIS!!
+2d9b3e9a	Phew, phew, I'm wounded all over... I caught it!
+eead3833	You caught a polar bear!
+63e73dbd	...I take my hat off to you.
+65135323	Leave this to me.
+c264031a	Yes! It's finally caught in the trap!
+2f071268	Be careful. The current is quite strong here.
+8357baac	Whoa, that was close!
+b372cd87	Something's coming toward us!
+611cca07	SPLASH!
+f1c2b9f3	Whoa, look out!
+ab3a2510	What was that? A monster?
+777bed0e	Hey, do something. Eek!
+b1b7b77d	Let's take it alive. Get it, men!
+eb8088ee	Damn, there were more of them!
+3ec3fd7b	It got one of our men!
+b4d9a30a	Eeeek, stop! S-stay away!
+bd3e9cae	Don't go at them head-on! Drive one up onto land and roll it over on its back!
+e410d3ec	Admiral, we managed to take it alive. It looks like a lizard in full armor.
+a21888fc	You caught an armored dragon!
+85a24abc	So this is a descendant of the dragons? ...It certainly has amazing teeth.
+1d3c4fd7	Look at that. That animal there. What a big mouth...
+904e3ebc	I would hate to be bitten by that.
+343df34a	Let's take it alive.
+10c90884	You caught a bigmouth beast!
+f1313364	What's that bird?
+abca444f	A bird? That thing? ...It doesn't seem to fly at all.
+234c56b8	Hmm, it is a bird... isn't it?
+1cb4c394	I see. So that is the famous running bird.
+0cfdf314	All right, let's catch it.
+e8978920	Pant, pant... It's so fast! I can't catch up.
+cecc50a8	Admiral, let's trap it between the two of us.
+504d83fc	I'll drive the bird toward you, and you catch it.
+9a7440d9	Now!
+7142c545	Tackle It Head-On/Circle Around/Dodge
+d0d6b509	Admiral, it's crazy to go at it head-on!
+a33f295b	<Bird> GWAK, GWAAAK!
+f4044d0e	...Grabbing it by the neck with sheer strength... That's our Admiral.
+6a4f1d3c	You caught a bigfoot bird!
+bad0a298	You'll never catch it going the long way around.
+a79371f6	Aah, I told you so.
+57680a03	What are you doing? Pull yourself together!
+1341ce31	I'll do it once more. Please catch it this time.
+4ee1646f	Good one! Nicely done, Admiral!
+abc9bdf5	We managed to take it alive.
+d0d52af5	Admiral, why did you dodge!
+c98c813c	You won't catch it like that.
+061c5194	Huh, there's a native. Hey, hello there.
+6b1fa515	<Mandrill> Oo-hoo, oo-hoo.
+25855739	Oo-hoo, oo-hoo? Huh, a monkey?
+73dceefb	That is the man-faced beast we've heard about!
+b7dbcf12	So that's the man-faced beast. Let's catch it.
+959df95c	You must not kill it.
+a1de94fa	Just watch me.
+38bd5df9	Gently, gently, don't run away... Now!
+9abfb48c	<Mandrill> OO-HOOO!
+9bd3a940	Whoa!! That startled me!
+0b6ea510	...That's nothing. Take that!
+afec9ede	It's no use trying to scare me.
+463dd4ad	Admiral, I caught it!
+d8ae460f	You caught a man-faced beast!
+0a140f38	Look out, drift ice!!
+030379a6	Waaaaah!
+6e7d901c	Damn! All hands, report the damage! Emergency repairs!
+cb033ad3	Did you see that creature just now?
+7344edff	It was like a bird, and like a fish.
+f2324fb7	Oh, that must be the half-fish bird!
+9b4440c9	Let's catch it and make sure.
+67dd6123	It's finally in the net.
+4912a319	You caught a half-fish bird!
+5afab6ac	Is it a fish with fur, I wonder?
+69fba425	No, it has a beak. Wouldn't that make it a bird?
+39271d2c	You discovered the Star Tower!
+537487fd	So this is the Star Tower. It really does bear stars.
+fe67c044	But is this thing a tree, I wonder?
+f768f3a9	It would be a bit difficult to take home.
+35d4cc10	I'll break off a branch... and we'll take this home.
+39d2f37e	You got a Star Tower branch!
+4d51de2b	Admiral, I found a strange plant!
+35fa12b0	It has some kind of bumps on it. Let's see...
+d1dc0b4c	Whoa! It's full of insects!
+b66637cf	Let me see, too. Oh, this is...
+8bc90466	Admiral, we must look pretty silly, all of us peering into it...
+58319ea5	You got a pitcher plant!
+50a75922	What could these strange leaves be?
+2c19e66c	Ah, a fly!!!?
+310af427	Did you see? Those leaves just ate the fly!
+8f6b6e47	That's handy. Let's take one home to deal with the flies.
+8d38c7ab	You got a Venus flytrap!
+d20d3ae4	Doesn't it smell rotten all around here?
+a810b09c	Admiral, look. That's where the stench comes from!
+b929e4e5	Ugh, it's creepy. I'm sure it's a man-eating flower. Let's be careful.
+8208bbdd	Now, how are we going to capture this man-eating flower?
+ee865381	We had better go about it carefully. I have no wish to be eaten.
+3626c10b	Let's all go for it at once. Here we go. One, two, three!
+c31f04e1	All right, we've got it. Ugh, i-it stinks!
+42ca2725	It doesn't even twitch. That's a bit of a letdown.
+fcaeddb0	W-well done... Hey, don't bring it near me!
+0ae9f2e4	You got a giant flower!
+abb9eae1	I found it, Admiral. That's the monster, over there on the beach!
+ab5e3de9	It looks fierce, but it's awfully small for a monster.
+47ba2dba	I'll go and catch it. Leave it to me.
+07914fa2	Hey, don't let your guard down.
+0fc8100f	Heh-heh, I caught it.
+8835be53	I-is it really safe?
+27db9836	It's quite tame. It's just a lizard with some hair on it. Look.
+f44530d5	Eek! A-all right, just don't come any closer!
+e1e5c422	You caught an iguana!
+c885b86a	Now then... Admiral, I'll go and look for something for dinner.
+282bb9ec	Admiral, look. I caught this great big pig.
+776841f2	I'll cook it right away. We'll have a feast tonight.
+617493a6	...Hey, you, that's a...!!!!
+22f2e7c2	What's wrong, Admiral? Why should I stop? Don't you like pork?
+7ca72b2b	What!? So this is the warthog!
+8b8ad1ad	We nearly ate it.
+860b3c57	Hey, lucky for you, piggy.
+b515835d	I told you, it's not a pig...
+3e9546f4	You caught a warthog!
+74f3177f	Admiral, I have a feeling about this spot.
+7cdd483e	It's no good. We've lost track of it.
+84088477	I landed it!
+a10bd0c3	You caught a coelacanth!
+b04a918f	I heard there are porcupines somewhere around here... Oh, is this one?
+e85f8d72	That was an easy catch. This adventure will be over in no ti... OUUUUUCH!
+f4a0468d	What the!? It suddenly turned into a ball of needles!
+d4104d2e	It'll be hard to carry home. Admiral, I suppose I'm the one who has to...
+1b5e5c34	Naturally. That is what you were hired for.
+211e7a44	You caught a porcupine!
+54a7028e	Admiral, look at that bamboo grove. There's the bear cat!
+9927ec4f	It has such a charming face. Traveling would be fun with a cute fellow like this along.
+23ffbb5a	I feel sorry for it, having to catch it...
+133ca183	Don't let your feelings get in the way! Hurry up and catch it.
+f167801a	I didn't much like it, but I caught it.
+e41c5301	You caught a panda!
+1745384b	They say it appears around here...
+fe811126	Be careful. I hear this animal is really dangerous.
+ad8a64b2	You men, protect me if no one else. I'm the Inspector, after all!
+066a0abc	Hm? Admiral, I think it's here!
+e91477d5	I-it's here!
+da38880c	Leave it to me. I've got a plan all ready.
+d36a244a	Now! Throw the nets from all sides!
+49d75821	Yes! It worked, Admiral.
+f318fe8d	Get it, men!
+c6b26c8a	The expedition has suffered losses!
+a4295ac2	I-it's strong. It's incredibly strong...
+b7bcc0bf	The expedition is wiped out!
+fcfda5d5	You caught a tiger!
+24f10b89	Admiral, I caught it! This is a marten.
+14d87a95	Try touching it. The fur is so soft and nice.
+a70db382	It would keep you warm if you slept with it on a cold day.
+0efe49dc	The fur ought to sell for a high price. There's good money in this.
+9c1f6fe3	...Let's not turn it into fur. Right, Admiral?
+6bfe8df5	You caught a sable!
+e8026c91	Admiral, there's a gaudy bird sitting in that tree.
+8960ad59	What strange colors. Could it be a messenger from the next world... No, of course not.
+10db39ab	Stop talking nonsense and go and catch it!
+0b316565	You caught a bird of paradise!
+ea18cc22	Admiral, what's that hopping about over there?
+a289b31f	That's the pouched beast! Catch it!
+fe252bb5	Come on, over here... Ah! It ran away! Hey, wait!
+53779ca1	Phew, phew, I finally caught it... It gave me a real beating.
+332f3dd6	Perhaps it saw what sort of man you are.
+a6cc5949	You caught a kangaroo!
+5423fb3a	Admiral, look up in that tree!
+5d1817e0	It has a charming face. Would you like to hold it, too, Admiral?
+265933b1	Me, too! Let me hold it, too!
+f623d4cb	You caught a koala!
+2c6f224e	Admiral, look at this cute animal. See, the female has a pouch on her belly...
+4b9a3516	It's so round and charming.
+69a9c5fe	You caught a wombat!
+b9549454	Admiral, I caught an albatross!
+ee2f9505	You know, I've never caught an animal so easily before.
+8cb0d0e4	They don't run away at all, even when I come to catch them.
+ae539eac	You're right. Even I could catch one.
+e4f0d53b	It's as if they were asking to be caught... What strange birds.
+de688df9	You caught an albatross!
+89c042be	Phew... Time for a rest. Is there really such a tortoise in a place like this?
+36f08693	I bet the old man at the library was pulling our leg. Let's go home.
+db5cb355	Hm!? What!? I-it's shaking!
+49c969b0	Hey, that's the tortoise you're sitting on.
+230cf1f8	Waah!
+ad881a70	I thought it was a rock.
+70e3c412	But how do we get a tortoise like a boulder to the ship? It'll be hard work.
+7a75a8e0	You caught a Galapagos tortoise!
+7ec94844	Admiral, that one, I'm sure that's a man-of-war bird.
+5b339611	Hm? Which one? There are so many I can't tell.
+58f24df3	It's hard to tell with so many birds, but you'll see in a moment.
+499f307c	There, did you see? That bird snatched the food from another one. That must be it.
+92e95b3a	Oh... You have sharp eyes.
+b5534463	I'll go and catch it, then.
+02cc08d9	Sorry to keep you waiting. How about that? Quite something, isn't it?
+d62603cb	You caught a frigatebird!
+12b19c1d	Admiral, there's a deer over there!
+51548f16	Oh, what amazing antlers.
+94b10d15	I think that's the giant deer from the books.
+b1abcd71	You don't often see a deer this big.
+e92284b9	I'll go and catch it right away.
+f2fd8796	You caught a moose!
+03d435b9	I caught it. They say the natives eat the meat, and that it's rather tasty...
+0f559c01	Admiral, there's a herd of animals!
+35ced6d1	Water buffalo, maybe?
+9db00b7d	You caught a buffalo!
+156469cd	There it is. That must be the standing rat.
+3ca38e68	Admiral, there's a funny animal here.
+2e335a92	It's a bit like a squirrel. Now to catch it... Hm!?
+1ffe35ee	What? It goes down into a hole?
+d5a1eb65	Why, you! Don't make fun of me! Here... no, over there...
+c4b34939	I finally caught it. I'm worn out...
+4e662a2d	You caught a prairie dog!
+bfa6c3cb	Admiral, I found a llama. I'm sure it's the one that man over there is leading.
+30ef43ed	I'd heard they were livestock, so I was thinking of a horse or a pig, but it's nothing like that.
+c5d9c6aa	How shall we get hold of it?
+13be49d6	Take It by Force/Ask to Buy It
+cbee9e4d	Let's ask them to sell us one.
+44ea2f9c	They say the people here prize them so much that every family has one.
+f2baadc9	That's far more than we can pay. Let me haggle a little.
+3961dc50	I threatened the owner a little, and he sold it for next to nothing.
+634f239b	He sold it to us for 1,000 gold coins.
+c34e239b	You got a llama!
+88693f4d	I only threatened the owner a little, and he ran away.
+ee6a6e9b	Admiral! One of the men has collapsed!
+473c2def	He seems to have been bitten by something with a deadly poison.
+eaafa701	Admiral, your back! Whoa, don't move.
+27462c56	It's a huge spider. I've never seen one like it.
+e1e33a12	If you touch it carelessly, it'll poison you...
+3af64f49	Carefully. Catch it carefully. (Gulp)
+8f0f23a1	...I don't like spiders either, you know...
+b3d0912a	...Phew, it's all right now. Here it is.
+dc1a1bcb	What a hideous thing!
+916d91fd	I'm amazed that you can touch it with your hands.
+40e6ade2	You caught a tarantula!
+19a0bf3e	Is this it? Here it is! Admiral! This is it.
+2f38818b	Admiral, do you know about this plant?
+13bcea9e	I do. This plant is the origin of...
+a0d15b9c	It's the origin of paper.
+40c2101b	And I was just about to explain...
+b36f5620	You got papyrus!
+27eae425	Admiral, look at the roots of that tree.
+73669a9d	I've never seen a tree like it.
+94a3e2a9	It does look as if it were standing on legs.
+6909cc03	We can't very well pull it up and take it home.
+bd2d44db	Let's take this branch to remember our discovery by.
+6e3ed206	Yes, a branch will have to do for evidence.
+0de6d6c3	You got a mangrove branch!
+4e2f7816	Admiral, look at these purplish-red flowers!
+6f727890	What beautiful flowers. Let's take one home.
+d56223c1	You got a melastoma!
+fc4f01da	What could this grotesque plant be?
+77277c96	Ah, this is the tentacle weed!
+8143ff04	It's a big world. There are still so many unknown living things.
+c7ec5202	You got a welwitschia!
+b8164444	Admiral, there are such big leaves floating here.
+d1e8cb32	I've never seen such big leaves.
+3af9f47a	Maybe you could stand on one. Would you like to try?
+571f8260	Surely it wouldn't hold a grown man.
+55bffaf6	Step On/Don't Step On
+54af75fe	Hahaha, I was joking. Nobody could stand on a leaf.
+ae5a8f37	Of course not.
+83c1d354	You got a giant water lily!
+e8622bf6	Huh!? You're really going to try? That's our Admiral!
+66337562	Not bad, Admiral. Everybody's clapping.
+e1e23ce0	I'll try it, too. Hup!
+21c33822	(SPLOOOSH)
+710a9699	Splooosh... Th-the Admiral has sunk!
+381d4691	Oh dear, I told you so.
+cb9c1313	Are you all right? I was only joking... I'm so sorry.
+c13b6a25	The men are shaking their heads...
+3a285759	Admiral, I'm hungry... Oh, I wonder if you can eat this fruit.
+e07e6b97	Mm... It's good! Not bad at all. It tastes like bread.
+9a7cb366	You're right! It's very good for a fruit.
+2db1277b	Munch, munch... Hmm... It tastes like rather bland bread.
+9890f94f	Hmm, it isn't bad... but it isn't all that good, either.
+a81f9f98	Let's take a few with us.
+d49bee0b	Fatigue went down!
+66fa9cca	You got breadfruit!
+96a2cb89	Whoa, what a huge tree! Could it be the biggest tree in the world?
+ee36cbe6	Now that we're here, let's take a branch of this tree with us.
+ae1132c1	You got a sequoia branch!
+0ed0d04d	Admiral, it seems the natives harden the sap of this tree and chew it.
+e079382e	It must taste good. Would you like to chew some, too, Admiral?
+905be1b2	How is it? Huh, you're making a strange face... Ah, you spat it out!
+328ca363	Is it that awful...?
+b0ce5861	Huh? No, I'll pass.
+69308a9b	I'll try it, then... Chew, chew.
+51ca6fe5	...
+0be4d622	Ptooey, ptooey! Ugh, th-that's awful!!
+3c782727	It's a rare thing, so let's take a little home.
+427d8b82	You got rubber tree sap!
+bc865bef	Admiral! Th-that's...!
+00ea954d	You discovered the White Whale!
+c2000d53	Amazing... What a beautiful whale...
+80e408ec	The crew's spirits have risen a little!
+2036072d	Luck of %s went up by 1!
+77dd72e5	You got the Whale Statue!
+9add2625	Admiral, there's a settlement over there!
+0278e698	How shall we enter the village?
+f03b2268	Negotiate/Conquer/Retreat
+778c9087	You discovered the Hottentots!
+f17155eb	An oracle told us to pass on the legend of our tribe to the white travelers. Please listen.
+2a942b35	The men are breaking into the houses on their own...
+ce75bdc6	I will tell you all I know. Only spare the lives of the villagers.
+5ac9f5dd	Long ago, to put an end to a great war, the savior Chameleon Man decided to cause a flood.
+8866f9a9	When the savior cut the trunk of a great tree, a mass of water poured from the cut and washed everything away.
+9c0621fa	Efe, who had hidden in a hollow of the tree and survived, became the father of all people...
+82a7aa31	Let me also give you a token of friendship.
+13ff9188	Please accept this spear.
+18b90f40	Look what we seized!
+e7489824	You got the Hottentot Spear!
+6fe30f4e	How do we enter the village?
+ecd032dd	The people have welcomed us.
+0f0db0b4	The enemy attacked us, and our men are wiped out!
+1317141b	We've conquered the settlement.
+1b64bfbe	You discovered the Padaung!
+870b51c1	There is a legend of our tribe that we would like you to hear.
+c8d0f101	I will tell you everything I know. Please spare the lives of the villagers.
+df3b3703	Our tribe has this legend, handed down from our ancestors.
+6a9e9f1a	Long ago there was a great flood, and only a brother and sister, Pawpaw Nan-chaung and Chan-hko, survived.
+5d0e8e6c	The Great Spirit made Chan-hko the mother of all peoples, and from nine roads the nations of the world were born...
+5e206e3d	Let me also give you a token of friendship.
+499e8117	Please take these neck rings.
+07b595b1	Look what I found!
+d39ae331	You got the Padaung Neck Rings!
+50d4572a	Admiral, monsters are attacking us!
+c93ebcea	You discovered the Namahage!
+0f5a0a44	<Namahage> Any naughty kids here? Any naughty kids?
+a910e6b6	Eek, eeek! Help me!
+c2055956	<Namahage> Waah! Ogres!
+4e68715c	?? We're the ogres?
+6496c338	You're a fine one to call us ogres!
+6824c2f0	<Namahage> With noses big as that, y-you're human? ...Ya don't say!
+f4237847	<Namahage> Why, ya could be Namahage just the way ya are.
+9015c5a3	<Namahage> Here, have this. Ooh, suits ya, suits ya.
+a17f7b6e	<Namahage> You're bad 'uns, ya are. I'll chase them wicked hearts right outta ya.
+a4e05236	What are you doing to the Admiral? They've got blades! Look out!
+64b7a86e	<Namahage> Yer wicked hearts are all clean now. Good for you.
+841062cc	<Namahage> Here, have this. Keep them wicked thoughts away, ya hear?
+ad750d6a	What an unusual knife. Is it for ceremonies?
+6edcb835	You got the Namahage Knife!
+25b86223	Admiral, it's the man of the forest. He's hairy all over.
+2a654f63	You must be the man of the forest. Pleased to meet you.
+225a3ac8	<Man of the Forest> Oo-hoo!
+9adc6833	Oo-hoo? What does that mean, I wonder? Something like welcome?
+bc036fa3	Would you come with us to our country?
+b7ed2a00	<Man of the Forest> Grr!
+51b0654f	I see.
+889c271f	What does he say?
+e332c1e0	I think he says it's fine with him. Probably...
+c6026044	You caught a man of the forest!
+d348893b	The people have all risen up against us!
+262d10d4	It's no good. Let's pull back for now.
+c38bba59	You discovered the Aborigines!
+b1dcc5d1	I will give you something good.
+09a2a5d2	Look what I found!
+29c1f0c9	You got the Centaur Statue!
+4778a2d9	I will tell you all I know. Spare the lives of the villagers.
+68a496b6	Our tribe has this legend.
+c19bfb36	A giant frog drank up all the water in the world. Everyone was in trouble.
+4a180a8f	The best thing is to make the frog laugh, said the eel.
+92318e19	But the eel made the frog laugh too much, and a great flood came over the world.
+5f44a113	Our ancestors were the ones the pelican saved.
+449d1d42	The chief has challenged us to a duel.
+5e64bbed	You discovered the New Guineans!
+17eb7154	I will tell you a legend.
+8d028070	I will tell you all I know. Spare the lives of the villagers.
+6e2b5163	This legend has come down to us.
+abf62a04	Long ago, men were rude to Tane, the creator, so Tane chanted a spell and caused a great flood.
+6fc387b1	The flood lasted half a year, but two prophets built a house on a big raft and lived on...
+0d419612	I, too, will give you a token of friendship.
+cccb6d12	You got the Dolphin Statue!
+6c67357c	You discovered the Inuit!
+a61ac445	I will tell you the legend of our tribe.
+47c7a841	I will tell you all I know. Spare the lives of the villagers.
+11758b0a	This legend has come down to our tribe.
+c005c94c	God caused a great flood to wipe out the insolent giants.
+3a7428fb	One man, whom God had told to build a canoe, was able to escape.
+c2b2dd32	They say the man breathed on the earth an otter brought him, and so made the world of today.
+7ef5433b	I will give you a token of friendship.
+7bbc8b52	You got the Deer Statue!
+a749b861	The people have all risen up against us!
+505d8e1b	You discovered the Indians!
+f2e03b57	I will tell you the legend of our tribe.
+ae508163	I will tell you all I know. Spare the lives of the villagers.
+ca108f8e	This legend has come down to our tribe.
+99847348	Only the hero Montezuma and one coyote escaped, in a small boat.
+9bfda685	Long, long ago the world was a paradise, but a great flood washed it away.
+b2bd4e10	They say that God, together with Montezuma, filled this world with new people and animals...
+7a1482e2	I will give you a token of friendship.
+ecd3b6db	You got the Owl Statue!
+47cca257	It's no good! When they saw we were men, they came at us in a fury!
+d1ce80a4	We're engaging the enemy!
+0121db61	You discovered the Amazons!
+f3f006c7	We never let a man go home alive. That custom has been kept throughout our tribe's unbeaten history.
+2dfc98c6	But it seems the time has come for that, too, to end.
+34fa07b2	We must hide ourselves even deeper in the jungle.
+96ab5cf2	I give you this as proof that you defeated me.
+a1349105	You got the Amazon Bow!
+d29cb00f	You discovered the Patagons!
+73be61b2	!!!!? What a size...
+328df1dc	Could that be the Patagon from the book?
+a852b807	Are you a Patagon?
+caf78c7f	<Patagon> Ooh...
+4af04b8a	Ah, he ran away! He's timid for someone so big. Huh? This is...
+73186d2a	These must be the shoes the Patagon was wearing. Let's take them.
+caa50695	You got the Patagon Shoes!
+31a8062b	Admiral, there's a big iceberg coming toward us. Hm? Is there someone on it?
+42d232ef	Uh-oh, we're going to hit it. Everybody hold on to something!
+4f231547	Admiral, whoever was on the iceberg seems to have fallen off. Let's help him.
+f14e4fef	It seems to be an Antarctic man. Are you all right?
+615acb7d	????
+05578f10	He must be too cold to speak. Let's take him along as he is.
+c2cbca83	Admiral, will you give this bird a name?
+973c5dc1	 Penguin
+410720c5	Magellan Penguin
+91b30d3d	You caught an Antarctic man!
+4b67baa6	You discovered the Iron Pagoda!
+62afae52	Are you from abroad? ...Hm? That cross!?
+4a414951	Please wait a moment.
+8969e7db	This is...!
+f226f071	Long ago, when the teaching called Nestorianism came to this country, those who believed in it carried this cross.
+395777ba	And you have the same one... I see.
+7a4d8eeb	So Nestorianism was a teaching born in your own lands.
+ae8e6ca0	This temple has no need of it. Please take it with you.
+f9921bdc	You got the Nestorian Cross!
+ce6a7dae	The master is very busy in the daytime.
+c0e545c4	Please come again at night.
+047c2fee	You are the guests from this afternoon. Please come in.
+2de02efd	It has been a long time since I had guests. Welcome. I am Vlad Tepes.
+d42896ab	I was just about to have dinner. Will you join me? Heh, heh, heh.
+ff01a34b	The war with the Turks drags on, and nobody comes to visit. I was getting bored.
+05ce716a	How do you find the food? Is it to your taste?
+cf910367	This meat is venison from the forest nearby...
+0a78e9f3	Oh, you look sleepy. Why don't you rest in the bedroom?
+7aaf2633	Take our guests to the bedroom.
+14d1cac4	Certainly, sir. Let me show you the way...
+a4241164	As you slowly lose consciousness, you faintly hear the Prince laughing...
+c0565418	It works as well as ever. Don't hold it against me, my guest.
+5155c05a	It has been so long. I, too, want a real meal...
+0b2663f3	I see. By the way, my guest, what brings you here?
+b3535cef	Rumors of a Vampire/To Pay My Respects/To Kill Prince Vlad
+2f9cdb00	You came to pay your respects to Prince Vlad.
+ed9a861f	A vampire...? I have heard of it, but it is nothing more than a rumor.
+c455c0cb	Suppose there were a vampire. Would you mean to kill it?
+8deb215e	If you do mean to kill it, you had better not.
+9b8df53c	They say that vampires are quite strong.
+5104778d	Phew, I am tired... Forgive me, but I shall retire first.
+c53d79da	%s, you too shall stay in this mansion tonight.
+81ff32dd	Show our guest to the bedroom.
+462b7a16	Certainly, sir. This way, %s...
+ac544744	%s, now is your chance. Please flee from this mansion.
+1242b8ec	The vampire you are looking for is the master.
+0cc80d86	How very kind of you to take the trouble.
+7911be5d	How do you like this city?
+c801bc97	I hate it. I used to like it, though...
+e0d4ed20	The old days were good. How I miss them...
+9d55808e	Oh, I have been talking nonsense.
+c77b6e03	Well then, have a good journey...
+9e37000d	Kill me?
+385e8b3e	You whelp! It is you who will die! Step outside!
+7593c7fd	Urgh, curse you!
+97959508	You got the Weeping Queen!
+cfdcf6d6	...At last the nightmare has come to an end.
+05f59a78	The vampire you were looking for was the master.
+378b3a58	Your adventures end here!
+048bb445	Some decades ago, a strange disease spread through this mansion.
+58c59fe5	It was a most bizarre disease. The body would accept no food but blood.
+f5d875bd	The mistress, too, died of it, and only the master and I were left.
+75cd8926	I have stopped drinking blood, so I shall die before long.
+07b95ea5	The master fought on and on to protect the Christian countries from the threat of Islam, and God repaid him so cruelly...
+adcc0d5f	By drinking blood, the master is taking revenge on the God who stole his beloved wife.
+857288a3	I cannot say how many guests I have asked to tell the world outside. But they took it for nothing but a joke in bad taste.
+497053bf	And then they became the master's victims... I cannot let the master pile up any more sins.
+bf683cae	Come, quickly, before the master notices... Ah, one more thing.
+c8c30efa	This is a jewel that my late mistress used to wear.
+287dc986	That is a jewel that my late mistress used to wear.
+05aaff29	I think you should have it.
+e6a95358	You discovered the Aztec Kingdom!
+6126185e	This country is overflowing with gold!
+3fc8c1f1	You got gold worth 50,000 gold coins!
+70dad7f0	We seized this, too!
+84af7616	You got the Sun Stone!
+b4fe1ca8	Look! This is it, the capital of the Kingdom of the Sun!
+32daf51c	M... marvelous!! The discovery of the century!
+849f24b0	Who goes there?
+ab48845e	Hm? ...Ah, c-can it be? You are...!
+db4e3e78	?
+36feabd7	P-please wait here!!
+eb6d5869	He ran back inside in a hurry.
+82142530	What was that about?
+36fee6d4	Ah, he's back. He's brought a lot of people with him.
+a8796665	Quetzalcoatl, how good that you have returned.
+ed318959	Huh?
+dd3121c3	I am Moctezuma II, who has ruled your country and your people for you.
+d68c646e	So he is the king of this country.
+9878161c	This country has always belonged to you, our god. Please, take your place on the throne as the true king.
+33a28e82	Hey, hey, this is getting out of hand.
+1726fe80	Very Well/I Am Not a God
+0bbca392	Please accept this.
+f662690f	You got gold worth 10,000 gold coins!!
+1b5963fa	This is a record of our history during the time you were away.
+2abc1f43	For the time being, I give you the land of Tlapa.
+00036960	I must ask you to wait a while, until we are ready to hand over the throne.
+9ba4fc77	I believe it will take several months. Please be patient.
+bb12debe	Just between you and me, I can't imagine that king giving up his position to anyone.
+510d563d	Oh! Then you do not mind if I go on ruling this country!
+b52e31f6	So you are setting out on your journey again. Then please accept this.
+ec9655e0	You got gold worth 20,000 gold coins!!
+15e4d3ac	Our meeting with you will be passed on to later generations as a legend.
+d171a93f	You discovered the Inca Empire!
+3b559d1e	You got gold worth 70,000 gold coins!
+4f7fc012	You got the Golden Mask of Sican!
+724f4553	Halt! Who goes there?
+5ac8a3d4	We are the envoys of the great King of Portugal, who rules the trade of Africa, Arabia, India and Asia!
+6dd60ec6	We are the envoys of the great King of Spain, defender of the Catholic faith, ruler of the New World and lord of most of Western Europe!
+d85e2ca3	??
+80c68f12	(That's laying it on rather thick...)
+d4a93ec0	Wait here a while...
+ba8eee0c	The king has granted you an audience. Go in. And mind your manners.
+503dac2f	Oh! So you are the envoy of the unknown kingdom!
+10e3aaa2	Hm? What is that? Will you let Us have a look?
+dfa88fc0	This is an instrument used in navigation, Your Majesty.
+388e2b94	And so you came here from beyond the sea?
+9a1d1bf2	Wonderful! Will you not give it to Us?
+5afc5540	Is that so... That is a pity.
+8ab6faa3	Hm, then We shall give you this in return.
+8ce71ebb	We have long wished to see how foreigners fight.
+0601fccd	Well? Have you the courage to fight a duel with the captain of Our guard?
+8df007c1	Is that so? Very good! Quisquis, do not hold back.
+a36454ae	I shall bring you victory, my king. On the honor of the Quechua!
+505f41f7	If you are not good at duels, then lead an army into battle.
+6aefe54f	We hear that some insolent people who oppose Us are plotting something in Tumbes.
+4e67d303	We want you to put them down. You will do it, won't you?
+0684b91d	We shall lend you Our troops. Show Us what you can do.
+04e1fef0	............
+4f5ca5fb	Seize them!
+9e97c88d	Wh-what are you doing!
+24c5865b	What is the meaning of this!?
+3e2c9a7b	Coward! We will not forgive you for deceiving Us with your lies about being the envoy of a great country!
+31e5fb95	Eeeeek!
+f49fbca4	W-wait! It isn't a lie!
+0c56a2c8	...If it is no lie, then show Us your pride!
+dc59032e	Quisquis!
+2cfa2ead	Yes, my king!
+d4a7784d	Fight him. Do not hold back!
+0796746f	I shall bring you victory, my king. On the honor of the Quechua!
+d0ca0b47	Hm, splendid! We give you this as a reward.
+70a9b99d	Did Atahualpa send you? Then it is you who will die!
+8d436d34	A-Admiral! The Imperial army is behind us!
+9b64fe31	He turns his back on the enemy! What a contemptible man!
+1bbb0d8a	Never mind, make him the first to bleed!
+5e4fc20f	I had nothing to do with it! It was him! It was... Gwaaah!
+1dc2d5d3	Tch! This is the end! Ugh, aagh!!
+fe255ca3	Admiral, the Imperial army is behind us.
+70474eb8	Oh, envoy. You commanded splendidly!
+95398357	This is your reward. Accept it.
+c67e6151	There is a legend about this mask.
+a8342a9a	Long, long ago, the sun and the moon shone red, and then they shone blue. After that came thunder, and the rain poured down in torrents.
+e14704b7	All the people died except Uas and his wife, and the children of those two filled the world again.
+c4f15bd7	They say that this mask is the face of that Uas...
+767ab2c7	Then give Our regards to the king of your country.
+deb83658	A-amazing! Admiral, up there!
+c7285ce9	You discovered the aurora!
+f07aef57	...It really is a curtain of light.
+d1793d54	It was worth coming all this way.
+7c27deea	Everybody's come out on deck. When did they...
+28c1f4a2	<Sailors> Ohh... Dear God!
+2d537f58	Huh, over there... The water is shining?
+db593d6c	Admiral, look. It was this statue that was shining.
+d09cc961	You got the Angel Statue!
+a93002ec	A-Admiral! L-look...
+f1f8271f	<Sailors> A-a ghost ship! Help us!
+5cc0c155	The whole crew stands there dumbfounded.
+d336de00	The crew look uneasy.
+af6f2d27	<Sailors> Ugh... I feel sick...
+12f64456	Fatigue has increased.
+805ef242	Waah, what's this statue!?
+3d2a5dc0	You got the Reaper Statue!
+aae7e67e	Wh-when did it...
+a817944c	Admiral, a big shadow is coming toward us!
+11d09abb	That's the legendary...!
+7c3567a1	Admiral, this was in the monster's belly.
+087c6dfd	You got the Sea Beast Statue!
+7291bff3	What a terrible beast.
+b8e51427	What are those tentacles?
+b9c866a7	U-uh-oh!!
+cf55d2a4	That was some squid.
+84fb550d	Admiral, look at the sea! A black shadow is coming toward us!
+6d666428	That's... the manta we've heard about!
+511ddd11	Phew, that had me in a cold sweat.
+11e63d4b	Admiral, a big dorsal fin is coming toward us!
+247c9503	What a huge shark! Prepare for battle!
+03f69d88	Admiral, that shark we beat had this statue...
+ec128aed	You got the Shark Statue!
+e04c1b1d	That was an incredible shark.
+ee48ed0c	Admiral, quick, look at this!
+7a73ff53	There are fish flying over the sea!
+51624d45	Let's catch one.
+e59bb94f	You caught a flying fish!
+1da9d672	Admiral! There's a blue mass coming toward us from the sky!
+a064a9cf	It's a swarm of butterflies! The whole sky is full of them! Unbelievable...
+07948e6f	Ah, one of them has left the swarm and is flying over here.
+21cb7e25	Since it was so kind as to visit us, shall we take it along?
+3928ef4b	You discovered a morpho butterfly!
+ec7e0439	Admiral, l-look at that!
+3c462710	...What a sight...
+790cce07	You discovered flamingos!
+d472695f	Admiral, look at this grain.
+249f7870	You got rice seedlings!
+3831fd21	So this is the grain of India.
+f3525ccc	You discovered rice!
+d2f758d3	Admiral, look at this plant.
+53a6b98c	You got corn seeds!
+c5a67573	So these seeds are what the people here eat.
+e642b442	You discovered corn!
+7d5bca7f	You got seed potatoes!
+adce3bf6	So this is a potato!
+4c4e261c	You discovered potatoes!
+64c51d67	Admiral, I think this is where cinnamon comes from.
+55bf38d6	You got a cinnamon tree!
+47fbae02	It smells good.
+104442eb	You discovered cinnamon!
+f70ea2a3	Look. I think these red berries are the spice we're looking for. Let's see...
+95f40626	You got pimento berries!
+10bf0768	Aaargh!! It's incredibly hot! My mouth is on fire!
+98919a3b	Nobody eats them whole!
+3e00b21b	You discovered pimento!
+4217d12e	What's this? ...It smells really good.
+b723edb1	You got a coffee plant!
+f11fe0d8	So the Saracens boil this and drink it.
+fd3683f0	You discovered coffee!
+839f3adc	Admiral, they're selling some nice-smelling leaves.
+6ce86e32	You got tea leaves!
+05485e7a	Hmm, what a curious smell.
+7b00b771	So they are steeped in hot water and drunk.
+9ef83ce5	Ugh, it's bitter. Put some sugar in it.
+da21832e	You discovered tea!
+e128bdd1	What are these beans?
+7495ded4	You got cacao beans!
+f5cd38ff	I think they're what that energy drink is made from.
+c418aef9	You discovered cocoa!
+7ad47953	Look. Those people are breathing in smoke.
+c94f640a	What are you smoking? Can we have a look?
+6bf6298f	You got tobacco leaves!
+5597f675	It has a peculiar smell. Doesn't the smoke bother them? Let's see...
+a4b95fc3	(Puff)... Mmm, I'm starting to feel good.
+ce30fd0d	Let me have some, too. (Puff)
+cde56292	Cough! Cough, cough, wh-, cough, this is terrible! Cough!
+35453007	You discovered tobacco!
+c3d80c08	Admiral, I've discovered the insects that make silk!
+1108e462	You got silkworms!
+17814a0b	They're rather cute when you look closely.
+5c0f7842	I can't stand worms... Hey! Don't bring it near me!
+94347d02	You discovered raw silk!
+b388c168	They're selling antiques. Let's buy one.
+477ee928	Not that we have enough money.
+8916dba4	You paid 600 gold coins.
+80a8ee65	You got an ancient curio!
+dbae6275	What's so precious about a thing like this, I wonder?
+1f41de1e	This is from ancient Greece. I wonder where they dug it up.
+95e59648	You discovered antiques!
+c2f0f622	Admiral, they're selling beautiful rugs.
+3d542686	Not that we have enough money.
+e73ce097	You paid 500 gold coins.
+d7474aed	You got a handwoven carpet!
+dad93c1d	What splendid craftsmanship. This should sell for a high price.
+fb97d00e	You discovered carpets!
+3e837b35	Admiral, they're selling beautiful dyed cloth. Let's buy one.
+1fcf5940	You paid 200 gold coins.
+a9c3159b	You got fine calico!
+e69c5e45	You discovered calico!
+4918e405	Don't you smell something nice?
+32e4fc7c	This is the scent of musk.
+7156903c	Huh, musk? Let's see, I'll take one.
+781bd38a	You paid 400 gold coins.
+a4fa5bc3	You got musk perfume!
+02f46955	You discovered musk!
+2121ac79	Admiral, they're selling incense. Let's buy some.
+6a99c7fd	You paid 300 gold coins.
+a0f89bfb	You got incense perfume!
+2cff10fa	It has a mysterious scent.
+a25c8d8d	You discovered incense!
+dbd75d35	It seems they sell a rare perfume in this city. Let's see...
+0cd91c24	You paid 350 gold coins.
+49a8cd57	You got ambergris perfume!
+c3d66627	Mmm, what a noble fragrance.
+9ec397f1	You discovered ambergris!
+885a62a7	It seems they sell incense in this city. Let's buy some.
+c8f4aab9	You paid 250 gold coins.
+d80adeb9	You got a sandalwood chip!
+af8415f1	You discovered sandalwood!
+4a82813e	Admiral, look at this!
+5aed54f4	You got a large pearl!
+e8a6b1bb	Such a pure gleam...
+4aca4745	You discovered pearls!
+8c884f0f	Admiral, look at this stone.
+0a544dfb	You got a jade bead!
+51d07515	It seems to be a very precious gem around here.
+efab686e	You discovered jade!
+e063835d	Admiral, isn't this a rhinoceros horn?
+97d5636f	You got a rhinoceros horn!
+918d22c4	You discovered rhino horn!
+f9199b22	Admiral, this looks like an elephants' graveyard.
+50afc5a3	There's good money in ivory.
+8498abc2	You got an elephant tusk!
+d3f22ff1	You discovered ivory!
+9d1a0e04	Admiral, it's a coral reef!
+656c169d	This will make fine trade goods!
+1a2d9eda	You got a coral branch!
+5239151f	You discovered coral!
+de1196de	They're selling unusual ornaments.
+2e72d083	So this is the shell of a turtle.
+5d787008	You got some tortoiseshell craft!
+49123adc	You discovered tortoiseshell!
+6ea1256c	What's this? It looks like the root of some plant.
+14589df7	It seems to be medicine. Let's buy some.
+06b50b3d	Tch, we don't have enough money.
+2dac5dfd	It's just a dried-up carrot. Does it really work?
+0263f89a	You got herbal medicine!
+483cd9a8	You discovered medicine!
+294232e1	Sorry, but we're busy here. No outsiders.
+41fa513c	Admiral, there's a man here who runs the slave trade.
+96c428a5	What? So you wanna get into the slave trade, too?
+9c9d567d	I could put in a word for ya, so you can do business.
+40302b6e	Ya really mean it?
+9bda9a78	There's talk they're gonna ban the slave trade before long.
+798fde21	When that happens, this business'll have to go underground.
+8ed4205b	Ya won't be sorry when folks brand ya a slaver?
+a38c79c7	Hee hee hee, it's easy money, all right. You've got guts. I like ya.
+a36eb992	You got a slave trade bill!
+62cfa571	If ya back out, I'll never bring it up again. That all right with ya?
+12fe4b6d	That so? Well, suit yourself.
+fd1d349f	Well? Are ya in?
+df7bfee3	It's as if my heart were being washed clean.
+f1ff5da9	The master is busy. Go on, go home.
+cfd075f5	Ah, hello, %s.
+f8806a82	Ah, that new weapon?
+a76f3826	Well, I just can't come up with an idea... I'm quite stuck.
+08b9bf90	Could you wait a little longer?
+26f8ff96	Ah, %s... The research on the new weapon?
+669c93bf	I am going to give up that research.
+feeb7608	I have realized what a dreadful thing I was working on.
+d79d80ce	Of all things, a study in how to kill people...
+134c93db	From now on I mean to live only for art.
+533a3348	Master da Vinci has moved away.
+9a5ec54e	Pleased to meet you. I am Leonardo da Vinci.
+c4ccc20d	I have heard about you from the Duke of Milan.
+a6b15c51	I will do what little I can to help you.
+69fa588f	I am working on a new weapon at the moment.
+8d429d4e	When the prototype is finished, I will give it to you.
+75ae68b7	Who is it?
+5e43197a	I am sorry, but I do not want to talk to anyone just now...
+7a88dabb	To think that I was working on tools for killing...
+29ee1593	Was the Diver's Bomb of use to you?
+bb7d633b	Now I am thinking about a weapon for land battles.
+a8cc9434	You can look forward to it.
+900bebeb	%s, it is finished at last.
+c37bfbf2	Look, this is the prototype, the "Diver's Bomb".
+fdf58ff4	Please try it in a sea battle. I am sure it will be of use to you.
+bed4396c	Was the Explosive Shell of use to you?
+97aca4f4	Now I am thinking about a weapon for sea battles.
+b9470a07	This weapon will do even better than the Diver's Bomb.
+254e6b51	Look, this is the prototype, the "Explosive Shell".
+d8fc94e4	Please try it in a land battle. I am sure it will be of use to you.
+4f4a06fc	Was the Rapid-Fire Gun of use to you?
+04312aec	I will go on working on weapons like this. You can look forward to it.
+5af30201	Look, this is the prototype, the "Rapid-Fire Gun".
+0c23f41f	Please try it in a sea battle.
+6ad682ad	It should do better than anything before it in an exchange of cannon fire.
+4a70f410	I am Copernicus... Do you want something of me?
+c6930e4b	You are... Ah, %s, whom everyone has been talking about lately.
+7dab0361	You've come at just the right time. I would very much like to hear your opinion.
+afd583fd	The Church teaches that the sun goes around the earth.
+85909108	But according to my observations, the measured values do not agree with the theory.
+edb93e9d	So I thought: perhaps it is really the earth that goes around the sun.
+301868e1	I call this the heliocentric theory, as opposed to the geocentric theory. What do you think of it?
+69ff425c	Luther and Calvin criticize me, and the Church, too, will probably call me a heretic.
+a71f5b08	But I believe that the heliocentric theory is the truth. I want to hear your opinion. Please be honest.
+1ec65ccf	The Sun Moves/The Earth Moves
+b6914930	With a knowledge of science, %s could understand that Copernicus was probably right.
+d170fbde	What, you believe me? Those are not the eyes of someone who is lying.
+fb413dac	I'm so glad. You've given me confidence. I will put it all together in a book right away.
+ce6a2e11	Thank you. I'm glad I met you.
+5bdd6576	Ah, yes, you should take this with you.
+cc250c5b	This is called a telescope. It lets you see far into the distance. I made it myself. I'm sure it will help you in your adventures.
+636e4d94	Farewell, then. I will pray for a safe journey.
+ed3c36a7	With such deep faith, %s simply cannot believe what Copernicus says...
+3d11f503	Hmm, you seem to be a very pious person. I can tell that you are lying.
+aae22804	Or will you believe my theory, even if it means going against the teachings of the Church?
+9ef186a7	Faith went down!
+456e4a62	I see. So you will go on believing that the sun moves?
+304dcb50	Thank you very much. I will think about it a little more.
+65bad1d5	Well then, have a good journey...
+57c1836f	Hey, you're a seafarer, aren't you?
+9a48ee61	I've lived with the Indios for a long time.
+09b919b7	I think I'd make a good interpreter. How about hiring me?
+1d9bc517	Shall we make him our interpreter?
+ed87a10d	Hm?
+0c30cb49	Come on, move!
+e0736e7a	Please, not my daughter...
+8c4b47c4	Shut up!
+db5a1d18	This doesn't look very peaceful.
+3f6892ac	Father!
+7dc7d41f	They're taking the girl away. To pay off a debt, maybe? What shall we do?
+fda14aa3	Help Her/Leave Her
+34f0e131	Let's not poke our noses into other people's troubles.
+80ddbec5	Wait a moment!
+d0164877	What?
+2652e145	If you get in our way, we'll get rid of you!
+534ab3d6	Oh no, you've cut them down...
+b5a6d255	Did we do something wrong?
+65f6f4c2	What shall I do...? If we don't offer up a sacrifice, this city will be destroyed.
+404f082a	...
+b9a64723	If I say that unknown visitors carried her off...
+c938337d	Oh! That's it! Rather than have her killed, I will give my daughter to you!
+9e8ffa63	Your daughter, to the Admiral?
+c2081756	Listen, whatever happens, never leave these people's side.
+80cf48ff	Yes...
+e9337b5c	Hey! Don't just decide things on your own!
+397f87d4	Please take good care of my daughter.
+3d5acd35	Oh, for... What shall we do? Do we take her with us?
+ee8d31ad	No. It's a dangerous voyage, with nobody but men aboard.
+119196b8	I see...
+7eb65c19	Oh, what on earth shall I do!
+a5198669	Shall we make her our interpreter?
+3d59f3ae	As things are, we can only submit to the Aztecs...
+cd28c164	What are you saying! Hundreds of us will be sacrificed!
+6bd7e2cc	...That sounds like a dangerous conversation.
+724124fe	If we resist any longer, we'll only be wiped out!
+e7eb39ca	I'll fight to the end! I'll die defending the pride of Tlaxcala!!
+0cac43ff	<Men> That's right, that's right!!
+93d0e1b0	If we surrender, the women and children will live! If we lose, they'll kill us all!
+c84ac9d4	Hm! Who's there!
+83383117	I think they've noticed us.
+78587dcf	!!
+b06e74a2	Wh-what is this.........
+4f70a7de	...The white men...
+9e4ddaaf	<Men> It's Quetzal! Our god has returned!!
+ab492534	The prophecy was true!!
+9ccae111	What, what??
+056d6fcc	Great Quetzalcoatl! Please protect our tribe!
+792d3ef0	Let us strike down Moctezuma, the cruel king of the Aztecs!
+12f048ac	...Hm, this city seems to be at war with a country called the Aztec Kingdom.
+a2c7ac45	What's more, they seem to think the Admiral is a god.
+88c59921	We will do as you command! Please lead us!
+b68ccea3	Heaven's punishment on the hated Aztecs! A night of nightmares on Tenochtitlan!
+23a14284	<Men> Yeaaah!
+102fd85d	They're getting all worked up on their own...
+fbde46da	What shall we do, Admiral? Do we attack the Aztecs?
+fe8d6567	The god is on our side after all!
+87897d1e	Send word to our comrades in Mitla and Tlapa!
+3a22076d	What! You tell us to die!
+060ad1b7	<Men> ...
+c51c22be	...The god is telling us to deal with this by our own strength.
+601cac43	B-but...
+06820b78	Quetzal. Please forgive our rudeness. Everyone, go home.
+a3ee155d	...That leaves a bad taste in the mouth.
+0382a087	Perhaps it was for the best...
+fac9dc2a	And so, within a few days, the forces opposed to the Aztec Kingdom gathered at its capital, Tenochtitlan...
+90a8121c	This has turned into something big. Now there's no going back until we've beaten the Aztecs.
+f4ed2110	Oh, God, please guide us! ...Huh? Where have I heard that before...?
+233df527	Attacking Tenochtitlan.
+dbc00758	Forward!
+7ac2ff2b	Kill all the Mexica!
+3ad19c57	Ngh, a god cannot lose...
+8dc8549b	This is bad. They'll blame you for the defeat, Admiral.
+4b97df3e	There's no telling what they'll do to us. Let's clear out.
+3f9b8c4d	We did it! Victory is ours!
+6d75fe51	What are you going to do with Us!
+acbf84e6	Now I'll avenge our brothers who were sacrificed!!
+2dc78da6	Ah, s-stop, gwaaaah!!
+d69d174a	Small countries that had long been crushed by a mighty power, and unknown visitors from beyond the sea...
+27305541	Tenochtitlan, the capital on the lake, was suddenly attacked by an allied army of peoples from different cultures.
+50d1ff9d	The kingdom of the Aztecs, which had held sway over the Mexican plateau for two centuries, was conquered in a single night.
+f43a2f37	The Aztec Kingdom has fallen.
+33ff96e4	There's a kind of tension in the air here.
+0ccbc964	I've never seen clothes like that before. Seize them and take them to His Highness, the Emperor's brother!
+d5061353	Uh-oh, what shall we do?
+31a36585	Flee/Fight
+9e70cb99	Ah, hey! Wait!
+aeb5f028	You dare resist! Intruders! Call the soldiers!
+3e81fd7f	Let's show them what we can do.
+e1fca4b7	You are strong...
+91ce311a	W-wait, before you kill me, will you hear what I have to say?
+00467bc0	H-hey, wait, wa... Gwuh!
+7348c0bf	You could even defeat my brother, the Inca (the Emperor)!
+9c038c77	If you are willing, use my army.
+bbdca39d	If Cuzco falls, I will give you all of the empire.
+8318c5cd	Before I die, I want to see him foam at the mouth, just once.
+b5c5a145	Please, will you not lend me your strength?
+0dfbb45c	I see... Then my great plan, too, ends here.
+2835d406	I am grateful! I place my whole army under your command.
+bf8e1b80	Is it wise to agree to this so easily? There's no turning back now.
+3453eb2c	Atahualpa! Come, fight me!
+14b2b6af	There's no need to poke our noses any deeper into other people's quarrels. Let's clear out.
+1b8cb7b1	Grr, so the prophecy was true after all...
+b2b4ee8a	We admit defeat, and give you everything We own.
+c79ec356	This is the legend that is told whenever the throne of the Incas is passed on... Listen.
+c77765ec	Long, long ago, the sun and the moon shone red, and then they shone blue. After that came thunder, and the rain poured down in torrents.
+58659c4f	They say all the people died except Uas and his wife, and the children of those two filled the world again...
+3cddc680	Is that all you have to say?
+35984584	Y-you!! Grrrr...
+9ef3a385	Fuhahaha, what a wretched sight! I will finish you off myself. Die!
+3de4a02a	You sold your soul to foreigners... Gwaaaah!!
+7667468c	The Inca Empire has fallen.
+d9633451	There is a book lying on the counter.
+d8b839dd	Whoa, hold on a second, pal.
+2605c405	This book here is mine. And so is this seat... Sorry.
+07724641	Hm? What is it?
+e0bf1ff0	...Ah, so you're interested in this book?
+855fea27	Heh, thought so... See you, sailor.
+36ea8063	The man walked quickly out.
+5fd34c6b	This is an amazing book!
+0c5d6b7d	Oh, I haven't introduced myself. I'm a playboy from London, Jo............ People call me "Dandy".
+066c4d2d	This is an amazing book! It's the chat-up lines they use around Tunis, matured over many years and put together in one volume.
+407a4d74	Even a sailor like you, who doesn't wash for weeks on end, if only he has this book!
+7b19d0e4	It's a miracle that turns even that stink of yours into perfume!
+7f11bb66	What's more... What's more!
+320d0222	I, Jo... Dandy, know every line in this book by heart! ...You see what that means?
+9157b145	It means I don't need this wonderful book anymore! In other words, I might just be willing to sell it to you.
+5f4c7f08	Well? Won't you buy this wonderful book? I've been waiting all this time for a handsome fellow like you to turn up.
+9aa86369	100 gold coins will do. Won't you buy this book?
+eb9e5416	What? You don't even have 100 measly gold coins?
+bd782c9a	Heh, that's too bad... See you, sailor.
+fb0d4abf	Hm! Right, that's all of it!
+58d81015	Oh, yes, the lines in there are the ones they use in Tunis, so you'd better not use them in Tunis.
+0bcd009e	And they're for the finishing blow, so to speak. So save them for when you propose and mean it for life.
+8ab74a59	See you!
+cdc2091d	The man was walking quickly out, but he turned around.
+3085449c	If you can't find any words in that book that speak to your soul, try going to Marseille.
+16f468bb	I think you'll find some fancy French lines there. Not that I like them.
+0c25790b	Oh, are you interested in this book?
+33d34d06	This book tells you the most useful thing in life.
+8a5863cc	Do you know what matters most to a human being? Yes, it goes without saying: love.
+1a3ff6d4	To live together with the one you love must be the greatest happiness in life. Don't you agree?
+313d4f5b	Ah, I thought you were different from those other barbaric sailors, but it seems I was mistaken. Excuse me.
+69a1e258	The man bowed and left the tavern.
+6f9aa89d	Ah, but to capture their hearts is no easy thing. A maiden's heart is like a steep mountain swept by ice and snow.
+a82f0dfe	But listen, this is the important part. A stylish chat-up line melts such a stubborn heart with astonishing ease.
+29b98502	This book is filled with stylish chat-up lines from Marseille, worth more than a bouquet of a million roses.
+94f6ccc3	Use them when you propose, and you will win the greatest happiness. You could call it the most useful book in life.
+6d79000a	They can't be compared with the crude, plain lines they use in places like Tunis.
+51a76bf1	I am a married man now, and I no longer need this book. I would never part with it to someone without taste, but you are worthy of it.
+8b89cde7	I could give it to you, but that would make it seem cheap, so I'll sell it to you for 200 gold coins. Will you buy it?
+01f19d6d	What a pity. Then let me drink to the love you are going to lose...
+c15e2613	The man emptied his glass and left the tavern.
+011713dc	What, you don't have the money? Let me give you a word of advice.
+7fe7b06c	That is the one thing you must never say in front of a woman...
+d3cb64f0	The man left the tavern, shaking his head.
+dcb90c45	You handed over 200 gold coins.
+f5a5cef6	I knew you were someone who understands the value of things.
+133498c4	One last piece of advice. I once got drunk and showed this book to people, so you had better not use it here in Marseille.
+ea57f755	Well then, here's to the dazzling light of love, which forever leads our hearts astray. Cheers.
+7baaebc6	Hey, you. You're quite a good-lookin' fella.
+4f317f73	But you've got a ways to go. You'll need a bit more experience to get to my level.
+9ebadd60	But I've got a tip for ya. Hear this, and from tomorrow the women'll be all over ya... Oops, I'm outta liquor.
+5da48e41	Sorry, but could ya buy me a drink?
+8c83c2e6	You bought him a brandy.
+392f5a09	Oh, thanks... Now, where was I? Oh yeah, how to be a hit with women.
+d6990a69	Well, I used to be a huge hit with 'em. There ain't a woman in Rome who doesn't know me.
+51d7cbbc	My lines made every woman drunk with love.
+86496d6b	From mornin' till night, there was never a moment without women around me.
+e445b15c	Even I got fed up with it. Women are best when ya see 'em once in a while. They get on your nerves if they're always there.
+09c686fc	These days liquor's my only sweetheart. It never nags me about anythin'.
+fea621ed	But I'm an artist of courtship, and it'd be a waste if my skills were lost. That's why I wrote this book.
+233b2032	All of my tricks are in here. With this, there'll be no stoppin' ya.
+f13edfd2	Pay off my tab at this tavern, and I'll give ya this for free. Well? Good deal, ain't it?
+a9fa05e8	This man owes me 250 gold coins. You'll pay it for him?
+106acfea	Huh? Ya can't pay?
+a00a66f6	Thanks. This is yours now.
+a9ecf270	Unless ya want women hangin' on ya day and night till ya can't stand 'em, keep it as your trump card for when ya propose.
+4c2cf411	And the women in Rome all know my tricks, so ya better not use it here.
+2ea02b99	If ya wanna win a woman in Rome, look for the tricks of some place far away, like Marseille or Venice.
+2ca08e25	See ya. So long.
+dc665afa	The man staggered out on unsteady legs.
+72e73ee9	What a tightwad. You'll never be a hit with women like that.
+ba63f016	I bet ya were born stingy.
+9cc0a326	Barkeep, the bill. Sorry, but put it on my tab.
+d5962189	Again? You've run up quite a bill already.
+76369e32	Hey, you want this book, don't you? No need to hide it, I can tell.
+7abfbcff	After all, it's an amazing book. It has all the chat-up lines they use here in Venice.
+c81eae83	It's every man's dream. You could even call it the secret art of the Mediterranean.
+5ffa60f5	I know very well that you want it. If you insist, I might give it to you. But...
+32a21366	I'm bored right now. Won't you play a little game with me? Then I'll give you the book.
+f68fc01f	It's a simple game. Will the next customer be a man or a woman, how many gold coins will fit in a glass of liquor... Just a harmless test of luck.
+fa5869ce	If you win three times, I'll give you the book.
+a75b8bc1	Oh, and a game's no fun without a stake, so you'll pay me 100 gold coins each time you lose.
+6fd874de	Will you play?
+bdd34fc3	Huh? You don't have any money? You're out of luck.
+ecb0484b	Women don't go near a man with no luck and no money. Haha, sorry.
+f8255e4c	The man went out, looking bored.
+89079af9	Oh, come on, you're no fun.
+c120be84	All right, let's play.
+995d9e63	Lucky me! I win! I'll be taking your gold coins.
+87bdd445	You lost 100 gold coins.
+d7e84789	I'll give you another chance.
+d6d22a2c	You win that one. You were lucky.
+4a4d14bc	Now then, let's use our heads a bit this time. Once more.
+5f9a85df	You're pretty good. All right, this is the last round.
+55503200	The man put his arm on the table.
+8bac7915	Phew, you win.
+fd65c00b	That was a good way to kill some time. Well, this book is yours.
+fca5ad58	It is the secret art of the Mediterranean, after all. Don't use it for anything but that one big proposal.
+edfd8f28	Oh, and Casablanca, Rome, Athens... They say there are other secret arts like it all around the Mediterranean. It's only a rumor, though.
+961b9292	The man strolled out.
+6517c1c7	Are you interested in this book?
+2e12f5be	I see. Then please excuse me.
+37e7e2b9	The man shrugged his shoulders and went out.
+40b89b9e	This is a historic city whose name has been known since ancient times. All kinds of memories sleep here.
+ab4d3581	This book, too, is one of those memories.
+a90580a8	Love is the basic principle that moves human beings. The gods of myth, the ancient philosophers, and many others have left us words about it.
+6e905d0f	This scholarly work unearths those words and brings them together.
+63fabebc	But people do not try to understand how wonderful this book is. They call it a musty relic of the past.
+6e1d7ad7	They are wrong. The truth does not change with the times. What this book says is still useful in our own day.
+c756aaab	Don't you think so, too?
+f4c179e9	So sailors really are nothing but a dull, uneducated lot...
+f1528558	Oh, I knew you were different from those other sailors. You are a person of wisdom.
+93a69335	I will let you have this book. Please do not hold back. I want someone like you to own it.
+817cfc4a	Of course it is the fruit of my many years of study, so I cannot let it go for nothing, but I'll make it half price, 300 gold coins. Will you buy it?
+205327d8	I see. I thought you were someone with a slightly broader view of things... What a pity.
+92331fcb	You don't have enough money? Oh, that won't do.
+9c95abbf	You are just the person I took you for.
+113012cc	I am sure you understand, but this is not something to be used lightly. As befits its value, use it only when it really counts.
+82cd3cd9	If you are interested in this kind of study, you might go to Alexandria. That city has a long history, too.
+a524b398	Prices may be high there, so you had better take plenty of money.
+bb1e6105	The man quietly went out.
+dc07d101	Got a moment? You look like quite a gambler to me.
+9520139b	How about a big game with me? A really big one, for 2,000 gold coins.
+ba72fa76	But if you win, I'll give you something worth even more. This book.
+03a8e2cd	It's a collection of the chat-up lines they use here in Alexandria.
+3fca3f81	Money, you can get that if you just put in a little honest work. But a good woman, that's another story.
+37e2be53	No matter how hard you try, or how many thousands of gold coins you pile up, there's no guarantee you'll get her.
+41c4faee	But what do you know? With this, you can have any woman you want. Honestly, it's worth 5,000 gold coins.
+a0eb9756	Well, the women around here know the tricks, so you can't use it on them. Even so, it's worth a good 3,000 gold coins.
+beec799b	The game's not poker. It's whether or not you can solve my puzzle. Well, will you play?
+0de7c4f3	Hah, getting cold feet over 2,000 measly gold coins! What a coward! You disappoint me.
+b53c7ea2	All right, let's play. Can you solve this one?
+0f1718fd	Sorry, I'll be taking your money.
+b0b13651	You lost 2,000 gold coins.
+af9b9614	See you. So long.
+c957f2c9	The man went out, taking his time.
+e1070793	I never thought you'd solve it... Oh well, a promise is a promise. Here, take it.
+1930b284	Listen, don't go showing off what's in it all over the place. It loses its value once people know the tricks. Save it for when you really need it.
+6b5af8ad	I hear there's another book like this in Istanbul, so maybe I'll go and get that one... But they say the fellow who has it is awfully quick to pick a fight.
+942edc3e	The man strode smartly out of the tavern.
+af789812	You there, do you want this book?
+16571c58	I am sure you know it, but this book is rather valuable. Do not think you can get it so easily.
+674063cd	You will have to undergo a trial that puts your life at stake. Do you accept?
+92a5820e	I have no use for a coward like you!
+1bd96c03	The man turned on his heel and went out.
+c61bae82	Then fight me, one on one!
+1a04fdb7	Hmm, you are good.
+723c9ba1	Kill Him/Let Him Go/Strip Him Bare
+2919de5d	Wh-what are you... Gwaaah!
+37d695f6	You picked up the book on the counter. When you open it, you find the chat-up lines used around Istanbul.
+6018f464	Wait, I have not yet decided to give you this boo... Waaah!
+c5ff15d5	You tore the book from the man's arms. When you open it, you find the chat-up lines used around Istanbul.
+73d26acf	You vile man! You will pay for this!
+b3af71ec	The man ran out, shouting.
+83e5019d	You fight with dignity, and your heart is pure, for you do not grow haughty in victory. A man like you deserves this book.
+206fcecc	Whatever life brings, the way will open if you face it fair and square. It is no different when you seek a partner for life.
+4098de1c	But do not forget: a trump card is worth something only if it is played last. Use this book, too, only when the moment has truly come.
+d9015d66	If you aim for even greater heights, you may find them in Syracuse, in summer.
+9df27102	Whew, it's hot today. On a day like this, the best thing is to knock off early and have a drink.
+f22c7041	But they say that down south it's snowing when it's midsummer here. Can that be true?
+fbf7959a	Oh, that's not something I need to tell a sailor.
+d340277a	By the way, sailor, are you interested in this book?
+f1b80dcb	Never mind, then. Sorry to have bothered you.
+62f3b365	The man gave a fresh smile and left.
+b00e0d71	This book is a collection of the passionate proposals they use around here.
+71a6c684	Girls melt when they hear burning words of love like they've never heard before. Especially on a summer day, when the sun is strong.
+4ca52a92	They're too common to work around here, but they might be just the thing for a sailor who gets around.
+f3073fc8	Let's see, if you want it, sailor, I guess I could sell it to you.
+5cbee3c8	The price of this book is 500 gold coins. Will you buy it?
+70531d08	Huh? You don't have the money? Well, it can't be helped. Sorry to have bothered you.
+b4c3a85e	You handed over 500 gold coins.
+dd7d0a04	Listen, sailor. Don't go wasting your passion here, there and everywhere. A real man sticks to his one true love.

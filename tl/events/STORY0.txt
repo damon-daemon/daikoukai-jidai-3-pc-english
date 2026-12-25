@@ -1,0 +1,186 @@
+# STORY0.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+bdf83a7f	You're Ramon, right? His Excellency wants to see you. You're coming with me to the "Mansion". Oh no, you're not getting away!
+df3e3506	Hey, this isn't the place. Come on, hurry up.
+2c8cc053	The "Mansion" is the building with the green roof in the north of the city.
+22368fdd	Welcome back, Rocco. His Excellency is waiting for you.
+eb1fabfe	You must be Ramon. I am Fabrice de Ferrero. Forgive me for summoning you so suddenly.
+93ac3ea9	I hope Rocco wasn't rude to you. He is a rather rough fellow, so please forgive him.
+e51f8f72	Give me a break, sir. I haven't done anything wrong!
+7f477b77	Well, never mind. Now then, Ramon. Your father was a fine navigator who worked for the Ferrero family.
+bd7c3fd5	At present, the Silk Road is blocked by the Muslims. Because of this, no Indian spices reach Portugal.
+1e321457	No one has succeeded yet, but it should be possible to cross the sea to India and buy the spices there directly.
+f2250c00	What do you say, Ramon? Will you carry on your father's work and go to India? If you become a navigator, I promise you my support. What will you do?
+d17e12e2	Good, I expect great things of you. Find us a route to India, by all means. To begin with, let me give you 10,000 gold coins.
+c6d79288	You received 10,000 gold coins!
+66ea34bb	There is no need to worry. I am not telling you to go to India right away. Won't you reconsider?
+ffe5261d	And one more thing. Rocco!
+5c65a35b	Yes, sir. What is it?
+379d2c92	From now on, you will follow Ramon and assist him.
+4bb3cb38	Ramon, Rocco is a bit rough, but there is no doubting his skill. Let him teach you what a sailor needs to know. I'm counting on you, Rocco.
+56714005	Understood. Leave it to me.
+917815fb	Then let your adventure begin at once. For now, go to the "Library" and look for clues to an adventure. The "Library" is the building with the round roof near this "Mansion".
+5e05d19f	Sorry about before. From now on, I'll be calling you "Admiral"!
+aee5961e	Now then, the "route to India". I've only heard rumors, but it's sure to be a hard voyage... We can't do it right away, so let's look for an adventure closer to home first.
+856b37d1	Come to think of it, Admiral, have you ever heard of the "Carnac Stones"? His Excellency was talking about them once.
+ef8a93a0	Why don't we start by looking for clues about the "Carnac Stones"?
+fe8b392f	Once we find a hint for an adventure, let's go back to the "Mansion" and make a presentation to His Excellency. If it goes well, he'll lend us the money and the ships we need.
+2b8d3bb3	This is where King Joao lives, who rules the country. He's the King, after all, so they won't let us in until your fame goes up.
+97cf3eaf	The Church can be your sponsor too. Being the Church, though, they don't seem to care at all for things without any religious value...
+37b10e13	This is the shipyard. You can have ships refitted or buy new ones here. Ships are expensive, though, so you'll have to earn quite a bit first. Until then, let's make do with ships borrowed from sponsors.
+b128c0e7	Admiral, if you ever buy a ship, be sure to have it "refitted". A refitted ship and an ordinary one are worlds apart!
+0ae03afa	This is where trade goods are bought and sold. Every city has its own specialties, so if you read the market and trade well, you can make a tidy profit.
+134a2bac	They buy and sell items useful for adventures here. A sextant tells you your latitude and longitude. A compass is needed when you let your navigator steer automatically. Both are a great help at sea, so you should buy them early.
+4d0143b7	And as you can see, they sell weapons here too. You use them in a "Duel". A Rapier and Leather Armor are the least an adventurer should carry.
+93f00a46	Oh, do you like a drink, Admiral? This is the tavern, where seafarers gather. You can pick up information and hire crew here.
+f52845de	Flirting with the tavern girls is second nature to a sailor, but you'd better not lose your head over them.
+dd42c1d3	This is the only inn in the city. Here you can recover from the "fatigue" of a voyage.
+b51dbc16	Stay at the inn once in a while and give your tired body a rest.
+d5881c21	Here you can learn the skills you need for your adventures. There's a limit to how much you can learn, though, so you'll regret it if you train without a purpose.
+a6783019	Oh, this is your house, isn't it, Admiral? You can store money and items at home.
+04fdc34e	This big building is a trading house. Exploration is all the rage now, so the merchants will put up money for your adventures too.
+df6585b2	Of course, they won't even see you unless you have some fame.
+43a811a1	This is a scholar's residence. Nobles with time on their hands and famous scholars are hungry for knowledge, so if you can persuade them, they'll become your sponsors.
+6d848d5c	You need a fair amount of fame to meet them, though.
+db456794	This is His Excellency's mansion. He trusts you, Admiral, so do your best.
+bee15131	What, His Excellency is out? Admiral, let's come back a little later.
+8807f663	Admiral, let's look for the "Carnac Stones"! I'm sure His Excellency would be glad to support us...
+7fcbd811	This is the library. It may seem a stuffy place, but this is where you find the hints that lead to adventures. Present them well to a sponsor and get his support!
+4a3ed3f8	This is the port, where our adventures begin. Load the ships with plenty of food, water and sailors.
+b9e04c9e	Of course, we can't put to sea without a ship.
+f5cdc214	They'll also tell you where the nearby cities are, so I expect we'll drop in here often during our adventures.
+5f67559f	From here you can leave the city and go exploring on land.
+9d85c1ed	You can't form an expedition unless you have a fleet under your command, Admiral.
+6ed4339f	The adventure can only begin once this goes well. Before you make your presentation, there are a few things you should remember.
+a67ab5d7	His Excellency and all the other sponsors have their own tastes in adventures. Say you've found a splendid hint, Admiral, and you present it.
+e0c2b6e2	But if it isn't to their taste, they'll give you less money, or in the worst case, turn you down.
+851510f0	So pay close attention to their tastes.
+b49e58c2	And when a sponsor agrees to support you, but you're not happy with the money or the time limit, you can "Negotiate" to get more of either.
+0db71886	But if the negotiation fails, the support is off. What's more, the sponsor will be angry and refuse to see you for a while.
+bb9db24e	Think carefully before you "Negotiate". Now then, let's make our presentation.
+93c79d29	Admiral, let's gather information at the "Tavern" in the center of the city!
+2da38479	You suspicious rogues! This is no place for the likes of you!
+5f5c6eb5	Admiral, let's rest at the inn or at your house, and then go and see His Excellency again.
+53e4f6c3	By then he'll have forgiven us.
+4029ecf9	The barkeep meets all kinds of people, so he knows all sorts of things. Let's ask him.
+bd1fa9fc	Let me teach you the basics of exploring. An expedition uses up money, so always keep an eye on how much you have. You can right-click anywhere to make camp.
+3cd750cf	And if you make camp near your anchored fleet, you can "Board" your ships again. Is that all clear?
+95f3927f	Then let me teach you the basics of sailing. Ships are affected by wind and current. The effect is small in coastal waters, but large out on the open sea.
+d1d54114	In coastal waters the crew feels at ease and sailing is safe, but on the open sea they grow uneasy. That affects how tired they get.
+08bbcb52	Pirates run wild in coastal waters. An ordinary ship stands no chance against them, so you'd better make your ships stronger.
+1d17a942	Right-click when you want to drop anchor. If you anchor near the coast, you can take on water and food or go ashore.
+4611799a	No wonder His Excellency has such faith in you. We made it in time!
+4e0c3a07	This is bad. We're already past the time limit. I wonder if His Excellency will forgive us...
+362af81b	They say there are crooked seafarers these days who grease the Inspector's palm and hand their sponsor some shady fake bought at a city market. You'd better not do anything like that.
+798bd823	Master Fabrice de Ferrero was looking for you.
+70a44a32	Master Ramon, His Excellency is waiting for you. This way, please.
+88051af9	Ah, Ramon! In fact, there is something I would like to ask of you.
+cfd64aed	Would you go to Madeira and buy about 50 barrels of sugar for me?
+0fc1877c	You see, an urgent deal has come up, and all of our merchant fleets are away at sea.
+da6f46b3	I ought to go myself, but Leon... that is, my son has come down with a fever, and I want to stay by his side. Go ahead and laugh.
+8436157c	I am sorry to ask such a thing of you, but will you do it?
+e1e465ea	Ah, I'm most grateful! Here are 2,000 gold coins in advance.
+7150b530	You received 2,000 gold coins!
+251cd5de	I see... I'm sorry to have called you here for nothing.
+8ea54b7b	Friendship has gone down!
+ec30a9a8	Just be back within 4 months. By the way, do you know where Madeira is?
+b57a9746	Good. Then I'm counting on you.
+25eeaee0	It is a small island southwest of Lisbon. I'm counting on you.
+5866d73c	Ah, Ramon. His Excellency has been waiting for you most impatiently.
+fd688970	Well done... is what I would like to say, but you are already past the time limit.
+a0135081	Well, late is late, and there is nothing to be done about it. I will buy the sugar.
+481856e8	You sold all of the Madeira sugar.
+ba9b2576	But there are many people out there who are strict about time limits. You should be careful from now on.
+01a499a1	Welcome back. His Excellency is waiting for you.
+ffb7465e	Ah, you've bought it for me! Thank you for going to all that trouble.
+1d10fb1a	Now, please accept your reward.
+c9539631	You received another 2,000 gold coins!
+d96b8fa6	Friendship has gone up!
+17b56182	You are just the man I thought you were. I'm sure your father is happy too, up in heaven. Keep up the good work.
+36a91049	By the way, have you learned anything about the route to India?
+f9c9ada5	We are only minor nobility. I doubt our family can give enough support to an adventure on such a scale.
+267cd9f9	Find a sponsor who can lend you his strength. All right?
+46bec361	Ramon, the time limit has already passed. It's a pity, but please forget about the sugar.
+3634b6d6	Now, don't be discouraged. Your father had his failures too in the beginning. I look forward to seeing what you can do.
+45693bdc	50 barrels of Madeira sugar. Please get them as quickly as you can.
+658a39ab	Admiral, they say the southern tip of Africa has been discovered. That means the way to India lies open!
+931d20a0	Admiral, they say the route to India has finally been found. I wish we could have been the ones to find it...
+12485fbe	Admiral, that "Route to India" we saw in the library... Could it be the clue to "India" that your father found?
+3c1e1feb	Let's go to "India"! Let's finish what your father had to leave undone!
+119f8343	You're Ramon, aren't you? The Lisbon guild is looking for you.
+8df4c8c5	Ah, there you are. We've had terrible news. Hey, come out here!
+7be5876f	The butler of the Ferrero family appeared from the back of the guild.
+348d2d38	Oh, Ramon. Please help us... Ohh...
+a345203d	You're as white as a sheet... What on earth has happened?
+a3a3638b	H-His Excellency's ship... It was attacked by someone...
+fc0f7f8b	What?!
+d99ddd24	It's all over. Ohh...
+013709b7	Hey, pull yourself together! I'll explain the rest, so go and rest for a while.
+fddc1f44	What does this mean? Is His Excellency safe?
+6846ca5d	Now stay calm and listen. Your benefactor, Fabrice de Ferrero, was on his way to India at the head of a fleet.
+16eb48c9	On the way he was attacked by an Islamic fleet. His ships were all but destroyed, and he was forced to turn back.
+9b72630a	What happened after that isn't clear. Rumor has it that he made it as far as the coast of West Africa, but ran into a storm there and could go no farther.
+f97871f6	B-But why would His Excellency go to India himself?
+a7ba60f1	Master Ferrero was desperate to restore his family's fallen fortunes.
+c77dfd37	Young people like you and his son Leon were setting out to sea as adventurers, and he could do so little to help. He always cursed himself for that.
+2ee9b144	I suppose that's why he got into the India trade, where a single voyage can bring in a vast fortune.
+d7e8bd8b	Sailing to India was also his dream. Maybe that's the very reason he took on such a dangerous voyage himself.
+7176d026	R-Ramon! I beg you, please find His Excellency!
+a9d3278d	...I'm sorry to say it, but Master Ferrero is most likely already...
+fdecc156	Oh! Then poor young Master Leon...!
+98fed6f1	Speaking of him, where is young Master Leon?
+390f30dc	The truth is, as soon as he heard the news, he put to sea in a caravel...
+4ead30e9	But where to? Y-You don't mean...!
+313ddff6	Hey! Don't tell me he's gone to take revenge on an Islamic fleet with a single ship? That's sheer madness!
+1ea2c5a0	Ohh! If young Master Leon should lose his life as well, that will be the end of the Ferrero family!
+9453a564	Get after him, quick! We'll arrange the ships and the navigators!
+2b5139a0	That will take too long. Ramon, I beg you! Please, the young master, save the young master...
+ec140b5f	...You're the only one we can turn to now. I owe Master Ferrero more than I can say, just like you. I'm asking you too: protect his only son!
+5db7ba21	How can you be so heartless? Please, I beg you!
+f1a38926	I'll ask you once more. You'll do it, won't you?
+7700afc5	You fiend! You're a fiend!
+25ec2b8d	I see... Looks like I was wrong about you.
+01dbcc4c	I've no use for cowards. Get out of here!
+8ed23dda	Thank you! Take this and fit yourself out properly.
+d95aedd4	You received 50,000 gold coins!
+5f87774d	We're counting on you!
+a79af812	What were you doing?! Young Leon has come back badly wounded!
+b44948b3	Looks like this was too much for you. Give back the advance and go home!
+99e6f1aa	You returned 50,000 gold coins.
+eb5b9bc8	Please hurry. There isn't much time.
+722c0449	Have you seen the young master of the Ferrero family?
+82b70c5c	Yeah, he had a grim look on his face. He heard a rumor that there were survivors of the Ferrero fleet at Cape Verde, and headed for West Africa.
+ae757d10	He took the survivors of the wrecked fleet and headed for East Africa. Zanzibar, I think he said.
+b43693fd	Huh? The city gate is shut. Nothing we can do about it. Let's give up.
+b39e0085	A-Admiral! That's... an Islamic fleet!
+e2079d28	Men! Crush those foolish Portuguese dogs!
+ce347997	Not so fast! You killed my father, and now you'll pay for it!
+f5e6144a	I-It's the young master's ship! Oh no, please don't do anything reckless!
+99cc61ad	What? Ramon! What are you doing here?!
+9629fe11	We'll explain later. Leave this to us!
+f53288ee	Stay out of this! I'll avenge my father with my own hands!
+8241d7ac	Fire!!
+757e6378	Aaaargh!!
+a7c948c6	Young master!! How dare you do that to young Master Leon!
+7623f2b9	A-Admiral! There are enemy reinforcements behind us too!
+9ef32068	Young master, are you all right?
+3e812772	Ugh... The Islamic fleet...
+ecf3f3dc	We beat them. It's all over now.
+c6dc59e9	...I see. After all my big talk, I ended up being saved by Ramon...
+5ee4c59d	......
+5dbfb2bc	I've learned just how inexperienced I am. I think losing my father made me lose my head.
+f4517089	I swear I'll carry on my father's work, just as Ramon has done, and become a true navigator.
+30cfb0a2	Young master...
+e28436f8	Thank you for everything. I'm sorry for all the trouble I've caused.
+ec3e20b7	Don't mention it. Come on, let's go home to Lisbon.
+af45151b	I'm all right now. I'll go home by myself. That's what I feel like doing.
+47ec1863	Is that so? I'm worried about you.
+a320f2fd	Don't treat me like a child. With my father gone, I am the head of the Ferrero family. No house, no fortune. I'll start over with a single ship.
+2079fc97	...All right. Then have a safe trip home.
+5feb7968	Yes, and you too. Let's meet again when I've become a true navigator!
+b32f53e6	Oh, you're back! Is young Leon safe?
+fc8851e2	I knew it was right to ask you!
+48dfa177	All right! It isn't much, but this is your reward from me. You'll take it, won't you?
+67fedb6d	Might went up by 2!
+605ad556	Please give that to Leon.
+499302c2	...You're just the man I thought you were. All right, I'll do as you say.
+f4eea1c3	Charm went up by 2!

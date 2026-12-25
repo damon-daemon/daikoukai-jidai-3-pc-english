@@ -1,0 +1,24 @@
+# EEX.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+4ce02c11	Someone at the Trading Post in La Coruna was looking for you. Have you met yet?
+0d7c829e	You see, the King is holding a great ball next year to celebrate the founding of Spain.
+b3f01760	But nobles all over the country are having new gowns and suits made, and we are running out of silk cloth.
+fb8e4661	Silk from Florence came into fashion this year, and there is hardly any of it to be had.
+bb8d132c	50 barrels of silk cloth from Florence. Could you get them for us within half a year?
+7c9b146f	Here are 10,000 gold coins in advance. We are counting on you.
+09ded4fd	50 barrels of silk cloth from Florence, as quickly as you can, please.
+03b38ca2	Then I will buy all of it at the list price.
+b8af3798	You sold all your silk cloth from Florence.
+2f5622da	Have you heard of the pirates of Algiers?
+6aa06995	They're a fleet of infidels who ravage the Mediterranean with the help of the Turks.
+2ba9009e	The merchant fleets are taking heavy losses, and it's ruining our trade.
+b5822eef	They strike out of nowhere and vanish again, so even the invincible Spanish navy is at its wits' end.
+d56ef597	The chief of these damned pirates is Redbeard, Barbarossa Hayreddin.
+4b8f5cf4	A hundred battles, a hundred victories. They say he has no equal at sea.
+8faf0b35	Ha ha ha, no, no. I'm not asking you to beat Redbeard.
+89821544	Nobody stands a chance against him.
+b31258de	The Turkish emperor is going to make him Sultan of Algiers, a sort of governor.
+b4f45949	A pirate, a sultan? Hah, don't make me laugh! Well, never mind that.
+f2bbd398	With him away, Algiers will be poorly defended.
+434c09bc	It's our chance to strike back at those pirates.
+07a8c3bd	Here's the plan. You slip into Algiers beforehand.
+56dd970f	Then a decoy fleet of mercenaries, made up to look like merchant ships, comes sailing by.

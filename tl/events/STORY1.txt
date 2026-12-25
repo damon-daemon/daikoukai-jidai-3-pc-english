@@ -1,13 +1,191 @@
 # STORY1.CDS: hash of the Japanese text<TAB>English (tools/events.py)
-bd41d32a	You are Master Emilio, I presume. I have been sent by Commander Francisco de Eranzo.
+bd41d32a	You are Master Emilio, I presume. I have been sent by Commander Francisco de Erantzo.
 74946e92	Your father, Master Pedro, was a dear friend of His Excellency. The news of Master Pedro's gallant death in battle has grieved him deeply.
 4b2b2175	His Excellency has ordered me to bring you to his residence.
 3520aa34	If it is not inconvenient, Master Emilio, I would ask you to come with me to His Excellency's "Mansion".
 a4a92189	Commander Francisco is waiting for you. Let us hurry.
 9ce42788	The "Mansion" is the building with the green roof in the north of the city.
 9b7f18b5	This is His Excellency's residence. Please allow me to show you in.
-c9dca682	Ah, young Emilio! I'm glad you came. I am Francisco de Eranzo, a close friend of your late father.
+c9dca682	Ah, young Emilio! I'm glad you came. I am Francisco de Erantzo, a close friend of your late father.
 02b7048c	I often played with you when you were little. Do you remember?
 bb04f01e	Now then, there is a reason I called you here today. Before your father left to fight the infidels, he asked something of me:
 8b6e5953	"If anything should happen to me, will you be my son's guardian?"
 faad5628	To begin with, let me give you 10,000 gold coins. You will accept them, won't you?
+8d2e67d2	There is no need to hold back. Money is never a burden to have. Just take it and say no more.
+6e633639	I see. If you insist, then so be it.
+fea597cb	I will also give you a veteran sailor. You there, call Juan!
+b2c5cc8e	As you wish.
+9f153dec	You called for me, sir?
+2fa24a44	Yes. Juan, from now on you will follow Emilio here and assist him.
+51b5e07c	Yes, sir. As you command.
+4f7e956c	Emilio, from now on you should live as an adventurer.
+8155c5bf	Our Spain supports many adventurers in order to compete with Portugal. If you set out on adventures, I promise you still more support.
+7e82e269	You can find a goal for your adventures at the library next to my house. I often went there myself when I was young.
+2a5889dc	By the way, do you know "Mont-Saint-Michel"? It is a chapel built by a saint who received a revelation from the Archangel Michael.
+a83ec8cc	As a Christian, I would love to visit "Mont-Saint-Michel" and obtain the "Pilgrim's Cross", the mark of a pilgrim, but I am simply too busy...
+f36da9a0	What do you say? Would you go to "Mont-Saint-Michel" for me? Any time will do.
+549ffc89	That is all for today. Come back when you have found a goal for your adventure.
+8a80b4f2	First of all, let us go to the "Library" and look for an idea for an adventure.
+4cd70bd8	Once we find a hint there, let us return to the "Mansion" and make a presentation. If it succeeds, we can borrow the money and the ships for the adventure.
+0919ac0c	And during our adventures, I shall call you "Admiral".
+f24e02a1	Queen Isabel is here. They will not let us in until your fame goes up, Admiral.
+3794faae	This is the church, which can become a sponsor for your adventures.
+6b802149	It is a powerful sponsor, but it only seems to be interested in work that concerns the Church.
+9fce963b	This is where we put to sea and come ashore. We also load water and food here.
+226508da	They also tell us where the nearest cities are. When we don't know the location of a city, let us ask here.
+f8582464	This is the library. Let us look for hints for an adventure here.
+4f4b6cd7	Oh, and you can't read every book here. The only ones you can read are the "blue books", Admiral.
+3ea198e2	By the way, I would love to visit that "Mont-Saint-Michel" His Excellency spoke of.
+062a0a26	This is where ships are built. Ships are very expensive, so you won't be able to buy one of your own until you have gained some experience.
+40a2bc3c	Until then, let us borrow ships from our sponsors.
+c3d22916	You can also have ships refitted here. You should definitely do that.
+a1321df3	If you have a ship, you can buy and sell trade goods here. Every city has its own specialties, so you can make a tidy profit if you trade well.
+7c267d30	They sell useful items here. A compass and a sextant are absolutely essential.
+0b70ac69	Weapons and armor are used in a "Duel". Please don't do anything as reckless as fighting with your bare hands.
+6a0022ed	You should buy a Rapier and Leather Armor at the very least.
+08bf044b	Seafarers gather at the tavern. You can pick up information here or hire them as crew.
+67bf076a	It's fine to have a drink and rest here, but please don't drink too much.
+d733d761	Fatigue builds up on a long voyage. You should take a good rest at the inn from time to time.
+083bd28a	Here you can learn all kinds of skills. If you have time to spare, it is a good idea to train here.
+46412a86	From here you can go exploring on land. But the gatekeeper will stop you unless you have recruited members for an expedition.
+aba7f467	So this is your house, Admiral? It is best to keep spare money and valuables at home.
+64d78608	This is the residence of a leading citizen. Adventure is all the rage now, so nobles and officials will also become your sponsors if you make them a presentation.
+7f901a7b	They rarely see anyone without fame, though.
+26ac1c62	This is a scholar's study. If you offer information that interests him, he is sure to fund you.
+0677567f	But he won't even listen to you unless you have some fame.
+80d98328	This is His Excellency's residence. If you ever want to break off a contract, let us go to the sponsor and apologize.
+2d069f6f	Ah, Master Emilio. Welcome.
+b34151c0	Commander Francisco de Erantzo is out at present. Please come again another time.
+ab5252f4	Admiral, shall we look for "Mont-Saint-Michel"?
+22180e23	His Excellency is always so good to us... I would like to do something for him once in a while.
+bc6bfde6	About your presentation: every sponsor has his own tastes in adventures, and these tastes are very important.
+f098aa6a	If an adventure is not to his taste, he may refuse to support it, or give you only a little money.
+a42deee8	Also, when a sponsor offers his support, you can "Negotiate".
+b04bede6	If you "Negotiate", you can get more time and money, but if it fails, he will withdraw his support.
+da17f2c4	What's more, the sponsor will be angry and refuse to see you for a while, so think carefully before you "Negotiate".
+44490634	First, let us gather information at the "Tavern" in the west of the city.
+c660d257	You look suspicious! Be off with you, now!
+58918b81	Admiral, I think we had better spend a month at the inn or at your house, and wait for His Excellency's temper to improve.
+a3790de9	Let us gather information about the discovery we are after. The barkeep is well informed, so he knows about most things.
+8ed9f5d2	So we are going by sea. We use up food and water at sea, so please always watch how much is left.
+44959745	You should also remember that coastal waters and the open sea are very different. Near the coast, wind and current have hardly any effect, and the sailors feel at ease.
+177e74a5	Out on the open sea, however, the sailors grow uneasy, and the wind and current are so strong that it is hard to handle the ship.
+b84e8ff1	But once you are used to it, you can use the wind and current to sail at high speed.
+8f731968	Right-click when you want to drop anchor on the way. If you anchor off the coast, you can take on food and water.
+fcbd7137	You can also go ashore and explore. Is that all clear?
+0ba70b47	So we are going by land. Traveling by land costs money, so please watch how much you have left.
+d918fa59	Right-click anywhere while traveling to make camp.
+6b242d9f	If your fleet is anchored at the coast, go near the ships, right-click and choose "Board" to go back on board.
+19f7ce00	We made it in time. I'm sure His Excellency will be pleased.
+c97dbc02	We are past the time limit. I hope His Excellency will forgive us... I wonder.
+f096ef2a	Oh yes, Admiral, have you heard of "bribery"? It seems there are scoundrels who pay the Inspector to keep quiet and hand their sponsor a fake.
+348d304e	But you had better not do such a thing.
+2ea79290	Commander Francisco de Erantzo was looking for you.
+2c3914de	Master Emilio, His Excellency is waiting for you. This way, please.
+229d640f	Emilio, I'm sorry to come straight to the point, but I would like you to go to Visby in Northern Europe.
+85b74213	There I want you to buy a certain thing that is sold at the market. You will know what it is when you get there.
+6dbb4253	You are the only one I can ask. Don't ask me the reason. Will you do it?
+fe5407ce	I'm most grateful! Here, I entrust you with 5,000 gold coins.
+4b965b4e	I see... I'm sorry to have called you here for nothing.
+f5413b3f	You received 5,000 gold coins!
+155b3564	Oh, I almost forgot something important. The time limit is half a year. You must not be late.
+56e46406	Visby is on a small island in the Baltic Sea, far to the northeast. I'm counting on you.
+7dc34d83	You are long past the time limit. Well, I will overlook it this time.
+063e5bf0	Emilio, I don't mean to lecture you, but there are many people in the world who are strict about contracts. It is always best to keep to the time limit.
+f61433df	Let me pay you your reward.
+40816399	You received 3,000 gold coins!
+b999077a	Ah, you've bought it for me!
+1f10b28e	Please accept your reward!
+0dbcb932	Hm? What am I going to do with it? It's rather embarrassing, but...
+acc79149	To tell the truth, it is a birthday present for my wife.
+8f2e7351	Ever since Esteban was born, she has devoted herself to raising him.
+10079126	Esteban is finally old enough to look after himself, so it might be nice for the two of us to take a trip. Oh, forgive me for going on about my private affairs.
+2d5954da	Well, you are the only one I can ask such a thing. Don't tell anyone what I just said.
+b6b3abf7	I will go on giving you my full support. The people you meet and the adventures that await you are sure to make you grow. And one day you will surpass your great father.
+0a7d0244	One more thing. When your father was alive, he and I were searching for something called the "Westward Route". They say it is a phantom route that leads to India from the west.
+dadb13ac	If you ever hear a rumor about this route, I want you to find it somehow. I want you to carry on the dream your late father and I shared.
+3ba0c1d6	Well then, until we meet again.
+c7bab555	Emilio, the time limit is long past. Never mind about that matter. Forget it.
+026efa52	Well, even the best of adventurers makes mistakes. What matters is to learn something from the failure and never repeat it. I look forward to seeing what you can do.
+4137a530	Visby is even farther east than Copenhagen. I'll be waiting for you.
+f15817b7	Admiral, it seems a Genoese named Colon is planning to open up a westward route.
+28e702c9	We can't afford to sit idle either.
+3a09d7a1	Admiral, they say the westward route has finally been found. I wish we could have been the ones to find it...
+a5675deb	Admiral, could that "Westward Route" be the phantom route that leads to India from the west?
+550c1b25	If we find it, you will be the greatest adventurer in all Spain. Admiral, let us search for the "Westward Route"! We will never get another chance at such a splendid adventure.
+518c3d91	You're Emilio, aren't you? Commander Francisco de Erantzo is looking for you.
+3f32aaad	Ah, Master Emilio. His Excellency is waiting for you. Please, this way.
+96ec14ac	Emilio, I'm glad you came. The truth is, something terrible has happened. I need your help.
+b9a6a1b2	My son Esteban's fleet has been captured off Sao Jorge, in Portuguese territory.
+758a7d56	Why would he go all the way into Portuguese waters?
+0a680bad	He probably heard rumors of an ivory deal. He must have thought he could pass for a Portuguese ship and get a share of the trade.
+973a09e7	Really, nothing good can come of a soldier's son becoming a merchant. I was so against it, and still he became one of those profit-hungry merchants... Oh, uh, ahem.
+6f813dc0	However unworthy a son may be, his father still worries about him. Please, I want you to rescue Esteban.
+c60d08e3	I beg you, Emilio. You will do it, won't you?
+56b43786	I am asking you because I believe in you, and you refuse?!
+e3a52420	I will ask you once more. You will do it, won't you?
+1e38c4a4	I see... Come to think of it, it is selfish of me to ask you to risk your life for my own son. Very well, never mind. You may go.
+c0d650a6	Friendship has gone down sharply!
+fffd3392	Thank you, I'm most grateful! Portugal is an enemy country in all but name. Use this to equip yourself well before you go.
+5414796e	You received 30,000 gold coins!
+54cd960f	Please hurry as much as you can. Sao Jorge is a port city on the south coast of Guinea in Africa. I'll be waiting for good news.
+5437dbc9	Master Emilio... Please wait here.
+06a000af	What on earth have you been doing all this time?!
+203d31f4	Well, Esteban has been saved, so I will say no more about it this time.
+54ac2b0c	You returned 30,000 gold coins.
+b6fcfbb0	Please hurry. There is no time.
+2f5c43e7	Hm! Spaniards! Seize them!
+687f57b6	This is bad! We can't get near the city gate with it guarded so tightly. Let's give up.
+87d06d48	Admiral, we are already past the time limit. Let us return to Seville and apologize.
+08fb4ca5	What do you want?
+6fd89739	Give Him Money/Threaten Him/Trick Him
+496a5ee0	Er, there's something I'd like to ask you...
+94f58e1e	I can't talk about my guests.
+6cfacb57	Now, now. Buy yourself something good to eat with this.
+61866b72	You handed over 100 gold coins.
+8f448f0a	......
+318b6655	Well, actually, we are looking for a Spaniard who is being held here...
+51c20e0f	I can't talk about my gue... Eek! W-What are you doing?!
+249c39ab	You'd better not make our Admiral too angry. There's no telling what might happen.
+4338301d	Just the other day, there was this stubborn prisoner, and the Admiral tormented him without mercy...
+b8b1afff	Those eyes were the eyes of a devil, I tell you.
+0f0ee5cf	It was horrible, just horrible. I couldn't bear to watch...
+9747bc9a	(Admiral, please put up with this for a while.) Hey, you, get moving!
+7905aa86	Here's another new prisoner. Is the room next to the last one free?
+2963cc7a	Without a word, the innkeeper pointed to a room number in the register.
+ac497a75	Thanks.
+e1c18e05	(It worked!)
+57a3fb8f	Admiral, this way. Oh, no!
+bd3be160	Who are you?! You look suspicious!
+a36d65f2	You got the key to the room!
+10226d88	All right, I'm opening it.
+38317ef2	Who's there...?
+d8bbe394	Huh? I feel like I've seen him somewhere before... Just my imagination?
+8b62277b	What, you've come to rescue me?
+bf34a755	Admiral, let's clear out before the enemy notices us!
+e3e44d12	Stop! You won't get away!
+06731ada	It seems they won't let us go so easily. We'll break through!
+4e392655	There's no end to these fellows! Let's get out of here, quick!
+f3af1236	Oh! Young master, thank goodness you are safe!
+bf0458b6	Let His Excellency see at once that you are safe. Please wait here.
+050aef74	What! He has come back alive?!
+ef5cfde5	Father...
+fe19943e	Esteban! ......
+311734e7	You utter fool!! You have no right to inherit this house. I disown you! Go wherever you please!
+2e1a055b	...
+4cf9eeba	Y-Your Excellency, surely that is too...
+a0ffb3b2	Enough! You people keep out of this! Listen well: you shall never cross the threshold of this house again!
+fdcd6309	...I understand. I cannot cause you any more trouble, Father. I was as good as dead once. I shall set out on a new life, as if I had been born again.
+b2a7755a	Esteban went away, no one knows where...
+51ab8b4f	Your Excellency, are you really sure about this?
+8df5cb5e	He is a man who walks his own path. He would never achieve anything great at my side.
+301fcc10	Your Excellency...
+4c9d5bbd	I'm sorry you had to see that. Emilio, I cannot thank you enough.
+783bb0ae	I must reward you all properly. Sancho!
+04210b6b	I understand, sir.
+aac7cfe0	Good. I am proud to be able to support you. Well then, until we meet again.
+6845dee7	Friendship has gone up sharply!
+3b6a55db	...*sigh* But what am I going to tell my wife? My heart is heavy...
+38246429	Commander Erantzo left the room with his head in his hands...
+feca0d3f	Master Emilio, this is a reward from His Excellency. Please accept it.
+8337ef70	Charm went up by 1!

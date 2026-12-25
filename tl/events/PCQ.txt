@@ -1,0 +1,162 @@
+# PCQ.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+7fc4db5c	Someone at the Trading Post in Oporto was looking for you. Have you met yet?
+f12d8641	These days, more and more Portuguese ships are heading for Africa.
+51b352d4	We are running out of the lumber we need to build them.
+22ae01a3	Lumber from Oslo is especially scarce, and we don't know what to do...
+d14b63ee	Here are 3,000 gold coins in advance. We are counting on you.
+e30780e7	You returned 3,000 gold coins.
+45d36c6e	50 barrels of lumber from Oslo, as quickly as you can, please.
+ffa12ae9	You sold all your lumber from Oslo.
+ba74614f	The Guild in Lisbon was looking for someone to do a job.
+6c9a6623	It's a suit of armor called breast armor. Don't ask me why, or who it's for.
+91458264	They say it's sold in Tunis, or maybe Varna... Anyway, just bring it to me and that will do.
+b876047b	The reward is 24,000 gold coins in all. I'll give you 10,000 of that in advance.
+07fa2810	You have one year. Will you do it?
+bd3cc516	Hurry up and buy me that breast armor!
+9306da96	Thanks! Here's the rest of your reward!
+df23d804	You received 14,000 gold coins!
+6863f293	You're %s, aren't you? The Guild in Lisbon is looking for you.
+0060714f	Let me say this first: what I'm about to tell you is top secret.
+dc0ec6be	You've heard of the pirates of Algiers, haven't you?
+99bde33d	Well, not long ago, a fleet with a certain noble person aboard fell prey to those pirates.
+a583675f	Normally no one would have come out of it alive, but one person was saved...
+98d1b103	No, "kept alive" may be the better word. What I mean is this:
+0da838a1	That person was of such high rank that the pirates thought of squeezing out a fat ransom.
+d4d5b057	You've probably guessed the rest by now... I want you to rescue that person.
+33f49adb	You're the only one left I can ask. I'll make it well worth your while, of course.
+8181fbf5	The hostage is being held at the Inn in Tunis. We found that out ourselves, so there's no mistake.
+ee07d9f8	The ransom is due in 3 months. After that, no one can answer for the hostage's life.
+fe49b5a6	I'm asking because I believe in you, and you turn me down!?
+aa5cc702	I see... So that's all the man you are.
+1ca1bfef	Much obliged! I'll give you 50,000 gold coins in advance. Fit yourself out well.
+04df0e6b	They made off with the whole ransom. Give me back the advance and go home!
+915b88ab	No foreigners may pass!
+3235ff3f	They seem to be out for blood. We can't get near the city gate.
+235f97b9	Admiral, we're already past the time limit. Let's go back to Lisbon and apologize.
+b959baed	Well, actually, we are looking for a Christian who is being held here...
+8b723dcc	Luck went up by 1!
+3579d3c2	Might went up by 1!
+457e9c6a	Wits went up by 1!
+0404e8d2	Who are you!? You look suspicious!
+125c64f4	Wh-Who are you...?
+5dde063a	What!? It can't be... Are you...
+dda1e1d6	Princess, we have come to take you home.
+08081c8c	You have come to rescue me?
+f4d6f855	Shh. Please keep your voice down for now.
+6b5358b8	Halt! You won't get away!
+9e2751ec	There are more of them behind us! We're surrounded!
+8cf9fcc3	Ah, you're back! Sorry, but you'll have to get your reward straight from the Royal Palace.
+f0352a00	Oh! Princess, thank heaven you are safe!
+b6d52ba0	I shall announce you to His Majesty at once. Please wait here.
+7d63a1fe	What! She is back safe!?
+ec0831b9	Father!
+556ac2ea	Oh!! Thank God!!
+024e3087	These people rescued me.
+714d0078	What! You did?
+d387ee72	Brave one, We have no words to thank you...
+2830bb23	We are proud that Our country has a hero such as you.
+a2a6624c	You are too kind, Your Majesty.
+5a41757c	You shall have any reward you wish. Name it.
+003de663	Gold/Honor/The Princess
+c5c0ff68	Very well! We grant you 200,000 gold coins.
+9ca8314c	You received 200,000 gold coins!
+28e05300	Very well! We bestow on you the Order of Merit, First Class.
+f8d9400b	You received another 70,000 gold coins!
+8aea7aa6	W-What!! T-That is...
+8f3403a5	I-It is true that We said any reward you wish, but...
+f9528995	Um...
+3601dae3	Hm, what is it?
+19a0003e	You rescued me, so this is very hard to say, but...
+21b1c722	The truth is, there is someone my heart already belongs to...
+6642954d	Whaaat!!
+4d444626	A-Admiral! Are you all right?
+7a2e8607	(Phew.)
+74f25fbe	(...Hm? W-Whaaat!?)
+bafe87ee	I am so very sorry.
+e2e24280	(W-Who? Who in the world is this man!?)
+2cb0619e	Er, w-well, there you have it. You shall have some other reward, all right?
+2f08468f	You received 100,000 gold coins!
+7648b168	Friendship has gone up.
+4b128ddc	Well done indeed!
+e853c077	You're %s, right? The Guild in Lisbon was looking for you.
+1750775f	As you know, the city of Goa in India has become Portuguese territory.
+da5c3c8c	But the Hindu states are attacking it fiercely, and our countrymen there are in danger.
+d22b8f82	So our wise King has decided to send Goa reinforcements, and a great load of arms and ammunition too.
+ccd3c4fc	And this Guild went and took on the job of carrying it.
+69118ce2	So I want you to take 100 barrels of cannons from Lisbon to Goa.
+3ef0d98a	You'll get your reward at the Governor's Office in Goa. You have a year and a half. Well, will you do it?
+75c9b781	Oh, you will? Much obliged!
+616c62e4	Here are 15,000 gold coins in advance.
+9986f5f9	You received 15,000 gold coins!
+2d2007ab	Your time has already run out! Many people have died because of you!
+69fbc793	You received an advance in Lisbon. I must ask you to return it!
+a9f046a1	You returned 15,000 gold coins!
+aadac2c6	100 barrels of cannons from Lisbon. Please get them together quickly.
+aadf852e	Oh, you have brought us the weapons! We are saved!
+78b84d10	Here is your reward.
+00d0365c	You sold all your cannons from Lisbon.
+70fbea96	You received another 20,000 gold coins!
+967414cb	100 barrels of cannons from Lisbon. Hurry up and get them to the Governor's Office in Goa!
+5858354b	A nobleman in Lisbon is looking for you.
+2c6ac476	So you are %s. There is a small favor I would ask of you.
+9463b9aa	It is a personal matter... My son tells me he wishes to take a wife.
+5c610e5d	When I offered to find him a match, he told me he already has a lady in mind.
+14cbe129	So far, though, the wish is all on my son's side. The young lady's parents are very much in favor, but...
+033c6686	Perhaps it is because she is still young, but she will not say clearly what she wants.
+120b420f	And my son, faint heart that he is, wants to be sure of her feelings first.
+755fb38a	So I am looking for a gift for him to propose with, but I cannot find anything suitable.
+e59abb38	She is a young lady of good family. We cannot give her just anything.
+10a8640e	But lately I heard a most welcome rumor.
+b46f1de3	Somewhere in the world, they say, there is a city that sells a rose that never withers.
+84925414	What could be better for a vow of eternal love?
+830d4220	I have tried everything I could think of, but I simply cannot find out which city it is.
+055b20bf	Well? Do not laugh at a doting father. Would you go and find it for me?
+9acbc4f2	I see... Then it cannot be helped. Thank you for coming.
+dddaee40	Oh, truly? You will do it?
+01894965	Here are 30,000 gold coins in advance.
+e3a71b56	The young lady's family can wait 3 years at most. Remember that. I expect great things of you.
+e75cea96	You're looking for a rose that never withers? I've heard they sell something like that over in India.
+4abfa013	You're looking for a rose that never withers? Try the market in Herat.
+f92e58ce	%s! You are past the time limit!
+3e84e34c	My son has been turned down! Return the advance and be gone!
+2d391f6d	For the young master's sake, please do your best.
+d70f24ed	Oh, you have found it!
+a9682272	Magnificent! Please accept your reward.
+e270a73d	The King of Portugal is looking for you!
+cd633ea4	Ah, %s, We have been waiting for you. There is a matter of importance We would entrust to you.
+1df70f6d	You know that the Kingdom of Kongo, in Africa, has come under the wing of Portugal, do you not?
+06ca8cee	Good.
+f96fe6ae	Is that so? You would do well to know at least the affairs of your own country.
+38b6c665	In Luanda, the capital of that kingdom, lives Nzinga Nkuwu, the King of Kongo.
+132cf654	We wish to invite him to Lisbon.
+3aab29b6	Go to Luanda as Our envoy, and bring the King of Kongo here.
+a5ea5fa6	This is a royal command. Is that understood?
+0e2a2a37	Hm? We did not quite hear you... You will do it, yes?
+e879bc1e	What! You refuse Our command!? Y-You... Grrr...
+ced33a2c	Enough! Leave Us!!
+7f796291	Friendship has gone down.
+6a9d88f8	Good. Here are 5,000 gold coins in advance.
+8d73c261	Be sure to return with King Nzinga within one year.
+0402ad3c	See that nothing goes wrong.
+036a0d98	Pardon? An envoy from the Kingdom of Portugal? Please wait here.
+412ae2b8	Please, you may go in.
+f3849b45	Ah, you are welcome here. Is King Manuel in good health?
+defc1136	What? He invites me to Lisbon?
+fddc49ba	I look forward to it. Let us prepare at once.
+c13bd2b7	You spent a day at the Kongo Royal Palace.
+8d034ef0	My King, everything is ready.
+f3cbe804	Good. Then let us be off, envoy.
+b9c75c78	%s! You are past the time limit!
+1675ee67	Where in the world have you been wandering about!?
+b29f0025	Return the advance, and then leave Us!
+d9cccabc	Ah, King Nzinga! How We have waited for you!
+183f4504	It is an honor to meet you.
+4954ea60	Your Portuguese has become very good.
+3872e3cf	You must be tired from your long journey. Please rest in the antechamber.
+c6557a09	You are most kind.
+6a1e51d6	Now then, %s!
+8bc55d45	You are past the time limit!
+feeb1453	Your reward shall be cut in half. You have no objection, We trust?
+53c3a98d	You received 7,000 gold coins!
+ae6a108d	Friendship has gone up a little.
+967901ae	%s, well done indeed! Accept your reward.

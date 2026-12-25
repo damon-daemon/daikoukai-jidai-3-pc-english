@@ -38,7 +38,7 @@ def strings(read):
     out, blob, bad = [], bytearray(), []
     for (va, ref), en in sorted(over.items()):
         slot, flag, rs = refs[va]
-        if flag or ref not in [r for r, _ in rs]:
+        if ref not in [r for r, k in rs if not flag or k == 'ptr']:     # a pointer can move even if other code copies the string in place
             bad.append('%x@%x: no such reference, or the string cannot move' % (va, ref))
             continue
         refs[va] = (slot, flag, [r for r in rs if r[0] != ref])

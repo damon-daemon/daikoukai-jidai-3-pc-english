@@ -1,0 +1,3 @@
+# PHT.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+e51fd990	Hey, you're past the time limit. I'm cutting your reward in half.
+010f26ba	Hm? We did not quite hear you... You will do it, yes?

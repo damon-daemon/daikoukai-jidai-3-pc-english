@@ -1,0 +1,52 @@
+# Menus and dialogs of CDS95.EXE: KEY<TAB>English (tools/rsrc.py)
+MCITY.0	&File
+MCITY.1	E&xit\tALT+F4
+MCITY.2	&Options
+MCITY.3	&Settings...
+MCITY.4	&Help
+MCITY.5	&Contents
+MCITY.6	&Search for Keyword...
+MCITY.7	Using Help
+MCITY.9	&About...
+MCITY.DBG.10	&Debug
+MCITY.DBG.11	&Debug
+MCITY.DBG.13	Load from Debug Data
+MCITY.DBG.14	Save Debug Data
+MCITY.DBG.16	Show Player's &Character...
+DAPPVERSION.DLG.DBG.t	About Daikoukai Jidai III
+DAPPVERSION.DLG.DBG.1	Daikoukai Jidai III: Costa del Sol
+DCHAR.DLG.t	Character Traits
+DCHAR.DLG.0	Leadership
+DCHAR.DLG.3	Judgment
+DCHAR.DLG.6	Patience
+DCHAR.DLG.9	Courage
+DCHAR.DLG.12	Mercy
+DCHAR.DLG.15	Curiosity
+DCHAR.DLG.18	Perception
+DCHAR.DLG.21	Money Sense
+DDXPRECHECK.DLG.t	Daikoukai Jidai III - DirectX 2 Settings
+DDXPRECHECK.DLG.1	Checking the box below may make the screen display faster.\n(With some display adapters and drivers, however, it may make the game much slower.)
+DDXPRECHECK.DLG.2	Faster screen display
+DDXPRECHECK.DLG.3	Do not show this dialog again
+DENV.DLG.t	Settings
+DENV.DLG.0	Screen Effects
+DENV.DLG.1	Sc&reen effects
+DENV.DLG.2	Screen effects during &events
+DENV.DLG.4	Sound
+DENV.DLG.5	Play &music
+DENV.DLG.6	Play &sound effects
+DENV.DLG.7	&Volume
+DENV.DLG.7@	99,104,38,14
+DENV.DLG.DBG.7@	99,104,38,14
+DENV.DLG.8	OK
+DENV.DLG.9	Cancel
+DENV.DLG.DBG.8	Event debug mode
+DERROR.DLG.t	Memory Error
+DERROR.DLG.1	Memory could not be allocated.\nPress "OK" to close the application.
+DMEMERR.DLG.t	Warning
+DMEMERR.DLG.0	&Continue
+DMEMERR.DLG.1	&Stop
+DMEMERR.DLG.2	Very little memory is available.\nPlease free some memory, for example by closing other running applications.
+DMEMERR.DLG.3	Available memory = 0 KB
+D101.1@	20,15,147,8
+DAPPVERSION.DLG.DBG.1@	18,17,151,14

@@ -1,0 +1,93 @@
+# PDG.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+dfe82a3c	The Guild in Lisbon was looking for you. Have you been there yet?
+1873d4bc	You see, there's someone I want you to find. The name is Joao de Barros.
+f810f3af	He was studying history at the university. A budding scholar, you might say.
+5beec728	He went to dig for ruins in Ceuta, in North Africa, but no one has heard from him for 2 years.
+ba4425d2	The infidels may have caught him. His family has asked us to search for him.
+f27a48e5	You have one year. How about it? Will you go and bring him back?
+2015ce13	Good! I'm counting on you.
+14c972dd	You're looking for that young historian, right? He left for Tripoli 2 years ago.
+7df1ec14	Welcome. Staying the night?
+9dae7f37	Oh, the first European I've seen in ages! Are you Portuguese?
+784d99c3	Admiral! Isn't this our man?
+6d9c74f1	What? Yes, I'm Joao de Barros... You came here looking for me?
+a0ee0d0b	Come to think of it, I've been so wrapped up in my research that I haven't written home in ages.
+6ae2baeb	Well, I've come to a good stopping place. I might as well go back and show my face at the university.
+fdc40271	Then let me come aboard, please. Sorry to put you to all this trouble.
+af15f9b7	Hey, you're past the time limit! I'll never ask you for anything again!
+7e03a8da	Hurry up and bring me Joao de Barros!
+05b26c57	You certainly took your time.
+fafa239a	It seems I've caused you all a lot of worry.
+8fc9b5de	I'm just glad to see you well!
+7a805249	You didn't make it in time, so you only get half the reward.
+dc4e56ca	You received 10,000 gold coins.
+8affc92f	Ah, how did it go? What! You did it!?
+6a50b66d	Here's your reward. Take it.
+0814d9bc	A wealthy merchant in Venice was looking for you. Have you met yet?
+3f865c98	Ah, you must be %s. There is something I would like you to do for me.
+f6f9acb5	For generations, my family has dealt in spices that come by the Silk Road.
+3fbbd43a	But the Turks have closed off the trade, and now there are none to be had at all.
+641443a4	Still, it is my motto to fill every order, whatever it may be.
+d12624dc	And so I want you to go and buy nutmeg from Antioch for me at once.
+a52d843b	I need at least 100 more barrels before our stock runs out.
+e4c5c0fa	Please. Can you manage it within a year?
+cd5ec840	Ah, splendid! You will be well rewarded, of course.
+1337a053	Here are 8,000 gold coins in advance. I am counting on you.
+544fd892	You received 8,000 gold coins!
+0357e247	Remember, it must be from Antioch. Antioch is at the far eastern end of the Mediterranean.
+87ce18b4	I see... Then you may leave.
+5204a3bb	Your time has already run out. I will have the advance back.
+2c89c908	You returned 8,000 gold coins.
+edbdd95c	100 barrels of nutmeg from Antioch. Please be quick about it.
+a181efe9	Oh! I knew I had picked the right man!
+0fd019de	Then please accept your reward.
+a281a327	You sold all your nutmeg from Antioch.
+811d19dc	It's a weapon called a dragon glaive. I want it for myself, as it happens.
+7a61e0c7	They say it's sold in the biggest city in China... Anyway, just bring me one and that will do.
+016d004b	You have 5 years. 60,000 gold coins in advance, and the same again when it's done. Well, will you do it?
+aca5f043	You received 60,000 gold coins!
+c3d9f91a	If you're late, you only get half the reward. I'm counting on you!
+3122d169	You returned 60,000 gold coins.
+152cba55	Hurry up and buy me that dragon glaive!
+3471caa1	You're past the time limit, so you only get half the reward.
+3aa018db	Ah, %s. The King of Portugal was looking for you!
+e70e1486	%s, the King is waiting for you. Please proceed to the audience chamber.
+1e909506	Ah, %s. There is something We must ask of you, and of you alone.
+fa2178e5	Do you know of the Ming Empire in China? It is the greatest power in the East.
+cc360b6c	We have long wished to establish friendly relations with the Ming.
+cdfc3d14	But the Ming emperor has closed the seas, and refuses all trade with foreign countries.
+e5150b44	We want you to go there as Our envoy, and make him agree to trade with our country.
+1eaf2923	No one but you is equal to this task. Will you not accept it?
+0055f96e	What? This is a royal command! We ask you once more. You will do it, yes?
+446171cb	...You may leave... Leave Us!!
+47ef8db2	Ah, splendid!!
+44a0ec25	Here are 30,000 gold coins in advance.
+1ce2a709	Conclude the negotiations and return within 4 years.
+e3a8896c	We are counting on you.
+47c80260	Who are you? An envoy from a foreign land? Wait here a moment.
+6196088c	His Majesty has granted you an audience. You may pass.
+5a8e28bc	What business does an envoy of the southern barbarians have with Us?
+4add5e8f	Let Us see... Grrr! You tell Us to open Our country!?
+50f1c561	Never! The closing of the seas is a policy handed down from the late emperor!
+28b6210b	What is it? Have you something more to say? What is it that you plead for?
+3a22717b	My Own Position/The Threat of My Country/The Profits of Trade
+e8d90846	That is no concern of Ours!
+c01bc4a8	Still, what an honest man you are.
+c4b63cb4	Then We shall be honest as well...
+1829a89b	Ha ha ha, a bold man! Do you think We would yield to the threats of another country?
+060ff953	If you mean to come by force, We shall meet you! Wa ha ha!
+597118f5	...That said, We have no wish to quarrel with other countries without good reason.
+47e1d47f	Hmm, the profits of trade are tempting, to be sure...
+352d38f5	Wits went up by 2!
+095ac8cd	But when We think of the trouble the Wokou pirates give Us, We cannot open Our ports.
+47637a5c	...Hmm, wait, wait. How would this be? That is to say...
+8a37b517	The ports of the Ming will stay closed. Instead, We shall lease your country land on which to build a port, for a fee.
+ddd296ad	The Ming will have the right to collect the duties on trade in that port. What do you say?
+9439bb91	Hmm, then it cannot be helped. We shall lend it free of charge.
+7e53a10e	Good, it is settled! Convey this to the king of the southern barbarians.
+e91bbc84	You may leave.
+3f6a461c	Return the advance and leave Us at once!
+08fe8abf	Still, you have succeeded, so We shall let it pass.
+0ba4af1b	You may accept your reward.
+abc2b6e9	Ah, how did it go? What!! You succeeded!?
+02fa784f	Well done indeed! Accept your reward.

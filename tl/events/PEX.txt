@@ -1,0 +1,21 @@
+# PEX.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+706d5064	For the last few hundred years, the Hanseatic League and the Italian cities have had Europe's trade all to themselves.
+f9874cb9	But with the rise of the Ottoman Turks, trade in the Mediterranean has become dangerous.
+df7f512d	The Italian city-states that ruled the Mediterranean trade will slowly lose their power from now on.
+1a90de73	For us, it's a chance to take their place and have the riches of the Eastern trade all to ourselves.
+859267d1	Still, newcomers aren't always welcome. That's the way of the world.
+e2721437	So, to begin with, we want to make friends with the cities of the Hanseatic League.
+651594b6	I want you to go to the Guild in Hamburg and arrange an exclusive trade agreement.
+ebcf8405	Good! Bring me back a favorable answer!
+cf648862	What do you want? Huh? The Guild in Lisbon sent you?
+2adf0f67	What, exclusive trade? ......Hmm.
+62d06cf8	It's true that we've been running short of the spices and silk that come through the Near East.
+fecd8919	If this goes on, our trade will be ruined.
+9c6d6d34	And you say Portugal will secure a sea route to the East for us? Hmmm.
+c64dc9a0	...All right!
+f1f1f13f	We'll make an alliance with Lisbon! But!
+6d1a9b77	This alliance is a secret. Our guild stands above nations, and it would be a nuisance if other countries meddled now.
+1f2127a8	Give my regards to the Guild in Lisbon.
+0399e0fa	Hurry up and go to Hamburg!
+7349a73f	Hey, you're past the time limit. I'm cutting your reward in half.
+23d39cdd	Not bad at all! It isn't much, but here, take this.

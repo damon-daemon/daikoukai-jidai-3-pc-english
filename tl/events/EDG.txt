@@ -1,0 +1,140 @@
+# EDG.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+652b4542	Someone at the Trading Post in Barcelona was looking for you. Have you met yet?
+fe5e809d	The Guild in Seville was looking for you. Have you been there yet?
+27f6c84e	Hey, so you're %s? I've been looking for you.
+7aeef6d5	You see, there's something I'd like you to do. Just hear me out.
+d9562ecf	Did you know that Sicily, the island south of Italy, has just become Spanish territory?
+93e136bb	I thought our country could finally get into the Mediterranean spice trade...
+4711d648	But the ports in the eastern Mediterranean that sold spices have all fallen to the infidels.
+9654f84f	To slip into an infidel port, you have to pass for an infidel. And that's where you come in.
+48ad149c	I want you to deliver a turban to the Guild in Palermo, on Sicily.
+5d65dc08	Do you know where to find a turban? I think they sold them in Granada.
+afc0aa02	You have half a year. Well, will you do it?
+54634ea2	Good! Here are 1,000 gold coins in advance.
+0692ae7b	You received 1,000 gold coins!
+13639517	Make sure it gets there!
+43689cde	Hmph, is that so. Never mind, I'll ask someone else.
+312fd2fa	You're past the time limit. Give me back the advance and get lost.
+5f246921	You returned 1,000 gold coins.
+f7ae9336	Hurry up and take that turban to the Guild in Palermo!
+33e93165	Hurry up and bring me that turban!
+1235478d	Hey now, you've kept me waiting long enough.
+b74c6dba	I'm cutting your reward in half.
+b0b24b81	Ah, did Seville send you? You've brought me the turban!
+82540715	Much obliged! It isn't much, but here, take this.
+3297521e	You received 4,000 gold coins!
+67811777	The Fugger Company in Augsburg was looking for you.
+56d9abdf	Ah, you must be %s. There is something I would like you to do for me.
+502875c6	Our company lives by trading in cotton and spices, and by banking.
+552c0e6e	But the Turks have closed off the trade, and cotton and spices have become hard to come by.
+dddd9c9f	We are terribly short of cotton from Alexandria in particular.
+b3bb0258	And so I want you to go and buy cotton for me at once.
+acf750e4	I need at least 100 more barrels before our stock runs out.
+09ac4431	Please. Can you manage it within a year?
+e29e761b	Ah, splendid! You will be well rewarded, of course.
+b999db4d	It must be cotton from Alexandria, mind you. And one more thing.
+fae2cfeb	Take the cotton to the Guild in Hamburg. Is that clear?
+1fbf3ee4	Here are 5,000 gold coins in advance. I am counting on you.
+3075e3af	I see... Then you may leave.
+bbd82220	Your time has already run out. I will have the advance back.
+d313db90	Take the 100 barrels of cotton to the Guild in Hamburg.
+119a4292	Your time's already run out. I'll have that advance back.
+11a2fb20	Friendship with Jakob Fugger has gone down!
+a53f364f	100 barrels of cotton from Alexandria, and make it quick!
+57f8ee1f	Hey! Master Fugger left your reward with me. Here you are!
+45a7d37f	You sold all your cotton from Alexandria.
+7ef8812a	You received another 5,000 gold coins!
+b45f03e5	Friendship with Jakob Fugger has gone up!
+fb8f73ca	You're %s, right? The Guild in Seville was looking for you.
+b9a9804a	Hey, I've got a job for you. Hear me out.
+995d39c7	You know how everyone's rushing to settle the New World? Spanish cities are going up one after another.
+0ad13a45	But there isn't enough food. Some of the settlers are close to starving.
+b8588ddf	So I want you to take 100 barrels of wheat to Santo Domingo.
+c4339dfc	It has to be wheat from Rouen, though. Why? Don't worry about the details.
+776f5512	You'll get your reward in Santo Domingo. You have one year. Well, will you do it?
+b1e6b2d0	Oh, you will? Much obliged!
+e51d836c	Here are 6,000 gold coins in advance.
+de9b663d	Lives depend on this. Be sure to get there in time!
+777154b6	Oh, is that so... Then I'll ask someone else.
+5ca49f56	Your time's already run out! What have you been doing!?
+9867b6e8	I'll have that advance back!
+a2c0cd1a	You returned 6,000 gold coins.
+95e2ed0c	100 barrels of wheat from Rouen. Hurry up and get them to the Guild in Santo Domingo!
+11d61cbc	Your time's already run out! Many people have died because of you!
+cdbfb8fc	You got an advance in Seville, didn't you? I'll have it back!
+a62e40d7	100 barrels of wheat from Rouen. Hurry up and get them together!
+0109bc62	Oh! You've brought us food! You're a lifesaver!
+032654c0	Here's your reward, take it.
+2968c806	You sold all your wheat from Rouen.
+a7427d17	You received another 8,000 gold coins!
+37831de4	An official in Toledo is looking for you.
+c9525690	You must be %s. Please come in.
+98b2c787	So you are %s. There is a small favor I would ask of you.
+e4b47fc0	It is a personal matter, I am afraid... My daughter is reaching the age to marry.
+adac812e	I said I would find her a good match, but she tells me she simply will not marry as things are.
+281f97e3	She made so little sense that I asked for her reason, and I could hardly believe my ears...
+8cad30d5	There is a certain wedding dress, she says, that she absolutely must wear at her wedding.
+5b86bd7b	It is as pure white as snow, I am told, and every maiden dreams of it.
+af3b8bb9	I know nothing of such things. I have not the faintest idea where one would find it.
+ca364ad2	And so I turn to you, who know so much of other lands. I want you to find that dress and bring it here.
+076e63d1	Well? Will you not do this for me?
+55b673d3	I see... Then it cannot be helped. Thank you for coming.
+77ff2ca5	Oh, truly? You will do it?
+399ee0ca	Here are 10,000 gold coins in advance.
+b17f791d	I cannot have my daughter left unmarried. Bring it back within a year and a half. I expect great things of you.
+f62c9f08	White as snow? Oh yes, I've heard there's a dress like that in Eastern Europe.
+16f4e4ba	%s... His Excellency is most displeased.
+02cfda13	%s! You are past the time limit!
+9587428d	I had to marry my daughter off against her will! Return the advance and be gone!
+a0c616ec	For the young lady's sake, please do your best.
+2b702178	Ah, %s, you have returned? Please, come in.
+ed2ba8e4	Oh, you have found it!
+925df53b	Magnificent! Please accept your reward.
+803c61a7	You received 20,000 gold coins!
+5564c3c1	The King of Spain is looking for you!
+5e429669	Ah, %s, the King is waiting for you. Please proceed to the audience chamber.
+1e5ed0de	Ah, %s, We have been waiting for you. There is a matter of importance We would entrust to you.
+40e7859a	You know that Our Spain is contending with France over Italy, do you not?
+e33eb410	Good.
+842de520	Is that so? You would do well to learn a little about the affairs of nations.
+6b922b27	At present, our country has the advantage.
+662c7091	The cities of Italy have no love for France. They will join our side, together with the German princes.
+58a73c7d	But France is hemmed in on every side, and now, of all things, it means to join hands with the infidel Turks!
+1fb9686d	We must therefore denounce this treachery of France to His Holiness the Pope, and win his support for our country.
+de4d2f49	You shall go to Rome as Our envoy. This is a royal command. Is that understood?
+1b5361ec	Hm? We did not quite hear you... You will do it, yes?
+deb20b80	What! You refuse Our command!? Y-You... Grrr...
+2c584a66	Enough! Leave Us!!
+31f97603	Good. Then We leave this matter to you.
+0f9d4a4c	You have half a year. Be sure to win the support of His Holiness the Pope.
+497c7015	Pardon? An envoy from the Kingdom of Spain? Please wait here.
+b89e594a	Please, you may go in.
+23784568	Ah, you are welcome here. Is King Carlos in good health?
+bc920978	What? There is something We should know?
+592a3824	Hmm, hmm... W-What!?...
+1e100371	How shameless! We cannot believe it!
+84ddbb12	Has King Carlos sent Us this baseless rumor merely to win Us to his side?
+382cbfaa	Go home and tell your King this: if he must scheme, let him think of a cleverer lie.
+b88d5ddb	What is it? Have you something more to say?
+76a3e0ba	What is it that you plead for?
+01f02b64	My Own Position/My Country's Interests/The Holy Land in Danger
+a7b8c4b9	That is no concern of Ours!
+2fb29497	Hah, so that is what you are really after!
+77401487	What! The Holy Land in danger!?
+bec19268	Faith went up by 1!
+634ecd58	Hm, wait... If what you said before is true, then this is a grave matter indeed.
+92334b00	If France were to occupy Italy with the help of the Ottoman Turks...
+6338abdd	The Muslims might well seize the chance to overrun Rome!
+dad0e704	Hmm, very well. The Roman Church shall support Spain. On one condition!
+e24ac62f	We will declare it only once it is plain to all that France is allied with the Turks.
+c909fd25	Convey Our intention to King Carlos in the strictest secrecy.
+4710ff1a	%s... The King is most displeased.
+db3e9c82	%s! You are past the time limit!
+a1ca08e5	Where in the world have you been wandering about!?
+494c07d9	Enough, leave Us!
+b802f307	I pray that you will fulfill the King's command.
+4055ba70	The King is waiting for you. Please proceed to the audience chamber.
+5d5cd059	Still, you have succeeded, so We shall let it pass.
+492a13c0	You may accept your reward.
+5039e91f	Ah, how did it go? What!! You succeeded!?
+fa082e91	Well done indeed! Accept your reward.

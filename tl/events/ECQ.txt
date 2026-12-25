@@ -1,0 +1,203 @@
+# ECQ.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+fa05e4be	The Guild in Seville was looking for someone to do a job.
+0741ea22	Hey, you! Could you do something for me?
+763ba94f	Well, aren't you the eager one...
+59e15996	Just hear me out before you give me an answer.
+3b506da6	It's only a little job. I want you to go and buy something for me.
+2f18c08e	It's a weapon called an estoc. Don't ask me why, or who it's for.
+2bc6a302	They say it's sold in France, or maybe Germany... Anyway, just bring me one and that will do.
+d4863e8e	You have half a year. 10,000 gold coins in advance, and the same again when it's done. Well, will you do it?
+140087c3	Hmph. Then it can't be helped.
+1583ad90	Good, it's settled. Here, your advance.
+1d681e56	If you're late, I'll have that advance back. I'm counting on you!
+3a25c11f	An estoc? They sell them in Strasbourg and Konigsberg.
+0182f1f2	Hey now, your time ran out long ago! I'll have that advance back!
+2f4ff3d6	You returned 10,000 gold coins.
+4268976b	Hurry up and buy me that estoc!
+1293c67e	Hey, you got it!
+b63070af	Not bad at all! Here, take your reward!
+d0e73d21	Someone at the Trading Post in Cadiz was looking for you. Have you met yet?
+5fdc5a7e	You must be %s. I have been looking for you.
+1ce50fd2	With all the fighting against the infidels of late, the country is running short of war supplies.
+951fd941	We are especially short of copper ore from Augsburg.
+83219284	To fill our orders in time, we need at least 50 more barrels, whatever it takes.
+f5b20e47	Please, could you get them for us within half a year?
+359a4947	Oh, thank you! You will be well rewarded, of course.
+61b00a94	Here are 5,000 gold coins in advance. We are counting on you.
+ff5cc0fa	I see... That is a pity.
+2cbcc329	Copper ore from Augsburg? I think they were selling it in Hamburg.
+9e2523d5	Your time has already run out. I must ask you to return the advance.
+b1b4b47d	You returned 5,000 gold coins.
+d2f3141e	50 barrels of copper ore from Augsburg, as quickly as you can, please.
+93966639	Oh! I knew I had picked the right person!
+f91a8007	Then please accept your reward.
+6e23b529	You sold all your copper ore from Augsburg.
+23a31468	You received another 3,000 gold coins!
+1473b19a	You're %s, aren't you? The Guild in Seville is looking for you.
+46c28996	Hey, I've got a job for you... It's a tough one, and nobody but you can do it.
+903e4449	Have you heard of the pirates of Algiers? They're a fleet of infidels who ravage the Mediterranean with the help of the Turks.
+548e5bb0	Lately they've been showing their faces in Spanish waters, too.
+e98dd899	The merchant fleets are taking heavy losses, and it's ruining our trade. They strike out of nowhere and vanish again, so even the invincible Spanish navy is at its wits' end.
+a8e394e3	The chief of these damned pirates is Redbeard, Barbarossa Hayreddin. A hundred battles, a hundred victories. They say he has no equal at sea.
+d6a3a3a1	Hey now, wait just a moment.
+707f98fb	Hm? What's the matter?
+399cd3a2	Don't tell me the job you have for the Admiral is...
+3006dac5	Ha ha ha, no, no. I'm not asking you to beat Redbeard. Nobody stands a chance against him.
+8c8eed21	The thing is, I've got word that Barbarossa is going to Istanbul soon.
+d0fa4fc8	The Turkish emperor is going to make him Sultan of Algiers, a sort of governor. A pirate, a sultan? Hah, don't make me laugh! Well, never mind that.
+5f5c8658	With him away, Algiers will be poorly defended. It's our chance to strike back at those pirates.
+f9b7d682	I took it to the Spanish navy as well, but they said it was too dangerous and wouldn't hear of it.
+7caa2bf1	You're the only one left I can ask. I'll make it well worth your while, of course.
+027433de	Here's the plan. You slip into Algiers beforehand. Then a decoy fleet of mercenaries, made up to look like merchant ships, comes sailing by.
+efad15f6	The fleet left on guard takes the bait and comes trotting out, and our merchant ships turn into warships!
+1831d6b5	You leave port too, and fall on them from behind. We'll have them neatly caught between us.
+c96c1fec	The decoys will get there in 3 months at the latest. Be in Algiers before then.
+9648a1bc	Well, aren't you itching to go? You'll take the job, won't you?
+66e7d8c6	Getting cold feet? It'll be fine!
+7cab4d70	I've no use for cowards. Go home.
+232dae29	Much obliged! I'll give you 70,000 gold coins in advance. Fit yourself out well.
+164b279a	You received 70,000 gold coins!
+d53c60e7	You can't be even one day late. I'm counting on you!
+4941ac19	What have you been doing!? You've missed the day!
+a258ca65	All our plans have come to nothing. Give me back the advance and go home!
+90df0910	You returned 70,000 gold coins.
+8b9ed3e3	All the same, I wonder if such a simple trick is really going to work...
+f5171572	Suddenly, the front door bursts open!
+c1b8d44d	Men! There's a fat prize out there! We sail!
+25482cea	Yahoo! That's what we've been waiting for!!
+990d04c3	Heh heh heh, death to all the Christians!
+09ab46d0	What's this? Everyone's rushing about all of a sudden. Are they here already!?
+c2026e4c	This is no time to sit around. Let's go, Admiral!
+303bd064	Admiral, it's too heavily guarded. We can't get anywhere near. Let's give up on going this way.
+08baaf9c	Admiral, we have no time for that. Let's hurry to the port!
+2d538d85	You there, merchants! Leave your lives and your cargo behind!
+7f623560	Hm? Something's not right here.
+cc4cafb8	I-It can't be... Warships!!
+566d89df	D-Damn it, a trap! You've got some nerve!
+21c2472e	Wait. If they came because they knew Chief Redbeard is away... Oh no!
+843e7fb7	Second and third squadrons, hold off the enemy! I'm going back to port for now.
+81d59ca6	I won't have them take our lair while we're out here!
+46fb4e1c	Ah, they're hard at it. Hm?
+c3704524	The pirates' main fleet is coming back! Are they on to us?
+48252957	Hah, I knew it! You meant to come at us from behind and catch us in the middle!
+327d826e	Men, smash them to pieces! Don't leave a single ship!!
+ca753c50	<Men> Aye!!
+0af1b28d	This is bad! The enemy vanguard has seen us and is coming back!
+a1c0e7f8	We're completely surrounded! There's no way out!
+1651e53b	Bwa ha ha! Give it up!
+9e98ebae	They've lost their main fleet. It looks like the enemy is finished!
+865e3635	Ah, you're back! I heard it was a great success!
+373ebcc8	The pirates won't be able to use Algiers as their hideout for a while now.
+8b311ccc	Right! Here's your reward, take it!
+703a5bf1	It's no big job. I just need you to give someone passage.
+3d92df55	Hey, come on over!
+cf9af936	H-Hello.
+b32548d9	This poor soul's ship went down with everything they owned, and now some nasty moneylenders are after them.
+e2f2674b	They were getting ready to slip away by night, to a friend in Antwerp...
+4d947b57	But they've no ship any more, and no money for the passage either.
+48e31335	The Guild in Antwerp will pay the reward once you get there, I'm told...
+ceab0c93	You have 3 months. The reward is 6,000 gold coins. Not a bad deal, eh?
+a33bce07	How about it? Won't you do it, to help someone in need?
+0066c5fc	Hmph, then it can't be helped.
+c6f32e08	Good, it's settled. The rest is up to you.
+0e1b81f3	I am in your hands.
+02f733db	Well, we did get here in the end. You have my thanks.
+4f2bd808	You're past the time limit, so the friend will only pay half the reward.
+e16f0b58	Thank you so much. I will never forget your kindness.
+71136070	Your passenger's friend left the reward with me. Here you are.
+c398c424	You received 6,000 gold coins!
+4b78faba	Have you heard about the witch trials in Germany?
+8e071e74	They hunt out witches disguised as humans and put them to death. A ridiculous business.
+2af8b2d3	Most of the time, I'm told, it's some innocent old woman who can't bear the torture and makes a false confession.
+152f68b0	It's an evil law, born of a corrupt Roman Church. Oops, don't tell anyone I said that.
+921e6330	Well, by some twist of fate, a certain young lady has been caught up in one of those witch trials.
+46c1fb6b	She only knows a lot about Arabian medicine. She's a clever girl, and guilty of nothing, of course.
+02414069	Her parents didn't know where to turn. When I heard their plea, I just couldn't sit still.
+66c0de38	And so this Guild went and took on the job of rescuing her.
+f63613ea	The girl is being held in Murbach Abbey, in Nuremberg.
+c7237cb6	They say the Roman Church is sending two inquisitors, Sprenger and Kramer.
+8110f1d0	They're cold-blooded brutes who always get a confession, with the cruelest of tortures.
+cefad047	They'll be in Nuremberg in 3 months. Get her out before then.
+447422b2	I won't take no for an answer. You'll do it, right?
+418deaa7	Much obliged!
+50945809	Y-You! Doesn't this story make you feel anything!?
+d7e38ff9	I'll ask someone else. Go home!
+aad83ed6	...Well, I don't quite like the sound of that, but all right.
+3f7fbdb9	I was a fool to ask the likes of you. Go home!
+08e8a4f8	The girl from the witch trial?
+812c8adf	...She despaired of her fate, and took her own life before she could be questioned...
+2e19b61b	Negotiate/Break In
+4244ffbc	What is this? Who are you people?
+fcfc45fc	What? You wish to see the accused? A visit, is it?
+c0bcbd73	She is a witch. I cannot let strangers see her.
+b3f55dd6	(Admiral, he's holding out his hand.)
+6fd000ed	Give Him Money/Punch Him
+7d34dabd	You handed over 1,000 gold coins.
+0849e5f6	Hm, very well. Keep it as short as you can.
+3a0054d9	Bwuh!!
+42884740	This way.
+104aece8	Listen. You must not give the prisoner anything, and you must not take anything from her.
+da5625a7	You have 5 minutes. And another thing...
+25e1eb80	(Admiral, now's our chance.)
+84424f0f	Attack Him/Threaten Him/Trick Him
+f79a3b22	Guh!!
+aa832cf7	Whew, with one blow! Well done, Admiral!
+49c64d2f	!!
+dd75f0f9	If you value your life, stop babbling and hand over the key.
+f842de10	Y-You dog... Ow, ow! W-Wait! A-All right!
+8aea746f	Hm? Hey, what's the matter?
+4e6a566b	Doubling up all of a sudden like that, are you ill or some... Urgh!!
+85b0b8f4	W-What are you doing!? S-Somebody, help!
+f654a154	You there! What do you think you're doing in this holy abbey!?
+a784a2f5	You lock up innocent people, and you dare to call this place holy!?
+9b43ba31	Eek!
+c19aa62d	Tie him up!
+0ef51cd6	Mmph, mmmph...
+6be0b0eb	Where's the dungeon!?
+380834ba	Mmgh, mmmgh...
+6e0273e3	That way? Right, you're coming with us! Admiral, we're going straight in!
+c382a360	Hm, intruders!
+1f0c39bd	Tch, looks like they've seen us!
+615cd9bf	Fight/Use Threats
+8ef97888	Gwaah!!
+0bce13ba	Don't you care what happens to this man!?
+08a15cfd	Ngh!
+d22379ce	Be good and hand over the key.
+bb1b8bb5	Y-You cowards...
+1d78e611	Let's tie this one up, too.
+e14239c7	Mmph.
+12d40a5d	You got the key to the cell!
+c1b1a7b4	You take a nap.
+a8eeba84	Guh!
+3050a9f4	Admiral, over here!
+91780853	Wh-Who are you...?
+cd63934a	I've come to rescue you.
+caf589fb	Rescue me?
+98c80377	It's open! Let's clear out before the soldiers come!
+a0a8c32d	Halt! You would set a witch free? Then you must be in league with the devil, too!
+f203256c	Stop talking nonsense, shut up and get out of our way!
+c3ed7790	Enough of this! Seize them!
+99c0829f	Admiral, we'll have to use force!
+b9543f7f	Never mind them, let's run!
+cfdc5452	We won't be safe until we reach a city in another country.
+fa156d4c	Oh! How can I ever thank you? Thank you, thank you so very much!
+eaa70421	But why ever did you go through such danger for someone like me?
+b2eb5b95	Work/Justice/Love
+7b0221e2	Oh! The people at the Guild in Seville?
+09a4557e	But my family is poor. We could never pay you a proper reward.
+255d8388	I know! Please take this cape. I bought it in Arabia.
+3e960cbc	It is far too little for saving my life, but it is all I have to give.
+4232124f	Oh! If only nobles and priests were like you, what a wonderful world this would be.
+4dde59f9	Oh! ...But I don't believe we have ever met?
+50093946	Is that how you win the hearts of all the young women? But it makes me happy!
+a44c5157	Please tell the people at the Guild how grateful I am, too.
+c306847f	I will hide somewhere in the country near here, and live quietly.
+010d9482	I don't suppose we shall ever meet again. Take care.
+892e4bd1	Ah, you're back! Did it go well?
+9c096ce6	I see... Yes, that's good, that's very good.
+624f6da1	By the way, about your reward...
+59950157	The truth is, I didn't get a single coin from the parents.
+4e522ea8	Still, you risked your life. I'd feel terrible if I let you do it for nothing.
+b33b83f6	So here's something from me. It isn't much, but you'll take it, won't you?
+923dbb04	...Ah, you'll have me in tears. But that wouldn't sit right with me.
+a7d97c8e	Take half of it, at least.

@@ -38,8 +38,11 @@ REFS = os.path.join(paths.TL, 'exestr_refs.tsv')
 TL = os.path.join(paths.TL, 'exestr.txt')
 WORK = os.path.join(paths.SCRIPT, 'exestr.txt')
 BASE = 0x400000
+SPEAKERS = 0x536c08
+# real strings the patterns below reject (short half-width kana, the character for III)
+EXTRA = {0x53e864, 0x53f8fc, 0x5450e0, 0x54514c, 0x5451b0, 0x545228, 0x5510cc, 0x5512ec}
 MIDLOG = '-v' in sys.argv
-GOOD = re.compile(rb'^(?:[\x81-\x84\x88-\x9f\xe0-\xea\xf0][\x40-\x7e\x80-\xfc]|[\x09\x0a\x0d\x1b\x20-\x7e\xa1-\xdf])+$')
+GOOD = re.compile(rb'^(?:[\x81-\x84\x87-\x9f\xe0-\xea\xf0][\x40-\x7e\x80-\xfc]|[\x09\x0a\x0d\x1b\x20-\x7e\xa1-\xdf])+$')
 FMT = re.compile(r'%[-+ #0]*\d*(?:\.\d+)?[hl]?[diouxXcsfeEgGp%]')
 
 
@@ -92,6 +95,8 @@ def cstr(dva, data, va):
     if e < 0:
         return None
     s = data[o:e]
+    if va in EXTRA:
+        return s.decode('cp932')
     if not GOOD.match(s):
         return None
     try:
@@ -217,6 +222,9 @@ def survey():
         if any(k in ('load', 'copy', 'other') for _, k in refs.get(va, ())):
             flag[va] = 'MID'
             slot[va] = n[va] + 1
+    for i in range(16):                         # speaker names: 16 buffers of 65 bytes, rewritten by sprintf / strcpy (0x43442c..)
+        va = SPEAKERS + 65 * i
+        strs[va], slot[va], flag[va] = data[va - dva:va - dva + 65].split(b'\0')[0].decode('cp932'), 65, 'ARR'
     return strs, dict(refs), slot, flag
 
 

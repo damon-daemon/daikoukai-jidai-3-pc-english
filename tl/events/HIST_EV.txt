@@ -1,0 +1,85 @@
+# HIST_EV.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+c6df65a5	That huge continent to the south is Africa.
+58dddb4f	This peninsula, where Portugal and Spain are, is called Iberia. Did you know that?
+b763aaf0	France is the country beyond the Pyrenees, to the north.
+19ec5fef	On the island of Great Britain, up north, there's a country called England.
+6e3c0b80	The great inland sea between Europe and Africa is called the Mediterranean.
+fe93e0d9	The boot-shaped peninsula in the middle of the Mediterranean is Italy.
+4f0588f1	The big peninsula east of Italy is the Balkans. Greece is in the south of it.
+dc351f22	East of France lies the Holy Roman Empire, or Germany. Farther east still is Poland.
+fe59603b	The Near East is the region at the far eastern end of the Mediterranean.
+e422a12c	They say Portugal has built a port called Sao Jorge on the south coast of Guinea.
+00040aea	Go east of the Balkans, past Istanbul, and you'll reach the Black Sea.
+9b8878cc	The peninsula that juts out north of Germany is Denmark. East of there is the Baltic Sea.
+8ac4acdb	I hear there's a new port near the equator, Sao Tome. Now ships can go even farther south.
+dd87f98b	The big peninsula north of Denmark is Scandinavia.
+1dfb0b16	Go far enough east from the Baltic, deep inland, and you're in Russia.
+144ff273	They say Moldavia has finally submitted to the Turks. Now every country in the Balkans has fallen to the Saracens.
+ab0b23d4	They've discovered a kingdom of black people in the south of Africa. It's called Kongo, I hear.
+3855f00c	Seems the Turks have picked a fight with the Mamluks. Syria will become a battlefield, I suppose.
+ff477157	They say the Holy See is encouraging witch hunts. What a frightful world we live in.
+50a5b465	There's a port at the southern tip of Africa now!
+74a0ba53	I hear Venice has got hold of Famagusta, on the island of Cyprus.
+4cd51fd2	They say the King of Kongo, in Africa, has converted to Christianity.
+77efba03	Our Spain is invincible! The fall of Granada is only a matter of time now.
+3c97d0d0	Granada has fallen at last! What a relief to be rid of those Saracens!
+154bdac6	There's a terrible new disease going around, called syphilis. They say hardly anyone survives it.
+826801d2	Have you heard? Portugal and Spain have signed a treaty to split the world in two and rule half each!
+3de7be50	They say France is scheming to take control of Italy.
+675ec025	I hear there's a port in the Indies now. Every navigator in Spain will be heading west.
+1151b6dd	Say, do you know of an amazing adventurer called %s? What!? That's you?
+49532380	Syphilis is raging in Italy. That's a fine disease Spain has brought us!
+4ca14ab6	They say France has invaded Milan.
+a76ec7c6	I hear the Turks have gone to war with Venice.
+62332eb1	They say there's a Spanish port called Santiago now, across the ocean.
+70808cd4	They say the fleet carrying the head of the Ferrero family was caught in a storm and lost with all hands!
+ac1d4805	Even the mighty Timurid Empire has fallen in the end.
+c03ae35b	They say France has invaded Naples this time.
+eab8b795	New ports are springing up one after another in the New World.
+dfb3792f	Naples has fallen into Spanish hands!
+23585d35	Maybe I should move to the new lands too...
+0f633b52	Portugal has set out in earnest to conquer the Indian Ocean. They're building ships like mad in this city!
+ba2e86bb	There's a great peasant uprising in Kyoto.
+f358e815	There's quite an uproar outside. Me, I'm drinking all the same!
+4ec75571	This is our city. We won't be made fools of by foreigners!
+41cd816b	They say Portugal has built a base in Brazil.
+f533ed63	I hear Spain beat the Turkish navy and took Algiers!
+b07adab8	The Grand Duchy of Moscow has destroyed Novgorod.
+68a106c0	There seems to be no stopping the Ottoman Turks. It's only a matter of time before they rule the whole eastern Mediterranean.
+9899b6ec	Looks like Portugal has got down to running its lands in the New World in earnest.
+ca076790	Portugal has seized the coast of Morocco!
+d5339b04	France seems serious about attacking Italy. The other countries don't much like it, by the look of things.
+042c1484	Queen Isabel has passed away... King Carlos has succeeded her.
+35ad453a	The Ottoman Turks are invading Egypt. This is the end for the Mamluks.
+3145d5c4	They say a fellow called Luther wrote a paper tearing into the Roman Church for selling indulgences, and nailed it to a church door!
+d0984d43	They say the pirates of Algiers have submitted to the Ottoman Turks.
+74f1638b	Buenos Aires, the new port, is the southernmost in the New World.
+8004f95f	Portugal has set up a base in Indonesia!
+c0265c10	They say the Holy Roman Empire has decided to ban Protestantism.
+a6e8e22c	Say, do you know of an amazing family of adventurers, the family of %s? Hm? Don't tell me...
+18c7c6dc	Ports are going up one after another on the west side of the New World, too.
+aa25e985	They say the Ottoman Turks have finally pushed into Hungary!
+a00a7bc2	I hear Belgrade has fallen to the Turks.
+0f6b1abf	They say the Holy Roman Empire has clashed with the French army in Italy.
+303471c2	I hear France lost, and had to give up its claims in Italy.
+55263347	In Indonesia, the Muslim Kingdom of Demak has taken the place of the Hindu Kingdom of Majapahit.
+3b88222b	I hear Portugal has the Spice Islands all to itself.
+cc406c23	They say Frankfurt has been dragged into the Knights' War.
+de0fbf2b	I hear Sweden has broken away from Denmark.
+7a65895f	They say peasants calling for church reform have risen in a great revolt in Germany!
+50263dfd	It seems the Teutonic Order is to become the Duchy of Prussia, a vassal of Poland.
+c3491082	Babur has founded the Mughal Empire in northern India.
+893646fe	The Turks and the Hungarians have started a great battle at Mohacs!
+0e2ebade	It seems the Turks won the Battle of Mohacs. Hungary is finished, they say.
+467db621	They say Ragusa has submitted to the Ottoman Turks, the whole city.
+113961f0	The German army has broken into Rome and is ransacking the city!
+acc11892	It seems the Protestant and Catholic armies have clashed at Kappel, in Switzerland.
+d6f89848	It seems the Ottoman Turks have begun to attack Spanish ports, too.
+1c965e51	Have you heard? The Ottoman Turks have laid siege to Vienna at last!
+a7489288	The Portuguese plundered this city... It's an outrage!
+06dfdbc2	They say the slaves in Panama couldn't bear the cruelty of the Spaniards any longer, and have risen in a great revolt.
+5aa3dc29	They say the King of England has been excommunicated by the Roman Church over his divorce.
+88aecc44	It seems the Safavids are being pushed back by the Turks.
+c36c0882	They say Spain is going to attack Tunis.
+b07e00e4	They say there's a Portuguese colonial port in China now.
+1bc49d45	It seems the Turks are after the islands off the coast of Italy next.
