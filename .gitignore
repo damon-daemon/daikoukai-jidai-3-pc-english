@@ -1,0 +1,23 @@
+# Never commit Koei's data: disc, game files, extracted text, dumps, build output
+original/
+cd/
+orig/
+script/
+build/
+release/
+dump/
+*.CDS
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.HLP
+*.CNT
+*.PAK
+# Local environment and AI-session notes
+.venv/
+__pycache__/
+*.pyc
+CLAUDE.md
+notes/
+.claude/

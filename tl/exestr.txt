@@ -1,0 +1,28 @@
+# CDS95.EXE strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+4ca2ac	Back
+52b7b0	Butler
+52bd8c	Back
+52cde0	OK
+536424	Cancel
+53642c	OK
+53e4d4	Sound Test
+53e4e4	QUIT GAME
+53e4f8	MINI GAMES
+53e50c	LOAD GAME
+53e520	NEW GAME
+53e594	Create a new character (NORMAL)
+53e5c4	Start with a ready-made character (EASY)
+53e8f8	Emilio
+53e904	de Marcias
+53e914	Ramon
+53e91c	Choose the character to start with
+53e948	Emilio (Spain)
+53e960	Ramon (Portugal)
+53eb00	"%s" will be deleted for good. Are you quite sure?
+53ec70	Do not make a new character
+53ec84	Delete this character
+53ec90	Retire this character
+53ec9c	Adventure in progress
+53eca8	The character you are now playing, "%s", still exists in this game. Before a new one can set out, the old one has to retire or be deleted. What would you like to do?
+53ece8	MAIN MENU
+54f65c	Francisco de Eranzo

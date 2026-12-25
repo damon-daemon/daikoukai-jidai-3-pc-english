@@ -1,0 +1,13 @@
+# STORY1.CDS: hash of the Japanese text<TAB>English (tools/events.py)
+bd41d32a	You are Master Emilio, I presume. I have been sent by Commander Francisco de Eranzo.
+74946e92	Your father, Master Pedro, was a dear friend of His Excellency. The news of Master Pedro's gallant death in battle has grieved him deeply.
+4b2b2175	His Excellency has ordered me to bring you to his residence.
+3520aa34	If it is not inconvenient, Master Emilio, I would ask you to come with me to His Excellency's "Mansion".
+a4a92189	Commander Francisco is waiting for you. Let us hurry.
+9ce42788	The "Mansion" is the building with the green roof in the north of the city.
+9b7f18b5	This is His Excellency's residence. Please allow me to show you in.
+c9dca682	Ah, young Emilio! I'm glad you came. I am Francisco de Eranzo, a close friend of your late father.
+02b7048c	I often played with you when you were little. Do you remember?
+bb04f01e	Now then, there is a reason I called you here today. Before your father left to fight the infidels, he asked something of me:
+8b6e5953	"If anything should happen to me, will you be my son's guardian?"
+faad5628	To begin with, let me give you 10,000 gold coins. You will accept them, won't you?
