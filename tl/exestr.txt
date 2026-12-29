@@ -1006,7 +1006,7 @@
 52b7c0	First Mate
 52b7c8	Hero
 52b7d0	Father
-52b7d8	:
+52b7d8	-
 52b7dc	Go Out
 52b7e8	Retire
 52b7f4	Chronology
